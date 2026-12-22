@@ -40,7 +40,6 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
   <header class="top">
     <div class="wrap top-inner">
@@ -113,40 +112,28 @@
       </div>
     </section>
 
-    <!-- Flow visual: many fields in, only what is needed out -->
-    <section class="flow-band" aria-label="Illustration: data minimisation">
-      <canvas id="flow" aria-hidden="true"></canvas>
-      <div class="wrap flow-caption">
-        <p><span class="eyebrow">Privacy by design</span>Many fields in. Only what's needed out.</p>
-        <button class="pause" type="button" id="flow-toggle" aria-pressed="false" aria-label="Pause animation">
-          <svg class="i-pause" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/></svg>
-          <svg class="i-play" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3 2l7 4-7 4z" fill="currentColor"/></svg>
-        </button>
-      </div>
-    </section>
-
     <!-- Demo -->
     <section id="demo" class="wrap block" aria-labelledby="demo-h">
       <div class="section-head reveal">
         <p class="eyebrow">See it in action</p>
         <h2 id="demo-h">Ask in plain words. Get findings with evidence.</h2>
-        <p class="muted">Excerpts from recorded test runs against the project's deliberately flawed sample app. Pick a task, or let it play.</p>
+        <p class="muted">Excerpts from recorded test runs against the project's deliberately flawed sample app. Pick a task.</p>
       </div>
 
       <div class="demo reveal" data-delay="1">
         <div class="demo-tabs" role="tablist" aria-label="Example tasks">
-          <button role="tab" class="dtab" id="d-review" aria-selected="true" aria-controls="demo-panel" data-demo="review">Review code<span class="bar"></span></button>
-          <button role="tab" class="dtab" id="d-schema" aria-selected="false" aria-controls="demo-panel" data-demo="schema" tabindex="-1">Database<span class="bar"></span></button>
-          <button role="tab" class="dtab" id="d-aws" aria-selected="false" aria-controls="demo-panel" data-demo="aws" tabindex="-1">AWS<span class="bar"></span></button>
-          <button role="tab" class="dtab" id="d-transfer" aria-selected="false" aria-controls="demo-panel" data-demo="transfer" tabindex="-1">Cross-border<span class="bar"></span></button>
-          <button role="tab" class="dtab" id="d-ai" aria-selected="false" aria-controls="demo-panel" data-demo="ai" tabindex="-1">AI &amp; LLM<span class="bar"></span></button>
-          <button role="tab" class="dtab" id="d-notice" aria-selected="false" aria-controls="demo-panel" data-demo="notice" tabindex="-1">Privacy notice<span class="bar"></span></button>
+          <button role="tab" class="dtab" id="d-review" aria-selected="true" aria-controls="demo-panel" data-demo="review">Review code</button>
+          <button role="tab" class="dtab" id="d-schema" aria-selected="false" aria-controls="demo-panel" data-demo="schema" tabindex="-1">Database</button>
+          <button role="tab" class="dtab" id="d-aws" aria-selected="false" aria-controls="demo-panel" data-demo="aws" tabindex="-1">AWS</button>
+          <button role="tab" class="dtab" id="d-transfer" aria-selected="false" aria-controls="demo-panel" data-demo="transfer" tabindex="-1">Cross-border</button>
+          <button role="tab" class="dtab" id="d-ai" aria-selected="false" aria-controls="demo-panel" data-demo="ai" tabindex="-1">AI &amp; LLM</button>
+          <button role="tab" class="dtab" id="d-notice" aria-selected="false" aria-controls="demo-panel" data-demo="notice" tabindex="-1">Privacy notice</button>
         </div>
 
         <div class="window">
           <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>claude — ~/lanka-learn</span></div>
           <div class="window-body" id="demo-panel" role="tabpanel" aria-live="off">
-            <p class="ask"><span class="chev" aria-hidden="true">&gt;</span><span id="demo-prompt">Review this application for Sri Lanka PDPA compliance.</span><span class="caret" aria-hidden="true"></span></p>
+            <p class="ask"><span class="chev" aria-hidden="true">&gt;</span><span id="demo-prompt">Review this application for Sri Lanka PDPA compliance.</span></p>
             <div id="demo-out" class="out">
               <p class="tool"><span class="dot-ok"></span>Skill(pdpa-sri-lanka)</p>
               <p><b>Top risk:</b> anyone can read any user's record. Duties below apply from 1 Jan 2027.</p>
@@ -171,7 +158,7 @@
         <p class="eyebrow">How to use</p>
         <h2 id="use-h">Three steps. No new tools to learn.</h2>
       </div>
-      <ol class="steps reveal" data-delay="1">
+      <ol class="steps reveal">
         <li>
           <h3>Install the skill</h3>
           <p>Run <code>npx skills add ravindudanthanarayana/pdpa-sri-lanka -g</code> once. It works in every project.</p>
@@ -203,22 +190,22 @@
         <p class="eyebrow">What can it do?</p>
         <h2 id="features-h">From code review to compliance documents.</h2>
       </div>
-      <ul class="cards" role="list">
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span><h3>Codebase compliance reviews</h3><p>Finds personal data in your code and reports each issue with file and line, the PDPA section and a fix.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><h3>Database and API assessments</h3><p>Checks schemas, REST and GraphQL APIs for minimisation, encryption, access control and retention.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.6c0 4.9-3.2 8.7-7.5 10.4-4.3-1.7-7.5-5.5-7.5-10.4V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>Privacy by design</h3><p>Helps new features collect only what's needed, ask for consent properly and delete data on time.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 00.6-8 6 6 0 00-11.6-1.6A4.8 4.8 0 007 18.5z"/></svg></span><h3>Cloud infrastructure</h3><p>Reviews AWS, Azure, Google Cloud, Vercel and Supabase setups for exposure and security gaps.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><h3>Cross-border transfers</h3><p>Applies section 26 and the DPA's final 2026 directive to hosting and vendors outside Sri Lanka.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>AI and LLM privacy</h3><p>Assesses LLM APIs, agents, RAG and vector databases, model training and automated decisions.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></span><h3>DPIAs and privacy notices</h3><p>Generates these and 12 other documents from ready templates, filled from your real project.</p></li>
-        <li class="card reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/></svg></span><h3>Breach response</h3><p>Guides containment, risk assessment and notifications when personal data is exposed.</p></li>
+      <ul class="cards reveal" role="list">
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span><h3>Codebase compliance reviews</h3><p>Finds personal data in your code and reports each issue with file and line, the PDPA section and a fix.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><h3>Database and API assessments</h3><p>Checks schemas, REST and GraphQL APIs for minimisation, encryption, access control and retention.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.6c0 4.9-3.2 8.7-7.5 10.4-4.3-1.7-7.5-5.5-7.5-10.4V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>Privacy by design</h3><p>Helps new features collect only what's needed, ask for consent properly and delete data on time.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 00.6-8 6 6 0 00-11.6-1.6A4.8 4.8 0 007 18.5z"/></svg></span><h3>Cloud infrastructure</h3><p>Reviews AWS, Azure, Google Cloud, Vercel and Supabase setups for exposure and security gaps.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><h3>Cross-border transfers</h3><p>Applies section 26 and the DPA's final 2026 directive to hosting and vendors outside Sri Lanka.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>AI and LLM privacy</h3><p>Assesses LLM APIs, agents, RAG and vector databases, model training and automated decisions.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></span><h3>DPIAs and privacy notices</h3><p>Generates these and 12 other documents from ready templates, filled from your real project.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/></svg></span><h3>Breach response</h3><p>Guides containment, risk assessment and notifications when personal data is exposed.</p></li>
       </ul>
 
       <dl class="stats reveal">
-        <div><dt>Templates</dt><dd data-count="14">14</dd></div>
-        <div><dt>Workflows</dt><dd data-count="7">7</dd></div>
-        <div><dt>Test scenarios</dt><dd data-count="11">11</dd></div>
-        <div><dt>Dependencies</dt><dd data-count="0">0</dd></div>
+        <div><dt>Templates</dt><dd>14</dd></div>
+        <div><dt>Workflows</dt><dd>7</dd></div>
+        <div><dt>Test scenarios</dt><dd>11</dd></div>
+        <div><dt>Dependencies</dt><dd>0</dd></div>
       </dl>
     </section>
 
@@ -229,7 +216,7 @@
         <h2 id="law-h">Core duties start on 1 January 2027.</h2>
         <p class="countdown" id="countdown" data-target="2027-01-01T00:00:00+05:30">Parts I and III of the Act apply from 1 January 2027 (Gazette No. 2498/16).</p>
       </div>
-      <ol class="timeline reveal" data-delay="1">
+      <ol class="timeline reveal">
         <li><time datetime="2022-03-19">19 Mar 2022</time><p><b>Act No. 9 of 2022</b> certified.</p></li>
         <li><time datetime="2023-07-17">17 Jul 2023</time><p><b>Data Protection Authority</b> provisions (Part V) in force.</p></li>
         <li><time datetime="2025-10-30">30 Oct 2025</time><p><b>Amendment Act No. 22 of 2025</b> certified.</p></li>
