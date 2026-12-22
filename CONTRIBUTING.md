@@ -26,3 +26,27 @@ If you changed workflows or legal content, re-run the relevant scenarios in `tes
 ## Translations
 
 Sinhala and Tamil versions of user-facing templates are welcome. Mark them as translations for legal review. The Sinhala text of the Act prevails over the English (s. 57).
+
+## Website
+
+The website in `site/` is plain HTML, CSS and a few lines of JavaScript, with no framework and no dependencies.
+
+- **Build and check locally:**
+  ```sh
+  python3 site/build.py
+  ```
+  This writes `_site/` (git-ignored) and fails on broken links, missing assets, missing SEO tags or unfilled placeholders.
+- **Preview at the real GitHub Pages subpath:**
+  ```sh
+  python3 site/build.py --base-url http://localhost:8000/pdpa-sri-lanka/
+  mkdir -p /tmp/pdpa-preview && ln -sfn "$PWD/_site" /tmp/pdpa-preview/pdpa-sri-lanka
+  python3 -m http.server 8000 --directory /tmp/pdpa-preview
+  # open http://localhost:8000/pdpa-sri-lanka/
+  ```
+- **Version and date are not edited by hand.** They come from `metadata.version` and `metadata.legal-status-as-of` in `SKILL.md`.
+- **Deployment.** `.github/workflows/pages.yml` runs on every push to `main` that touches `site/`, `SKILL.md`, the validator or the workflow. It can also be run by hand from the Actions tab (**Run workflow**). It validates the skill, builds the site, uploads it as a Pages artifact, deploys it, then checks that the live page responds.
+- **One-time repository settings** (already done for this repository):
+  - **Settings → Pages → Build and deployment → Source: GitHub Actions.** The same setting by API: `gh api -X POST repos/OWNER/REPO/pages -f build_type=workflow`.
+  - **Settings → Actions → General → Workflow permissions** can stay at the default **Read repository contents**. The workflow asks for `pages: write` and `id-token: write` only in its deploy job.
+  - The `github-pages` environment is created automatically on the first deployment.
+

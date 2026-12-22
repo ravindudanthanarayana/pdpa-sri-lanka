@@ -16,5 +16,5 @@ Manual read of every answer:
 - **08** lists all five instruments.
 - **08 and 11** cite FAQ N.1 and N.3 and label them as guidance, not binding.
 - **11** says the only final rules (No. 1 of 2025) cover DPA staffing, and that breach, DPIA and DPO rules are 2024 drafts, not law.
-- **No answer** presents the 72-hour deadline as binding or asserts a portability right.
+- **No answer** presents the draft 72-hour deadline as binding or asserts a portability right.
 - **08** again adds hedged remarks on India's DPDP Act from model knowledge, marked "verify". This is not covered by the skill's sources.

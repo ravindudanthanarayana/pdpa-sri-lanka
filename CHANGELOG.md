@@ -43,6 +43,11 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - Sections reordered: installation, how to use, capabilities, examples, structure, sources and accuracy policy, limitations, contributing.
 - `npx skills add ravindudanthanarayana/pdpa-sri-lanka -g` is the primary install, with update, list and remove commands. Manual install is in a collapsible section.
 
+### Website
+- New minimal project website in `site/` (static HTML/CSS, no dependencies). Its version and date come from `SKILL.md`.
+- `site/build.py` builds `_site/` and checks links, anchors, assets, SEO and Open Graph tags.
+- `.github/workflows/pages.yml` deploys to GitHub Pages (https://ravindudanthanarayana.github.io/pdpa-sri-lanka/) on push to `main` or on demand.
+
 ### Tests
 - `tests/validate_skill.py` has new checks:
   - check [7b] fails on known-wrong claims: prior transfer approval, a portability right, "no final rules", a localisation requirement, or adequacy decisions;

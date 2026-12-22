@@ -1,6 +1,6 @@
 # Sri Lanka PDPA Skill for AI Coding Agents
 
-**Version 2.1.0** · **Last updated: 22 December 2026**
+**Version 2.1.0** · **Last updated: 22 December 2026** · **Website:** https://ravindudanthanarayana.github.io/pdpa-sri-lanka/
 
 This skill teaches Claude Code (and other AI coding agents) Sri Lanka's data protection law. It covers the **Personal Data Protection Act, No. 9 of 2022**, as amended in 2025. After you install it, you can ask your agent to check your app against the law, fix problems, or write compliance documents. Its answers cite the relevant section of the Act.
 
@@ -138,6 +138,7 @@ The skill is built to be careful, not confident.
 | `assets/templates/` | The 14 document templates |
 | `examples/sample-app/` | A small app with deliberate privacy mistakes, used for testing |
 | `tests/` | The checker and the test scenarios |
+| `site/` | The project website (plain HTML and CSS), published automatically to GitHub Pages |
 
 You never need to open these yourself. The agent reads them when needed.
 
