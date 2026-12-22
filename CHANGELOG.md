@@ -58,6 +58,7 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - GitHub issue forms for bug reports, feature requests, **legal corrections** (official source required) and **translations** (Sinhala/Tamil), plus a pull request template with the validation checklist.
 - Website: new **Contribute** section ("Built in the open. Improved by the community.") in English and Sinhala, linking each issue form directly, and a Contribute link in the menu and footer. The section menu now hides below 1000px wide, as on phones, so the language switcher always fits.
 - `tests/validate_skill.py` fails if the README's version badge or version line differs from `SKILL.md`.
+- **First GitHub release (v2.1.0)**, with `pdpa-sri-lanka.zip` attached: the skill folder ready to upload to Claude.ai or the desktop app. README has a release badge and a download link.
 
 ### Domain
 - The website moved to its own domain, **https://pdpaskill.site** (Sinhala: https://pdpaskill.site/si/). The old GitHub Pages address redirects there. Canonical links, `hreflang`, Open Graph URLs, the sitemap and `robots.txt` all use the new address.

@@ -3,6 +3,7 @@
 # Sri Lanka PDPA Skill for AI Coding Agents
 
 [![License: MIT](https://img.shields.io/github/license/ravindudanthanarayana/pdpa-sri-lanka)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/releases/latest)
 [![Version](https://img.shields.io/badge/version-2.1.0-0062b0)](CHANGELOG.md)
 [![Website](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/actions/workflows/pages.yml/badge.svg)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/actions/workflows/pages.yml)
 [![Contributors](https://img.shields.io/github/contributors/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/graphs/contributors)
@@ -101,7 +102,7 @@ To update later, run `git -C ~/.claude/skills/pdpa-sri-lanka pull`.
 
 Other agents read skills from their own folders: `~/.agents/skills/` (Codex), `~/.cursor/skills/` (Cursor), `~/.copilot/skills/` (GitHub Copilot), `~/.gemini/skills/` (Gemini CLI). Copy or clone the same folder there.
 
-For **Claude.ai or the desktop app**, ZIP the `pdpa-sri-lanka` folder and upload it under **Customize → Skills**. Code execution must be turned on in Settings.
+For **Claude.ai or the desktop app**, download [`pdpa-sri-lanka.zip`](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/releases/latest/download/pdpa-sri-lanka.zip) from the [latest release](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/releases/latest) and upload it under **Customize → Skills**. Code execution must be turned on in Settings.
 
 </details>
 
