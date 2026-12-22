@@ -159,7 +159,7 @@ def check_links(root: Path) -> set[str]:
             if anchor and dest.is_file() and dest.suffix == ".md" and anchor not in anchors_of(dest):
                 err(f"{f.relative_to(root)}: missing anchor #{anchor} in {dest.relative_to(root)}")
         for m in re.finditer(r"(?<![(\w/])(https?://[^\s)<>\]`|]+)", text):
-            urls.add(m.group(1).rstrip(".,;:"))
+            urls.add(m.group(1).rstrip(".,;:*_"))
     return urls
 
 
