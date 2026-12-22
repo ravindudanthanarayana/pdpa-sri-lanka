@@ -1,0 +1,436 @@
+==================================================================
+SOURCE: Data Protection Authority of Sri Lanka, "Frequently Asked Questions on the Personal Data Protection Act, No. 9 of 2022 (as amended)"
+URL: https://dpa.gov.lk/faqs.php
+RETRIEVED: 22 Dec 2026 (HTML page, no publication date shown; 93 FAQs in sections A-O)
+STATUS: Official DPA guidance. Not binding law; the Act prevails.
+Text extracted from the HTML; repeated section labels kept as on the page.
+==================================================================
+
+Frequently Asked Questions on the Personal Data Protection Act, No. 9 of 2022 (as amended)
+Data Protection Authority of Sri Lanka — Official Website FAQ Guide
+Filter by Topic
+Hide
+All
+A. What is PDPA?
+B. Why is it important to protect personal data?
+C. What is the scope of PDPA?
+D. Terminology explained
+E. Terminology – application issues explained
+F. Data Protection Authority of Sri Lanka
+G. Who is responsible for what?
+H. Responsibilities of Controllers
+I. Rights of Individuals
+J. Data Protection Officer (DPO)
+K. Personal Data Breaches
+L. Data Protection Impact Assessments
+M. Processor Obligations
+N. Data Storage and Cross-border Transfers
+O. Penalties
+Showing 93 of 93 FAQs
+Expand all
+|
+Collapse all
+A. What is PDPA?
+1. What is the Personal Data Protection Act (PDPA) of Sri Lanka?
+It is a law that regulates how the personal data of individuals is collected, used, stored, shared, and protected in Sri Lanka. Simply put, it tells organisations how to responsibly handle people's personal information.
+A. What is PDPA?
+2. Why was the PDPA introduced?
+The PDPA was introduced to protect individuals' privacy, prevent the misuse of personal data, and promote responsible data handling by organisations.
+A. What is PDPA?
+3. Which law falls under the purview of the DPA?
+The Personal Data Protection Act, No. 9 of 2022 (as amended).
+A. What is PDPA?
+4. Which provisions of the PDPA come into operation on 1 January 2027?
+Sections 2 and 3, Part I (Processing of Personal Data), and Part III (Controllers and Processors) come into operation on that date.
+B. Why is it important to protect personal data?
+1. Why is protecting personal data important?
+Protecting personal data is important because it safeguards individuals' privacy, security, and autonomy:
+Prevents Identity Theft and Fraud: Personal data such as national ID numbers, bank details, or login credentials can be misused by cybercriminals if not protected.
+Protects Privacy: People have the right to control how their personal information is collected, used, and shared.
+Builds Trust: Organisations that handle data responsibly gain the trust of customers, employees, and partners, fostering stronger relationships.
+Reduces Harm: Misuse of personal data can lead to discrimination, reputational damage, financial loss, or emotional distress.
+Ensures Legal Compliance: Laws like Sri Lanka's PDPA require organisations to protect personal data. Non-compliance can lead to fines, penalties, and legal liability.
+Supports Data Security: Proper protection helps mitigate the risk of data breaches, leaks, and unauthorised access.
+Empowers Individuals: People can make informed choices about sharing information when their data is handled transparently and securely.
+C. What is the scope of PDPA?
+1. Does the PDPA apply to all types of data?
+No. The PDPA applies only to personal data. Data that does not identify an individual—such as company financial records, business contact details, anonymised data, or statistical data—is not covered. Personal data is any information that can identify an individual, either directly or indirectly.
+C. What is the scope of PDPA?
+2. Can you give examples of personal data?
+Examples include names, NIC numbers, passport numbers, phone numbers, email addresses, biometric data, photos, CCTV footage, and IP addresses.
+C. What is the scope of PDPA?
+3. What happens if personal data cannot identify an individual?
+If data cannot identify an individual (for example, anonymised data), it is not regulated by the PDPA.
+C. What is the scope of PDPA?
+4. Is pseudonymised data still considered personal data?
+Yes. Pseudonymised data is still considered personal data if the person holding it can re-identify individuals using reasonable means.
+C. What is the scope of PDPA?
+5. Does the PDPA apply only to Sri Lankan citizens?
+No. The PDPA protects the personal data of all individuals, not just Sri Lankan citizens or residents. If a controller or processor is subject to the PDPA, they must comply with the law when processing the personal data of anyone, including non-citizens and non-residents.
+C. What is the scope of PDPA?
+6. Does the PDPA apply to private companies?
+Yes. All private sector organisations that process personal data must comply with the PDPA.
+C. What is the scope of PDPA?
+7. Does the PDPA apply to government institutions?
+Yes. Government ministries, departments, and public authorities are also subject to the PDPA.
+C. What is the scope of PDPA?
+8. Does the PDPA apply to organisations outside Sri Lanka?
+Yes. The PDPA applies to organisations outside Sri Lanka if they offer goods or services to people in Sri Lanka, or if they monitor or profile the behaviour of people in Sri Lanka to make decisions about them.
+C. What is the scope of PDPA?
+9. Does the PDPA apply in relation to processing personal data for personal use?
+No. The PDPA does not apply to individuals who process personal data solely for personal or household use. However, if personal data is processed as part of a business or professional activity, the PDPA applies.
+Example: Keeping family photos or personal contacts is exempt, whereas a professional photographer posting event photos online must comply with the PDPA.
+D. Terminology explained
+1. Who is a data subject?
+A data subject is the individual whose personal data is being processed by a controller.
+D. Terminology explained
+2. Who is a data controller?
+A controller is a person or organisation that decides why (purpose) and how (means) personal data is processed. For example, a bank, school, or salon that decides what customer data to collect and for what purpose is a controller.
+D. Terminology explained
+3. Who is a data processor?
+A processor is a person or organisation that processes personal data on behalf of a controller, without deciding why or how the data is used. Employees of the controller are not processors. If a processor begins deciding the purpose or method of processing, it becomes a controller for that specific activity.
+D. Terminology explained
+4. Who is a Data Protection Officer (DPO)?
+A Data Protection Officer (DPO) is a person appointed by an organisation to oversee and ensure compliance with data protection laws, including Sri Lanka's PDPA. Even when a DPO is appointed, the organisation remains responsible for complying with the Act; the DPO supports compliance but does not replace organisational accountability.
+D. Terminology explained
+5. What is meant by "processing" of personal data?
+Processing includes any action performed on personal data, such as collecting, storing, using, sharing, updating, or deleting it.
+D. Terminology explained
+6. What is a personal data breach?
+A personal data breach is any accidental or unlawful loss, disclosure, or access to personal data.
+D. Terminology explained
+7. What is valid consent under the PDPA?
+Valid consent must be freely given, informed, clear, and provided through a written declaration or an action that clearly affirms consent.
+D. Terminology explained
+8. What is Data Protection Impact Assessment (DPIA)?
+A Data Protection Impact Assessment (DPIA) is a structured process used to identify and assess risks relating to compliance with core processing obligations of a controller under Part I of the Act, and risks relating to individuals' rights and freedoms as recognised under Part II of the Act, before carrying out certain high-risk personal data processing activities.
+D. Terminology explained
+9. What is a DPMP?
+A Data Protection Management Programme (DPMP) is a mandatory framework for controllers under Section 12 of the PDPA. It is an internal policy and procedural system that explains how an organisation ensures compliance with the PDPA. Ideally, it is approved at the highest management levels and periodically reviewed and updated.
+E. Terminology – application issues explained
+1. What is the main difference between a controller and a processor?
+The controller decides the purpose and method of processing, while the processor follows the controller's instructions.
+E. Terminology – application issues explained
+2. Can an organisation be both a controller and a processor?
+Yes. An organisation can act as either a controller or a processor depending on the circumstances, acting as a controller for one particular processing activity and a processor for a different processing activity.
+Example: A telecom operator is a controller when onboarding customer data and managing individual subscribers for billing and other services. However, the same telecom operator acts as a processor when a third-party enterprise uses its cloud-based contact centre solution, as the operator provides only infrastructure, routing, and storage according to the customer's instructions, while the customer (as controller) decides why calls are recorded, how long recordings are kept, and how analytics are used.
+E. Terminology – application issues explained
+3. Are employees considered data processors?
+No. Employees processing data as part of their job duties are not considered processors.
+E. Terminology – application issues explained
+4. Is consent always required to process personal data?
+No. Consent is one of several lawful bases. Other lawful bases include legal obligations, contractual necessity, legitimate interests, and vital interests of the data subject. Controllers must identify an appropriate lawful basis depending on the circumstances of each case.
+E. Terminology – application issues explained
+5. Can silence or inaction be treated as consent?
+No. Silence or inactivity does not amount to valid consent.
+E. Terminology – application issues explained
+6. If a company is required to collect personal data to comply with Know-Your-Customer (KYC) or Customer Due Diligence obligations, is additional consent from the data subject required?
+No. Where personal data is processed to comply with a legal obligation imposed on the controller (such as KYC or Customer Due Diligence requirements), consent is not the appropriate lawful basis, and additional consent is not required. However, the controller must still comply with other PDPA obligations, including transparency, data minimisation, purpose limitation, and security safeguards.
+E. Terminology – application issues explained
+7. If an employer monitors its enterprise network to ensure security and integrity (including employees' internet usage during office hours), is employee consent required?
+Not necessarily. If the monitoring is carried out strictly as a necessary and proportionate measure to protect the security and integrity of the enterprise network, it may be justified on the basis of the employer's legitimate interests without employee consent.
+However, the employer (as controller) must ensure that:
+Monitoring is limited to what is necessary for the stated security purpose;
+Employees are clearly informed about the monitoring;
+Appropriate safeguards are in place to protect employee privacy; and
+Employees' rights under the PDPA are respected.
+Monitoring must not be excessive or intrusive, nor should it be used for unrelated purposes.
+F. Data Protection Authority of Sri Lanka
+1. What is the Data Protection Authority?
+It is the exclusive regulatory authority responsible for enforcing the PDPA in Sri Lanka.
+F. Data Protection Authority of Sri Lanka
+2. Why was the Data Protection Authority established?
+The Authority was established to oversee compliance, protect individual rights, and enforce the Personal Data Protection Act.
+F. Data Protection Authority of Sri Lanka
+3. What is the role of the Data Protection Authority?
+Its role includes monitoring compliance, handling complaints, conducting investigations, and imposing penalties.
+F. Data Protection Authority of Sri Lanka
+4. Who does the Data Protection Authority regulate?
+It regulates controllers and processors in both the public and private sectors.
+G. Who is responsible for what?
+1. Who is responsible if personal data is misused?
+The data controller is primarily responsible for ensuring lawful and secure processing.
+G. Who is responsible for what?
+2. Who is responsible for maintaining accuracy of the personal data? Controllers or data subjects?
+Controllers must actively maintain the accuracy of the personal data they process and promptly correct or delete any information that is inaccurate or out of date. This is a core data protection obligation under Section 8 of the PDPA and cannot be assigned to data subjects. To ensure accuracy, controllers may send periodic reminders to data subjects to update their data or implement data validation techniques.
+H. Responsibilities of Controllers
+1. What does "lawful processing" mean?
+Lawful processing means processing personal data based on a valid legal basis recognised under the PDPA.
+H. Responsibilities of Controllers
+2. What is the difference between Schedule I and Schedule II in PDPA?
+Schedule I: Applies to general personal data.
+Schedule II: Applies only to special categories of personal data.
+H. Responsibilities of Controllers
+3. Can you explain more about what is in Schedule I of PDPA?
+Schedule I of Sri Lanka's PDPA sets out the general lawful bases for processing ordinary personal data (when and why personal data can be processed lawfully). Common lawful bases under Schedule I include:
+Consent of the data subject;
+Performance of a contract with the data subject, or taking steps required before entering into a contract;
+Compliance with a legal obligation imposed on the controller;
+Protection of the vital interests of an individual;
+Performance of a task carried out in the public interest or under legal authority; and
+Legitimate interests of the controller or a third party (unless overridden by the data subject's rights).
+H. Responsibilities of Controllers
+4. Can you explain more about what is in Schedule II of PDPA?
+Schedule II of Sri Lanka's PDPA sets out the lawful bases for processing special categories of personal data—such as health data, biometric data, genetic data, religious beliefs, and political opinions. Common lawful bases under Schedule II include:
+Explicit consent of the data subject;
+Employment-related obligations or rights (e.g., labour or social security laws);
+Protection of vital interests (life-threatening or emergency situations);
+Establishment, exercise, or defence of legal claims;
+Public interest, where authorised by law;
+Healthcare or public health purposes, by professionals under confidentiality obligations; and
+Research or statistical purposes, subject to safeguards.
+Key Point: To process special categories of personal data, a controller must meet an applicable condition in both Schedule I and Schedule II. Where processing is based on consent, the relevant requirements in Schedule III must also be met.
+H. Responsibilities of Controllers
+5. Do controllers need to maintain records of processing activities (ROPA) for personal data?
+Controllers are required to maintain duly catalogued records on how they comply with obligations under Part I of the Act (such as lawful basis, purpose specification, and retention limits). Maintaining a ROPA serves as a useful tool to demonstrate this compliance.
+H. Responsibilities of Controllers
+6. Does the PDPA set a minimum retention period for personal data?
+No. The PDPA does not prescribe a minimum retention period. Controllers may decide how long to retain personal data based on their legal, regulatory, and operational requirements, usually documented through an internal data retention policy.
+H. Responsibilities of Controllers
+7. Should a controller provide its data protection notice in the local languages for customers?
+Yes. It is recommended to make data protection notices available in Sinhala and Tamil to ensure customers (data subjects) can understand them.
+H. Responsibilities of Controllers
+8. Must all controllers mandatorily use encryption, pseudonymisation, and access controls to protect personal data?
+No. Controllers must apply security measures based on a risk-based approach, using technical safeguards appropriate to the sensitivity and risk level of the personal data.
+H. Responsibilities of Controllers
+9. What measures should controllers take once personal data has reached its retention period?
+Once the purpose for which personal data was collected has been fulfilled, controllers must ensure that the data is securely disposed of or irreversibly anonymised, in line with the PDPA's storage limitation and security obligations. Appropriate measures include:
+Shredding or securely destroying physical records; and
+Permanently deleting or anonymising electronic records.
+Controllers must take reasonable technical and organisational steps to prevent unauthorised access, recovery, or misuse of personal data during and after disposal.
+H. Responsibilities of Controllers
+10. What should be included in an agreement when a controller outsources processing activities to a third party?
+When a controller outsources processing, there must be a binding written agreement between the controller and the processor clearly setting out the scope, nature, and purpose of the processing and any obligations of the controller under the PDPA. At a minimum, the contract should require the processor to:
+Process personal data only on the controller's instructions;
+Implement appropriate technical and organisational security measures;
+Maintain confidentiality;
+Assist the controller in responding to data subject requests;
+Support the controller in managing personal data breaches; and
+Ensure that adequate safeguards are maintained throughout the processing chain (including any sub-processors).
+Even with such an agreement in place, the controller remains ultimately accountable for compliance with the PDPA, subject to oversight by the Data Protection Authority of Sri Lanka.
+H. Responsibilities of Controllers
+11. Can a controller use personal data, originally collected for medical diagnosis, for scientific research even if this secondary purpose was not stated at the time of collection?
+Yes. A controller may use personal data collected for medical diagnosis for scientific research, even if this secondary purpose was not stated at collection, because such further processing is not considered incompatible with the original purpose.
+H. Responsibilities of Controllers
+12. Can a controller process personal data obtained from publicly available sources without informing the data subject?
+No. Even when personal data is collected from publicly available sources, the controller is required under the PDPA to inform the data subject. Controllers must notify data subjects about:
+The purpose of processing;
+The legal basis for processing;
+The categories of personal data involved; and
+The rights available to the data subject.
+H. Responsibilities of Controllers
+13. What must be done before sending marketing messages that promote a product or service under the PDPA?
+Before sending any promotional or marketing message, the controller must obtain the data subject's prior consent. Additionally, every such message must provide the recipient with a clear and easy way to opt out of receiving future marketing communications, under the oversight of the Data Protection Authority of Sri Lanka.
+H. Responsibilities of Controllers
+14. Does the PDPA apply when an election candidate sends promotional messages to voters?
+Yes. The PDPA applies to all persons and entities that process personal data, including election candidates. Regardless of whether the sender is an individual or an organisation, candidates sending promotional messages to voters must:
+Have a lawful basis for processing personal data (such as consent); and
+Respect opt-out requests from recipients.
+H. Responsibilities of Controllers
+15. Does the PDPA establish a Do-Not-Call Registry?
+No. The PDPA does not create a national Do-Not-Call Registry. However, organisations are required to maintain their own internal mechanisms to respect data subjects' preferences regarding direct marketing, including recording opt-out requests and ensuring individuals who have opted out are not contacted again for marketing purposes.
+Individuals hold key rights under the PDPA, including the rights of access, correction, deletion, objection, and protection against unfair automated decisions.
+I. Rights of Individuals
+1. Does the PDPA give data subjects the right to access their personal data held by a controller?
+Yes. Data subjects have the right to request access to their personal data held or processed by a controller. Upon request, the controller must confirm whether it processes the individual's personal data, provide access to that data, and supply key supporting information, including:
+The purpose of processing;
+The categories of personal data involved;
+The period for which the data will be retained; and
+The recipients or categories of recipients to whom the data has been disclosed.
+I. Rights of Individuals
+2. When can a data subject request correction (rectification) of their personal data?
+A data subject may request rectification where their personal data held by a controller is inaccurate or incomplete. Once the controller verifies the request, it must correct or complete the data without undue delay. The data subject may be asked to provide reasonable evidence supporting the claim that the data is inaccurate or incomplete.
+I. Rights of Individuals
+3. If a data subject withdraws consent, does this invalidate processing already carried out based on that consent?
+No. Withdrawal of consent does not affect the lawfulness of processing carried out before consent was withdrawn; any processing done while valid consent was in place remains lawful.
+I. Rights of Individuals
+4. Do data subjects have the right to request erasure (deletion) of their personal data under the PDPA? Are there any exceptions?
+Yes. Data subjects may request erasure of their personal data in certain situations, including when:
+The controller is processing the personal data in violation of obligations under Sections 5 to 11 of the Act;
+Consent has been withdrawn; or
+An order is issued by a competent court or required by another law.
+Exceptions: Controllers may refuse to erase personal data where continued processing is still necessary:
+In the interest of national security or public order;
+For any inquiry, investigation, or procedure carried out under any written law;
+For the prevention, detection, investigation, or prosecution of criminal offences;
+To safeguard the rights and freedoms of other persons under any written law;
+To process personal data under any law;
+Where the controller is unable to delete the data due to technical and operational impossibility; or
+Where the controller is unable to verify the identity of the data subject making the request.
+In such cases, the controller may continue to retain and process the data, but only to the extent necessary for those purposes.
+I. Rights of Individuals
+5. Can a data subject object to the processing of their personal data under the PDPA?
+Yes. A data subject has the right to object to processing based on the public interest or the legitimate interests of the controller (for example, an employee objecting to workplace CCTV monitoring used for fraud prevention).
+Once an objection is raised, the controller must assess whether an exemption under Section 17 of the PDPA applies that constitutes compelling legitimate grounds to continue processing overriding the data subject's interests, rights, and freedoms. If no such exemption exists, the processing must stop.
+I. Rights of Individuals
+6. When is a data subject limited from exercising the right to review an automated individual decision under the PDPA?
+A data subject may be restricted from requesting a review of an automated decision where that decision is:
+Necessary for entering into or performing a contract with the controller;
+Authorised by law;
+Based on the data subject's explicit consent; or
+Permitted by the Data Protection Authority.
+Even in these situations, the controller must apply appropriate safeguards (as determined by the Authority) to protect the data subject's rights and freedoms, such as transparency measures or the ability to express views.
+I. Rights of Individuals
+7. Can a data subject object to automated individual decision-making, including profiling?
+Yes, in certain cases. A data subject may object to automated individual decision-making (including profiling) where processing is based on a task carried out in the public interest or the legitimate interests pursued by the controller. Once an objection is raised, the controller must stop the automated processing unless it demonstrates compelling legitimate grounds that override the data subject's rights and interests.
+I. Rights of Individuals
+8. Is there a statutory time limit for controllers to respond to data subject requests under the PDPA?
+Yes. Controllers must respond to a data subject's request within one month from the date the request is received.
+If the request is complex or if multiple requests are made, the controller may extend this period by up to two additional months, provided the data subject is informed of the extension and the reasons for the delay. If a data subject believes the controller is seeking an extended period unreasonably, a complaint can be made to the Data Protection Authority.
+I. Rights of Individuals
+9. Can controllers charge a fee when data subjects exercise their rights under the PDPA?
+Generally, no. Controllers are not permitted to charge a fee for responding to data subject requests. While the Act allows for limited exceptions to be specified by the Data Protection Authority of Sri Lanka in the near future, controllers should treat data subject requests as free of charge until such guidance is issued.
+I. Rights of Individuals
+10. Does the PDPA give data subjects the right to data portability?
+No. Sri Lanka's PDPA does not currently provide data subjects with a right to receive their personal data in a structured, commonly used, and machine-readable format, and to transfer that data to another controller.
+I. Rights of Individuals
+11. How should controllers verify the identity of a data subject making a request under the PDPA?
+Controllers must take reasonable steps to verify the identity of a data subject before acting on any request to ensure personal data is not disclosed to unauthorised persons. While additional information may be requested to confirm identity, verification measures must be:
+Appropriate to the circumstances; and
+Not excessive or designed to discourage the exercise of data subject rights.
+I. Rights of Individuals
+12. Can a controller refuse a data subject's request, and on what grounds?
+Yes. A controller may refuse a data subject's request where:
+Fulfilling the request would negatively affect the rights and freedoms of others;
+Compliance would conflict with a statutory obligation;
+The request prejudices any inquiry, investigation, or procedure carried out under any written law;
+The request would interfere with the prevention, detection, investigation, or prosecution of criminal offences;
+Refusal is necessary to safeguard the rights and freedoms of other persons under any written law;
+The request would interfere with the requirement to process personal data under any law;
+The controller is unable to give effect to the right due to an internal technical and operational impossibility;
+The controller is unable to verify the identity of the data subject making the request; or
+Processing is necessary for national security or public order.
+Even when refusing a request, controllers must provide clear reasons for the refusal (unless disclosure is prohibited by other laws) and inform the data subject of any available remedies.
+I. Rights of Individuals
+13. Must controllers inform data subjects about the outcome of their requests, including reasons for refusal?
+Yes. Controllers must notify data subjects in writing about the outcome of their requests, confirming whether the request has been fulfilled or providing the reasons for refusal. In cases of refusal, controllers must also inform the data subject of their right to lodge an appeal with the Data Protection Authority of Sri Lanka.
+I. Rights of Individuals
+14. What remedies are available if a controller fails to comply with a data subject's rights under the PDPA?
+If a controller does not comply with a data subject's rights, the data subject may:
+Lodge an appeal with the Data Protection Authority of Sri Lanka, which may inquire into the appeal and, if necessary, impose corrective measures on the controller; and
+Seek compensation for any damage suffered due to the controller's non-compliance.
+I. Rights of Individuals
+15. What can a data subject do if they are not satisfied with the decision of the Data Protection Authority on an appeal?
+If a data subject is dissatisfied with the Authority's decision, they may file an appeal with the Court of Appeal within 30 days from the date of the Authority's decision.
+J. Data Protection Officer (DPO)
+1. Who is a DPO?
+A Data Protection Officer (DPO) is a person appointed by an organisation to oversee and ensure compliance with data protection laws, including Sri Lanka's PDPA.
+J. Data Protection Officer (DPO)
+2. What does a DPO do?
+A DPO is responsible for:
+Advising the organisation on its obligations under the PDPA;
+Monitoring compliance with data protection laws and internal policies;
+Providing guidance on Data Protection Impact Assessments (DPIAs);
+Acting as a contact point for the Data Protection Authority of Sri Lanka; and
+Handling queries and complaints from data subjects.
+J. Data Protection Officer (DPO)
+3. Who can be appointed as a Data Protection Officer (DPO)?
+A DPO must be a person with appropriate knowledge and experience in data protection law and practices, taking into account the nature and complexity of the organisation's data processing activities. The DPO may be an employee of the organisation or an external individual or organisation. In all cases, the DPO should ideally:
+Be able to perform their duties independently;
+Not receive instructions on how to carry out those duties; and
+Avoid any role that creates a conflict of interest with the organisation's data protection responsibilities.
+J. Data Protection Officer (DPO)
+4. Who is ultimately responsible for personal data? DPO or the organisation?
+Even when a DPO is appointed, the organisation remains responsible for complying with the PDPA. The DPO supports compliance but does not replace organisational accountability.
+J. Data Protection Officer (DPO)
+5. Can a controller or processor outsource the role of Data Protection Officer (DPO) to a third party?
+Yes. The PDPA allows controllers and processors to appoint an external person or organisation as their Data Protection Officer if such person or entity can perform the statutory tasks of a DPO. Outsourcing does not transfer accountability; the controller or processor remains fully responsible for compliance with the PDPA.
+J. Data Protection Officer (DPO)
+6. Is every controller or processor required to appoint a Data Protection Officer (DPO)?
+No. Mandatory DPO appointment applies only to:
+Public authorities (such as Government Ministries and Departments);
+Organisations whose core activities involve regular and systematic monitoring of data subjects at a specific scale; or
+Organisations whose core activities involve a specific scale of processing of special categories of personal data.
+Additional thresholds and criteria for mandatory DPO appointment may be specified through Regulations issued by the Data Protection Authority of Sri Lanka.
+K. Personal Data Breaches
+1. What is a data breach?
+A data breach is a security incident that results in personal data being accidentally or unlawfully accessed, lost, altered, disclosed, or destroyed. Under Sri Lanka's PDPA, a personal data breach includes any:
+Unauthorised access to personal data;
+Unauthorised disclosure of personal data;
+Accidental loss of personal data; or
+Destruction or alteration of personal data.
+K. Personal Data Breaches
+2. Can you give some examples of Data Breaches?
+Sending personal information to the wrong email address;
+Losing a laptop or USB device containing personal data;
+A hacker gaining access to a database; or
+Publishing confidential information publicly by mistake.
+K. Personal Data Breaches
+3. Why does a personal data breach matter?
+A data breach can lead to identity theft or fraud, financial loss, reputational damage, and emotional distress. Under the PDPA, organisations must have procedures in place to detect, manage, and respond to breaches, and may need to notify affected individuals and the Data Protection Authority of Sri Lanka where required.
+K. Personal Data Breaches
+4. Does accidental loss of customer data count as a personal data breach under the PDPA?
+Yes. Even unintentional incidents (such as losing files or misplacing devices) qualify as personal data breaches and must be handled in accordance with PDPA requirements.
+L. Data Protection Impact Assessments
+1. What is Data Protection Impact Assessment (DPIA)?
+A Data Protection Impact Assessment (DPIA) is a structured process used to identify and assess risks to achieving the core processing obligations under Part I of the Act and individuals' rights and freedoms as recognised under Part II of the Act before carrying out certain high-risk personal data processing activities. A DPIA helps an organisation to:
+Identify potential risks to personal data;
+Assess the impact of those risks on individuals; and
+Put safeguards in place to reduce or eliminate those risks.
+L. Data Protection Impact Assessments
+2. When is a DPIA required?
+Under Sri Lanka's PDPA, a DPIA is required where processing is likely to result in a high risk, such as:
+Large-scale processing of sensitive personal data;
+Systematic monitoring of individuals;
+Use of new or emerging technologies; or
+Extensive profiling or automated decision-making.
+L. Data Protection Impact Assessments
+3. Why is DPIA important?
+A DPIA is a preventive risk assessment tool that promotes proactive compliance, accountability, stronger data protection controls, and reduced risk of harm to individuals before high-risk processing begins.
+L. Data Protection Impact Assessments
+4. Must a controller carry out a Data Protection Impact Assessment (DPIA) for every processing activity?
+No. A DPIA is required only where the processing is likely to result in a high risk to the rights and freedoms of data subjects (such as use of new or emerging technologies, large-scale processing of sensitive personal data, or systematic monitoring of individuals), in line with relevant rules issued by the Data Protection Authority of Sri Lanka.
+L. Data Protection Impact Assessments
+5. Does a controller need approval from the Data Protection Authority for a Data Protection Impact Assessment (DPIA)?
+No. Controllers are not required to routinely submit their DPIA or seek approval from the Data Protection Authority of Sri Lanka. However, the Authority may request access to a DPIA as part of a compliance assessment or investigation, in which case controllers must provide it.
+L. Data Protection Impact Assessments
+6. When must a controller consult the Data Protection Authority before starting a high-risk processing activity?
+A controller must consult the Data Protection Authority before carrying out processing where the activity involves systematic and extensive evaluation of personal data (including special categories of data or profiling), or systematic monitoring of publicly accessible areas or telecommunication networks, in the context of national security, public order, or public health.
+M. Processor Obligations
+1. What are the main statutory obligations of a processor under the PDPA?
+Under the PDPA, a processor must:
+Process personal data only in accordance with written instructions from the controller;
+Ensure that all staff handling personal data maintain confidentiality and apply appropriate security measures;
+Allow the controller to verify compliance (for example, through audits requested in writing); and
+Once processing services are completed, return or securely delete all personal data, as instructed by the controller.
+Processors must follow these obligations strictly, while the controller remains ultimately accountable for compliance under the Act.
+M. Processor Obligations
+2. Is a processor responsible to the controller for any acts or omissions of its sub-processor?
+Yes. The processor remains responsible to the controller for the acts or omissions of its sub-processor relating to PDPA obligations and contractual undertakings with the controller.
+N. Data Storage and Cross-border Transfers
+1. Does the PDPA mandate personal data to be stored within Sri Lanka (data localisation)?
+No. The PDPA does not impose any mandatory data localisation requirements. Controllers and processors are free to decide whether personal data is stored locally or overseas, provided that any cross-border transfers comply with the safeguards and transfer mechanisms specified by the Data Protection Authority of Sri Lanka.
+N. Data Storage and Cross-border Transfers
+2. Does storing personal data locally fully satisfy the confidentiality and integrity requirements under Section 10 of the PDPA?
+No. Simply localising personal data does not by itself meet Section 10 requirements. Regardless of whether data is stored on local servers or in the cloud, the controller must implement appropriate technical and organisational measures to ensure the confidentiality and integrity of personal data.
+N. Data Storage and Cross-border Transfers
+3. Does a controller or processor need prior approval from the Data Protection Authority to transfer personal data outside Sri Lanka?
+No. Prior approval is not required. However, before making such a transfer, controllers and processors must put in place an approved transfer mechanism or instrument specified by the Authority (unless a statutory exemption applies).
+N. Data Storage and Cross-border Transfers
+4. Can the subject Minister arbitrarily determine that certain categories of personal data be hosted locally by a particular Government Ministry or Department?
+No. Under the PDPA, this power may be exercised only where:
+A request is made by the Data Protection Authority of Sri Lanka or by a public authority acting as a controller or processor; and
+The decision is taken in consultation with the relevant statutory or regulatory body.
+O. Penalties
+1. Can the Data Protection Authority impose penalties on controllers or processors for violations of the PDPA?
+Yes. The Data Protection Authority of Sri Lanka may impose administrative penalties on a controller or processor if they fail to comply with a corrective measure or direction issued by the Authority to remedy non-compliance.
+O. Penalties
+2. What is the maximum penalty that can be imposed for violating the PDPA?
+The Data Protection Authority of Sri Lanka may impose an administrative fine of up to LKR 10 million for each failure to comply with a corrective order issued by the Authority. If a controller or processor has already been fined and continues to ignore the Authority's directions, an additional penalty of twice the amount of the previous fine may be imposed for each further violation.
+O. Penalties
+3. Is there a limit on the compensation that may be ordered for an aggrieved data subject?
+No. There is no statutory cap on the amount of compensation that the Data Protection Authority of Sri Lanka may direct a controller or processor to pay to an aggrieved data subject; the amount is determined based on the circumstances of each case and the harm suffered.
+O. Penalties
+4. Can directors or officers be held personally liable under the PDPA?
+Yes. Directors and other officers of a controller or processor may be held personally liable for penalties imposed by the Authority if a violation of a corrective order occurred with their consent, with their connivance, or due to their wilful neglect.
+O. Penalties
+5. What factors does the Data Protection Authority consider when deciding the amount of a penalty?
+When determining the amount of a penalty, the Data Protection Authority of Sri Lanka may take into account:
+Seriousness and duration of the violation: Such as the nature and scale of processing, how many people were affected, and the level of harm caused;
+Steps taken to reduce harm: Actions taken by the controller or processor to limit damage to data subjects;
+Effectiveness of the data protection programme: Including how well the organisation implemented its Data Protection Management Programme (DPMP);
+Cooperation with the Authority: Efforts made to correct the violation and reduce its impact;
+Type of personal data involved: Especially whether sensitive categories of data were affected;
+How the violation was discovered: Including whether it was voluntarily reported and how promptly;
+Previous violations: Any history of non-compliance under the PDPA; and
+Other relevant factors: Such as financial benefits gained or losses avoided because of the violation.

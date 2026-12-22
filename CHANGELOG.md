@@ -1,5 +1,54 @@
 # Changelog
 
+## 2.1.0 — 2026-12-22
+
+Second verification pass against official sources on 22 Dec 2026: DPA website (all lists, FAQ, media releases) and the Government Printer's Extra Gazette register.
+
+### Legal findings and corrections
+- **No new law since 2.0.0.**
+  - No amendment, commencement order, or final compliance rule or regulation.
+  - Parts II, IV and VII still have no commencement date.
+  - The newest PDPA gazette is still No. 2498/16.
+  - The 18 Dec 2026 directive is still the only final instrument with duties for controllers.
+- **Correction: final rules do exist.**
+  - The **Personal Data Protection (Cadre Positions and Scheme of Recruitment) Rules No. 1 of 2025** (Gazette Ext. No. 2456/43, 2 Oct 2025, made under s. 52) are the Authority's first rules. They cover DPA staffing only.
+  - 2.0.0 wrongly said "no rules (s. 52) are final" and that the s. 52(2) window ended "with no final rules". The corrected statement is "no rules or regulations that impose compliance duties are final".
+  - Gazette No. 2445/23 (15 Jul 2025, "Scheme of Recruitment") is recorded; the Government Printer offers no downloadable text for it.
+- **Added the DPA's official FAQ** (93 questions, https://dpa.gov.lk/faqs.php) as 📘 official guidance.
+  - Snapshot: `references/source/dpa-guidance/`.
+  - Digest checked against the Act: `references/legal/dpa-instruments.md` §B.
+  - The digest flags where the FAQ is looser than the Act: Sch. V notice exceptions, Part IV not in force, and the s. 38(6) reverse burden on directors.
+- **Positions taken from the FAQ:**
+  - no data localisation (N.1);
+  - no prior DPA approval for transfers (N.3);
+  - no data portability right (I.10);
+  - risk-based security, so encryption is an example rather than mandatory (H.8);
+  - KYC rests on legal obligation (E.6);
+  - employee network monitoring can rest on legitimate interests (E.7);
+  - no Do-Not-Call registry (H.15);
+  - Sinhala and Tamil notices recommended (H.7).
+- **Directive publication facts:**
+  - Only an English text exists; the Sinhala and Tamil links on dpa.gov.lk point to Gazette 2498/16.
+  - The directive is not in the Gazette, which the Act does not require for directives.
+  - New open question: amended s. 26(2) relies on s. 33(c), whose wording covers directives to a *specific* controller.
+
+### Skill
+- New status marker **📘 official DPA guidance (not binding)**, added to SKILL.md, the checklist, the hosting guide and the audit template.
+- `SKILL.md`: version 2.1.0, new facts (localisation, approval, portability, risk-based security), and the corrected rules statement.
+- Updated: `references/engineering/dev-checklist.md` (§1, §7, §10, §15, §16), `references/engineering/cross-border-and-hosting.md`, `references/legal/glossary-and-faq.md` (8 new Q&As), and the templates `privacy-notice`, `dsr-procedure`, `cross-border-transfer-assessment` and `compliance-audit-report`.
+- `references/legal/source-register.md` rebuilt. Each source now lists issuer, date, legal status, what it supersedes, local copy, URL and last-verified date. There is a new Superseded section.
+
+### README
+- Opens with name, version and last-updated date.
+- Sections reordered: installation, how to use, capabilities, examples, structure, sources and accuracy policy, limitations, contributing.
+- `npx skills add ravindudanthanarayana/pdpa-sri-lanka -g` is the primary install, with update, list and remove commands. Manual install is in a collapsible section.
+
+### Tests
+- `tests/validate_skill.py` has new checks:
+  - check [7b] fails on known-wrong claims: prior transfer approval, a portability right, "no final rules", a localisation requirement, or adequacy decisions;
+  - it requires every status marker in the SKILL.md legend.
+- New scenario `11-dpa-faq-positions`.
+
 ## 2.0.0 — 2026-12-22
 
 ### Legal updates

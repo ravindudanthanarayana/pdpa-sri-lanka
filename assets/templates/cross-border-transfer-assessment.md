@@ -3,7 +3,8 @@ Cross-border processing impact assessment — PDPA s. 26(2) + FINAL Personal Dat
 (Instruments for Cross-Border Data Flows) Directives No. 1 of 2026 (18 Dec 2026), directives 2–5, 7, 9.
 One per recipient (vendor) and destination country. Use it (a) as the instrument itself under
 directive 2(e)/5, or (b) to record which other instrument (agreement, BCRs, code, certification) you rely on
-and whether it meets directive 4. Keep a copy ready for the DPA (directive 9). Not legal advice.
+and whether it meets directive 4. Keep a copy ready for the DPA (directive 9). No prior DPA approval is needed
+(DPA FAQ N.3, official guidance). The directive was published in English only (checked 22 Dec 2026). Not legal advice.
 -->
 
 # Cross-Border Processing Impact Assessment — [RECIPIENT] / [COUNTRY]

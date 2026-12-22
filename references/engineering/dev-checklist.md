@@ -2,7 +2,7 @@
 
 Each legal duty is translated into concrete things to check in code, schemas, infrastructure and product. Use this file for code reviews (Workflow 1) and feature design (Workflow 2).
 
-**Legend:** 🟢 in force from 1 Jan 2027 · 🟡 not yet in force (build now; it will be switched on by a future Gazette) · 📜 final DPA instrument · 📝 based on a DPA **draft** (direction of travel, not final) · 💡 engineering recommendation (good practice, not a legal requirement)
+**Legend:** 🟢 in force from 1 Jan 2027 · 🟡 not yet in force (build now; it will be switched on by a future Gazette) · 📜 final DPA instrument · 📘 official DPA guidance (FAQ, circulars; not binding) · 📝 based on a DPA **draft** (direction of travel, not final) · 💡 engineering recommendation (good practice, not a legal requirement)
 
 How to run a review with this checklist: `references/engineering/review-playbook.md`. Code for the fixes: `references/engineering/implementation-patterns.md`.
 
@@ -28,6 +28,7 @@ Severity used in review reports:
 - [ ] Legitimate interests (f) explicitly covers fraud prevention and network or information security, if strictly necessary (Sch. I(h)(iii)–(iv)). It is weaker where the person is a **child**.
 - [ ] **Special categories** need a **Schedule II** condition: health, biometrics for unique ID, genetic data, race or ethnicity (including photos indicating it), political opinions, religious or philosophical beliefs, sex life or orientation, criminal data, **any data relating to a child (<16)**.
 - [ ] Children's data: special category. Consent means **parent or guardian** consent (Sch. II(a)). Ask for age or date of birth only if needed; add a guardian-consent flow.
+- [ ] KYC / customer due diligence data rests on **legal obligation** (c), not consent (📘 FAQ E.6). Employee network-security monitoring can rest on legitimate interests if it is proportionate and disclosed (📘 FAQ E.7).
 - [ ] Code check: there is a `lawful_basis` / `purpose` record per processing activity (data inventory), not just "we have a privacy policy".
 
 ## 2. Consent done properly (Sch. III, s. 56 "consent") 🟢
@@ -71,7 +72,7 @@ Severity used in review reports:
 
 ## 7. Security: integrity and confidentiality (s. 10) 🟢
 
-The Act names **encryption, pseudonymisation, anonymisation, access controls**.
+The Act names **encryption, pseudonymisation, anonymisation, access controls** as examples of "appropriate" measures. The DPA reads s. 10 as **risk-based**: no single control is mandatory everywhere (📘 FAQ H.8). Use the controls below for anything sensitive 💡.
 
 - [ ] TLS everywhere. No personal data over plain HTTP.
 - [ ] Encryption at rest (managed DB encryption) **plus** field-level encryption for high-risk fields: NIC/passport numbers, health, financial data, biometrics, children's data.
@@ -121,6 +122,7 @@ At the point of collection, give **in writing or electronically, concise, transp
 - [ ] **Withdraw consent / object** (s. 14): toggles that stop processing; objection handling for public-task or legitimate-interest processing.
 - [ ] **Rectify / complete** (s. 15): edit flows; admin correction. If the data is under a legal hold, freeze it instead of editing.
 - [ ] **Erase** (s. 16): delete or anonymise across DB, storage, search index, caches, analytics and processors; backups age out. Grounds: unlawful processing, consent withdrawn, or a legal or court order.
+- [ ] **No portability right** exists in Part II (📘 FAQ I.10). A machine-readable export is optional 💡, but it doubles as the access-request (s. 13) export.
 - [ ] **Automated decision review** (s. 18): human review path for solely-automated decisions with irreversible, continuous impact (credit scoring, automatic account bans, AI screening of job applicants).
 - [ ] **Clock:** respond in writing **within one month**, extendable by two more months (max three) with notice before the first month ends (amended s. 17(1)–(1B)).
 - [ ] **Free of charge** by default (amended s. 17(6)).
@@ -180,6 +182,7 @@ As **processor** (freelancer, agency, B2B SaaS):
 - [ ] Onward transfer to a recipient outside the Act's reach (s. 2(1)): **board oversight + annual report** (directive 7).
 - [ ] Copies of instruments (and any annual reports) are **ready to give the DPA** (directive 9).
 - [ ] Practical baseline: **vendor processor agreement signed**, checked against directive 4 + **a cross-border processing impact assessment per vendor and region** + **privacy notice discloses the transfer** (Sch. V 1(h)). Template: `assets/templates/cross-border-transfer-assessment.md`.
+- [ ] **No localisation and no prior DPA approval** are required (📘 FAQ N.1, N.3). The instrument must exist **before** data moves.
 - [ ] Derogations (s. 26(3)): explicit informed consent; contract necessity; legal claims; public interest; emergency; transit only. Don't rely on these as your main basis.
 - [ ] Public authorities: check whether the Minister has prescribed restricted categories (s. 26(4)–(5)).
 - [ ] See `references/engineering/cross-border-and-hosting.md`.
@@ -190,6 +193,7 @@ As **processor** (freelancer, agency, B2B SaaS):
 - [ ] An opt-out mechanism **free of charge**, offered at collection **and in every message**.
 - [ ] Identify the sender and the nature of the message.
 - [ ] Watch for any DPA-mandated code or prefix for message categories (s. 27(5)).
+- [ ] There is **no national Do-Not-Call registry** (📘 FAQ H.15). Keep your own suppression list, and check it before every campaign send.
 
 ## 17. Automated decisions, profiling and AI 🟢 / 🟡
 

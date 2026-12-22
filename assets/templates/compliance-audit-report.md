@@ -2,7 +2,7 @@
 Internal PDPA compliance audit report — for management, DPO and compliance teams.
 Supports s. 12(1)(e) internal oversight and (g) periodic monitoring; DRAFT DPMP Guidelines §3.4 (audits) and §3.5 (management reporting);
 s. 39(c) (programme effectiveness is a penalty factor — Part VII 🟡). Findings come from references/engineering/review-playbook.md.
-Every finding needs evidence. Mark status: 🟢 in force · 🟡 pending · 📜 final DPA instrument · 📝 draft · 💡 recommendation. Not legal advice.
+Every finding needs evidence. Mark status: 🟢 in force · 🟡 pending · 📜 final DPA instrument · 📘 official DPA guidance · 📝 draft · 💡 recommendation. Not legal advice.
 -->
 
 # PDPA Compliance Audit Report — [SYSTEM / ORGANISATION]

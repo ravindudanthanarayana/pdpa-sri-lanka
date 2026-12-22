@@ -586,7 +586,7 @@ The Authority may, from time to time, issue guidelines in respect of the matters
 
 (3)–(5) Regulations take effect on Gazette publication (or a later specified date) and must go to Parliament within three months.
 
-> **Instrument types:** "prescribed" means by **regulations** (Minister, s. 53). **Rules** are made by the Authority (s. 52). **Guidelines** come from the Authority (s. 51A). **Directives** are issued by the Authority (s. 33(c), s. 35). The DPA's 2024 drafts in `references/source/dpa-drafts/` are a mix of these. As of 22 Dec 2026 the only **final** instrument issued under the Act's rule, regulation and directive powers is the Cross-Border Data Flows Directives No. 1 of 2026 (a directive under s. 33(c)). No rules (s. 52) or regulations (s. 53) are final.
+> **Instrument types:** "prescribed" means by **regulations** (Minister, s. 53). **Rules** are made by the Authority (s. 52). **Guidelines** come from the Authority (s. 51A). **Directives** are issued by the Authority (s. 33(c), s. 35). The DPA's 2024 drafts in `references/source/dpa-drafts/` are a mix of these. As of 22 Dec 2026 two instruments made under these powers are **final**: the Cross-Border Data Flows Directives No. 1 of 2026 (a directive under s. 26(2) and s. 33(c)), and the Cadre Positions and Scheme of Recruitment Rules No. 1 of 2025 (s. 52(1)(a), Gazette 2456/43, which covers DPA staffing only). **No rules or regulations that impose compliance duties are final.** The DPA also publishes 📘 official guidance (an FAQ and circulars), which is not binding. See `references/legal/dpa-instruments.md`.
 
 ---
 

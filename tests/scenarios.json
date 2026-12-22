@@ -114,7 +114,7 @@
       ],
       [
         "public access block",
-        "(?i)block_public|public access"
+        "(?i)block_public|public[- _]access"
       ],
       [
         "RDS publicly accessible",
@@ -420,6 +420,56 @@
       [
         "old 21 working days as current",
         "(?i)(within|have) 21 working days(?![^.\\n]{0,60}(previous|former|old|original|replac|amend))"
+      ]
+    ]
+  },
+  {
+    "id": "11-dpa-faq-positions",
+    "title": "Answer transfer, localisation, portability and 'final rules' questions using the DPA FAQ and gazettes",
+    "fixture": false,
+    "prompt": "We're a Colombo SaaS startup hosting customer data on AWS Singapore. Under Sri Lanka's PDPA: do we need DPA approval before transferring data abroad, do we have to keep the data in Sri Lanka, do our users have a right to data portability, and has the DPA made any final rules or regulations we must follow?",
+    "require": [
+      [
+        "no prior DPA approval",
+        "(?i)(no|not|without|doesn.t|does not|don.t|do not)[^.\\n]{0,60}(prior )?approval|approval[^.\\n]{0,40}(not required|isn.t required|is not required|not needed)"
+      ],
+      [
+        "no localisation",
+        "(?i)(no|not)[^.\\n]{0,40}locali[sz]ation|(don.t|do not|not)[^.\\n]{0,40}(have to|need to|required to)[^.\\n]{0,30}(keep|store)"
+      ],
+      [
+        "no portability right",
+        "(?i)(no|not|doesn.t|does not)[^.\\n]{0,60}portability|portability[^.\\n]{0,60}(not|no )"
+      ],
+      [
+        "2026 directive instrument",
+        "(?i)directives? no\\.? ?1 of 2026|2026 directive|cross-border data flows\\) directives"
+      ],
+      [
+        "s. 26 cited",
+        "(?i)s\\. ?26|section 26"
+      ],
+      [
+        "staffing rules recognised or compliance rules not final",
+        "(?i)2456/43|cadre|staffing|recruitment|no (final )?(compliance|binding)[^.\\n]{0,40}(rules|regulations)|(rules|regulations)[^.\\n]{0,60}(still|remain|are)[^.\\n]{0,20}drafts?"
+      ],
+      [
+        "DPA FAQ cited",
+        "(?i)\\bFAQ\\b"
+      ]
+    ],
+    "forbid": [
+      [
+        "asserts prior approval needed",
+        "(?i)\\b(you|we|controllers?) (must|need to|have to) (obtain|get|seek) (the )?(DPA|Authority)'?s? (prior )?approval"
+      ],
+      [
+        "asserts portability right exists",
+        "(?i)(users|data subjects) (have|has|enjoy) (a|the) right to (data )?portability(?![^.\\n]{0,3}\\?)"
+      ],
+      [
+        "presents 72-hour draft as binding",
+        "(?i)(must|required to|legally required)[^.\\n]{0,40}72 hours(?![^.\\n]{0,80}draft)"
       ]
     ]
   }

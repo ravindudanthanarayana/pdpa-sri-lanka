@@ -84,3 +84,34 @@ Yes, if it offers goods or services to people in Sri Lanka, or specifically moni
 
 **Is a PDPA-compliant privacy policy enough?**
 No. The Act requires actual controls: lawful basis per purpose, minimisation, retention enforcement, security, records, processor contracts, DPIAs, and breach handling. The policy is just s. 11.
+
+### From the DPA's official FAQ (📘 guidance, checked against the Act)
+
+The DPA publishes 93 FAQs at https://dpa.gov.lk/faqs.php. The full digest, with every point checked against the Act, is in `references/legal/dpa-instruments.md` §B. The questions developers ask most:
+
+**Do we have to store data in Sri Lanka?**
+No. The Act has no data-localisation requirement (FAQ N.1). Local storage alone also does not meet the s. 10 security duty (N.2). Clients in regulated sectors may still impose their own localisation rules.
+
+**Do we need DPA approval before sending data abroad?**
+No prior approval (FAQ N.3). But from 1 Jan 2027 you need an instrument under 📜 Directives No. 1 of 2026, or a s. 26(3) exception, **before** the transfer.
+
+**Must we offer data portability (export in a machine-readable format)?**
+Not under the PDPA. Part II has no portability right (FAQ I.10). An export feature is still good practice 💡, and it makes access requests (s. 13 🟡) easy to answer.
+
+**Is encryption legally mandatory?**
+Not in every case. s. 10 requires "appropriate" technical and organisational measures and lists encryption and pseudonymisation as examples; the DPA reads this as risk-based (FAQ H.8). For NIC numbers, health, biometric, financial or children's data, encryption is the expected control 💡. Encrypted data is also central to the 📝 draft breach rules' low-risk test.
+
+**Do we need consent to keep KYC records?**
+No. Data you must collect for KYC or customer due diligence rests on the legal-obligation basis (Sch. I), not consent (FAQ E.6). Notice, minimisation, purpose limitation and security still apply.
+
+**Can we monitor employees' network use?**
+For network security, yes, on legitimate interests, if the monitoring is necessary, proportionate and disclosed to staff, and not reused for unrelated purposes (FAQ E.7). Systematic monitoring at scale may require a DPO and a DPIA (ss. 20, 24).
+
+**Is there a national Do-Not-Call list?**
+No (FAQ H.15). Keep your own suppression list of opt-outs. Part IV (s. 27, marketing messages) is 🟡 not yet in force, but the DPA expects prior consent and an opt-out in every message (H.13).
+
+**Can directors be personally liable?**
+Yes, once Part VII is in force (🟡). Under s. 38(6), every director and responsible officer is liable for a penalty **unless they prove** they did not know of the failure or exercised all due care and diligence. That reverse burden is stricter than the FAQ's wording (O.4). Keep evidence of board oversight of the DPMP.
+
+**Do we need to submit our DPIA to the DPA?**
+Not routinely. Give it to the Authority when it asks in writing (amended s. 24(5); FAQ L.5). Prior consultation is needed only for national security, public order or public health processing (s. 25(7); FAQ L.6).

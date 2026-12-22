@@ -2,7 +2,7 @@
 PDPA privacy notice template — covers every item in Schedule V, item 1 (s. 11).
 Fill every [BRACKET]. Delete sections that genuinely don't apply, but keep the Schedule V coverage table at the bottom
 (remove it before publishing) to check nothing is missing.
-Keep the language concise, transparent, intelligible (s. 11). Offer Sinhala and Tamil versions where your users need them.
+Keep the language concise, transparent, intelligible (s. 11). Offer Sinhala and Tamil versions. The DPA recommends them for customer-facing notices (📘 FAQ H.7).
 Not legal advice.
 -->
 

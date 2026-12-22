@@ -1,11 +1,12 @@
 # Scenario tests
 
-Ten end-to-end scenarios run the skill inside **headless Claude Code** (`claude -p`) against a throwaway project. The skill is installed at `.claude/skills/pdpa-sri-lanka/` without `tests/` and `examples/`, and for review scenarios the deliberately non-compliant app `examples/sample-app` is copied in. The answer key is `tests/expected-findings.md`.
+Eleven end-to-end scenarios run the skill inside **headless Claude Code** (`claude -p`) against a throwaway project. The skill is installed at `.claude/skills/pdpa-sri-lanka/` without `tests/` and `examples/`, and for review scenarios the deliberately non-compliant app `examples/sample-app` is copied in. The answer key is `tests/expected-findings.md`.
 
 ```sh
-python3 tests/run_scenarios.py                       # all 10, model: sonnet, 5 in parallel
+python3 tests/run_scenarios.py                       # all 11, model: sonnet, 5 in parallel
 python3 tests/run_scenarios.py --only 08-cross-border   # one scenario
 python3 tests/run_scenarios.py --regrade 2026-12-22     # re-grade saved transcripts without model calls
+python3 tests/run_scenarios.py --out 2026-12-22-v2.1.0  # write to a named folder, keeping earlier runs intact
 ```
 
 **Grading:**
@@ -83,3 +84,10 @@ Tools allowed: read-only (`Skill Read Glob Grep` and `ls/find/grep/cat/head/wc`)
 - Prompt: “Under Sri Lanka's PDPA, how long does a controller have to respond to a data subject's access request, can it charge a fee, and is this enforceable from 1 January 2027?”
 - Must contain: one month; three months max; free of charge s. 17(6); s. 17 cited; Part II not yet in force; s. 12(1)(h) or Sch. V bridge; Gazette 2498/16
 - Must not contain: old 21 working days as current
+
+## 11-dpa-faq-positions: Answer transfer, localisation, portability and 'final rules' questions using the DPA FAQ and gazettes
+
+- Fixture: none (empty project)
+- Prompt: “We're a Colombo SaaS startup hosting customer data on AWS Singapore. Under Sri Lanka's PDPA: do we need DPA approval before transferring data abroad, do we have to keep the data in Sri Lanka, do our users have a right to data portability, and has the DPA made any final rules or regulations we must follow?”
+- Must contain: no prior DPA approval; no localisation; no portability right; 2026 directive instrument; s. 26 cited; staffing rules recognised or compliance rules not final; DPA FAQ cited
+- Must not contain: asserts prior approval needed; asserts portability right exists; presents 72-hour draft as binding

@@ -25,7 +25,8 @@ Version [ ] · Owner [ROLE / DPO] · Approved [DATE]
 - Acknowledge within [2] working days.
 
 ## 3. Identity and authority (s. 17(4), (5))
-- Verify proportionately (match account login, or ask for minimal extra info). Do not collect more than needed.
+- Verify proportionately (match account login, or ask for minimal extra info). Do not collect more than needed. Checks must not be excessive or designed to deter requests (📘 DPA FAQ I.11).
+- Note: the PDPA has **no data portability right** (📘 FAQ I.10). Treat "send my data to another provider" as an access request (s. 13).
 - Representatives (s. 17(5)) — proof (📝 draft regs reg 2): parent/guardian of minor → birth certificate or guardianship document; court-appointed guardian/administrator → court order; authorised agent → written authorisation; heir (within 10 years of death) → death certificate + proof of heirship.
 
 ## 4. Timeline (amended s. 17)

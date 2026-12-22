@@ -1,156 +1,119 @@
 # PDPA Sri Lanka Agent Skill
 
-An open [Agent Skill](https://agentskills.io/specification) that makes AI coding agents work as PDPA-aware engineers for Sri Lanka's **Personal Data Protection Act, No. 9 of 2022**, as amended by **Act No. 22 of 2025**.
+**Version 2.1.0** · **Last updated: 22 December 2026** · Legal status checked against official sources on that date
 
-With it, your agent can:
-- review code, schemas, APIs and cloud setups for PDPA issues;
-- design features that collect personal data;
-- assess vendors, cross-border transfers and AI features;
-- write compliance documents;
-- answer PDPA questions with section citations and the current in-force status of each provision.
-
-It works with Claude Code, Claude.ai, Cursor, GitHub Copilot, Codex, Gemini CLI and any other tool that loads `SKILL.md` skills.
+An open [Agent Skill](https://agentskills.io/specification) for Claude Code and other AI coding agents. It turns Sri Lanka's **Personal Data Protection Act, No. 9 of 2022** (as amended by **Act No. 22 of 2025**) into concrete engineering work:
+- reviews of code, schemas, APIs, cloud setups and AI features;
+- compliance documents;
+- answers with section citations, each marked with whether the rule is in force.
 
 > [!IMPORTANT]
-> **Legal status as of 22 December 2026:**
-> - **In force from 1 January 2027** (Gazette Extraordinary No. 2498/16): sections 2–3, Part I (processing obligations) and Part III (DPO, processors, breach, DPIA, cross-border).
+> **Where the law stands (22 Dec 2026):**
+> - **In force from 1 January 2027** (Gazette No. 2498/16): ss. 2–3, Part I (processing obligations) and Part III (DPO, processors, breach, DPIA, cross-border).
 > - **Not yet in force:** Part II (data subject rights), Part IV (marketing) and Part VII (penalties).
-> - **Final DPA instrument:** the Cross-Border Data Flows Directives No. 1 of 2026 (18 Dec 2026). The DPA's other 2024 instruments are still drafts.
+> - **Cross-border transfers:** governed by the **final** DPA directive, Cross-Border Data Flows Directives No. 1 of 2026 (18 Dec 2026).
+> - **Breach, DPIA, DPO and fee rules:** still **drafts**, so not law.
 >
 > Details: [`references/legal/commencement-status.md`](references/legal/commencement-status.md).
 
-## Features
-
-| Area | What the agent does |
-|---|---|
-| **Code and infrastructure reviews** | Maps personal data across schemas, REST and GraphQL APIs, forms, auth, logs, jobs, SDKs and IaC. Reports findings with severity, `path:line` evidence, PDPA section, status and a fix. Can apply the fixes. |
-| **Privacy by design** | Challenges each field, picks a lawful basis, writes the notice text, and adds encryption, access control, retention jobs and rights flows. |
-| **Cross-border and vendors** | Applies amended s. 26 and the 2026 directive to AWS, Azure, GCP, Vercel, Supabase, Firebase, MongoDB Atlas, email, SMS, analytics and LLM vendors. |
-| **AI and emerging tech** | LLM APIs, agents, RAG and vector databases, training and fine-tuning, automated decisions, face recognition, children's and special-category data. |
-| **Compliance documents** | 14 templates: privacy notice, ROPA, data inventory, DPIA, AI assessment, cross-border assessment, consent standard, retention policy, DSR procedure and letters, processor checklist, breach runbook, audit report, remediation plan. |
-| **Legal Q&A** | Answers grounded in the Act's text, with every claim labelled in force, pending, final instrument, draft, or recommendation. |
-
-Status markers used throughout: 🟢 in force · 🟡 not yet in force · 📜 final DPA instrument · 📝 DPA draft (not law) · 💡 engineering recommendation.
-
 ## Installation
 
-You need [Node.js](https://nodejs.org) 18+ for the `npx` options. Manual installation needs nothing.
-
-> [!NOTE]
-> [`npx`](https://docs.npmjs.com/cli/commands/npx) comes with npm, which is installed with Node.js. Check with `npx --version`. **Don't run `npm install -g npx`.** The standalone [`npx` package](https://www.npmjs.com/package/npx) is deprecated ("This package is now part of the npm CLI"). `npx skills …` downloads the [skills CLI](https://github.com/vercel-labs/skills) on first use and runs it; add `-y` (`npx -y skills …`) to skip npm's download prompt.
-
-### Option 1: skills CLI with `npx` (recommended)
-
-The open [skills CLI](https://github.com/vercel-labs/skills) installs into Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents. It names the installed folder `pdpa-sri-lanka` automatically, even if your download is called `pdpa-sri-lanka-main`.
-
-**From a local folder** (a downloaded and unzipped ZIP, here in `~/Downloads`):
+**Claude Code, all projects (recommended):**
 
 ```sh
-# Run inside the project where you want the skill (project-level install)
-npx skills add ~/Downloads/pdpa-sri-lanka-main
-
-# Or install it for all your projects
-npx skills add ~/Downloads/pdpa-sri-lanka-main -g
+npx skills add ravindudanthanarayana/pdpa-sri-lanka -g
 ```
 
-**From GitHub:**
+When prompted, pick **Claude Code** and any other agents you use. To skip the prompts: `npx skills add ravindudanthanarayana/pdpa-sri-lanka -g -a claude-code -y`.
 
-```sh
-npx skills add ravindudanthanarayana/pdpa-sri-lanka          # this project
-npx skills add ravindudanthanarayana/pdpa-sri-lanka -g       # all projects
-```
+This puts the skill in `~/.agents/skills/pdpa-sri-lanka` and links it into `~/.claude/skills/pdpa-sri-lanka`. Your other skills are not touched.
 
-Or clone it first: `git clone https://github.com/ravindudanthanarayana/pdpa-sri-lanka.git`
-
-When prompted, select the agents you use. Useful flags:
-
-| Flag | Effect |
+| Task | Command |
 |---|---|
-| `-a claude-code` | Install for specific agents only (`-a '*'` for all detected agents) |
-| `-g` / `-p` | Global (user-level) or project-level install |
-| `-y` | Skip the prompts (non-interactive, e.g. in scripts) |
-| `--copy` | Copy files instead of symlinking them |
-| `--list` | Show the skills in the source without installing |
+| Install for one project only | Run inside the project: `npx skills add ravindudanthanarayana/pdpa-sri-lanka` |
+| Update to the latest version | `npx skills update pdpa-sri-lanka -g` |
+| Check what is installed | `npx skills list -g` |
+| Uninstall | `npx skills remove pdpa-sri-lanka -g` |
 
-Example, a non-interactive project install for Claude Code only:
+You need [Node.js](https://nodejs.org) 18 or later. `npx` comes with npm; don't install the deprecated standalone `npx` package.
 
-```sh
-npx skills add ~/Downloads/pdpa-sri-lanka-main -a claude-code -p -y
-# → ./.claude/skills/pdpa-sri-lanka
-```
+<details>
+<summary><b>Manual installation (no Node.js)</b></summary>
 
-Manage it afterwards with `npx skills list`, `npx skills update pdpa-sri-lanka` and `npx skills remove pdpa-sri-lanka`.
-
-### Option 2: manual copy
-
-The skill folder **must be named `pdpa-sri-lanka`**, to match the `name` field in `SKILL.md`. If you downloaded a ZIP (for example `pdpa-sri-lanka-main`), copy it under the right name, as below.
+The folder must be named `pdpa-sri-lanka`, to match the `name` in `SKILL.md`.
 
 ```sh
-# Claude Code — all projects
-mkdir -p ~/.claude/skills
-cp -R ~/Downloads/pdpa-sri-lanka-main ~/.claude/skills/pdpa-sri-lanka
-
-# Claude Code — one project only
-mkdir -p .claude/skills
-cp -R ~/Downloads/pdpa-sri-lanka-main .claude/skills/pdpa-sri-lanka
+git clone https://github.com/ravindudanthanarayana/pdpa-sri-lanka.git ~/.claude/skills/pdpa-sri-lanka
+# update later with:
+git -C ~/.claude/skills/pdpa-sri-lanka pull
 ```
 
-To pick up updates from a local clone automatically, symlink instead of copying:
-`ln -s ~/Downloads/pdpa-sri-lanka-main ~/.claude/skills/pdpa-sri-lanka`
+For a downloaded ZIP: `cp -R ~/Downloads/pdpa-sri-lanka-main ~/.claude/skills/pdpa-sri-lanka`.
 
-For other agents, copy or symlink the folder into that agent's skills directory:
+Other agents read the same folder from their own skills directory:
 
-| Tool | One project | All projects |
-| --- | --- | --- |
+| Agent | One project | All projects |
+|---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
 | Codex | `.agents/skills/` | `~/.agents/skills/` |
 | Cursor | `.cursor/skills/` | `~/.cursor/skills/` |
 | GitHub Copilot (VS Code) | `.github/skills/` | `~/.copilot/skills/` |
 | Gemini CLI | `.gemini/skills/` | `~/.gemini/skills/` |
 
-Then start a new session. In Claude Code, type `/pdpa-sri-lanka` or just ask a PDPA question; the skill also activates on its own.
+**Claude.ai and the desktop app:**
+1. Turn on **Settings → Capabilities → Code execution and file creation**.
+2. ZIP the `pdpa-sri-lanka` folder, so the ZIP contains the folder itself.
+3. Upload it under **Customize → Skills → + → Upload a skill**.
 
-### Option 3: Claude.ai and the Claude desktop app
+</details>
 
-1. Turn on code execution: **Settings → Capabilities → Code execution and file creation**.
-2. Rename the folder to `pdpa-sri-lanka`, then ZIP it, so the ZIP contains the folder itself:
-   `cd ~/Downloads && mv pdpa-sri-lanka-main pdpa-sri-lanka && zip -r pdpa-sri-lanka.zip pdpa-sri-lanka -x '*/tests/*' '*/examples/*'`
-3. Upload it: **Customize → Skills → + → Upload a skill**. In some layouts this is **Plugins → Add → Upload plugin**.
+## How to use
 
-On Team and Enterprise plans, an admin may need to allow skills.
-
-### Check the installation
-
-Ask your agent:
+Open Claude Code in your project and ask in plain language. There is no special syntax. Claude loads the skill automatically when your request matches its description: Sri Lanka, PDPA, personal data, privacy notices, cross-border transfers and similar. You can also call it directly with `/pdpa-sri-lanka`.
 
 ```text
-Which parts of Sri Lanka's PDPA are in force on 1 January 2027?
+Review this codebase for Sri Lanka PDPA compliance.
+Check whether this PostgreSQL schema complies with Sri Lanka's PDPA.
+Review my application's cross-border data transfers.
+Generate a Sri Lanka PDPA-compliant privacy notice.
+Assess the privacy implications of sending personal data to an LLM API.
+Perform a complete PDPA compliance audit.
 ```
 
-A loaded skill cites Gazette Extraordinary No. 2498/16, lists ss. 2–3, Part I and Part III, and says Parts II, IV and VII are not yet in force.
+**To check that it works,** ask: *"Which parts of Sri Lanka's PDPA are in force on 1 January 2027?"* The answer should cite Gazette No. 2498/16 and say that Parts II, IV and VII are not yet in force.
 
-## Usage examples
+You don't need to read the legal reference files. The agent loads only the ones each task needs.
 
-| Ask | Workflow |
+## Main capabilities
+
+| Area | What the agent does |
 |---|---|
-| "Review this repo for PDPA issues." | Review: findings table, data map, vendor list, fixes |
-| "Review `db/schema.sql` for PDPA." | Schema review: classification, minimisation, encryption, retention, RLS |
-| "We're on Supabase in Singapore with Vercel functions. What do we need?" | Transfers and vendors: s. 26, a 2026 directive instrument, RLS and keys |
-| "Our support bot sends tickets to an LLM API. Is that OK?" | AI: processor terms, redaction, transfer, logs, notice, DPIA trigger |
-| "Generate our privacy notice from this codebase." | Documents: filled `assets/templates/privacy-notice.md` with a Schedule V check |
-| "Write a DPIA for our credit-scoring feature." | Documents: `assets/templates/dpia.md` + `assets/templates/ai-system-assessment.md` |
-| "We found a public S3 bucket with customer NIC scans." | Breach: containment, risk, draft 72-hour notice, user notice |
-| "How long do we have to answer an access request?" | Answer: amended s. 17, one month (+2 with notice), free, Part II 🟡 |
+| **Code and infrastructure reviews** | Maps personal data across schemas, REST and GraphQL APIs, forms, auth, logs, jobs, SDKs and IaC. Reports findings with severity, `path:line` evidence, the PDPA section, its status and a fix. Can apply the fixes |
+| **Privacy by design** | Picks a lawful basis per field, writes notice text, and adds encryption, access control, retention jobs and rights flows |
+| **Cross-border and vendors** | Applies amended s. 26 and the 2026 directive to AWS, Azure, GCP, Vercel, Supabase, Firebase, MongoDB Atlas, and email, SMS, analytics and LLM vendors |
+| **AI and emerging tech** | LLM APIs, agents, RAG and vector databases, training, automated decisions, face recognition, children's and special-category data |
+| **Compliance documents** | 14 templates: privacy notice, ROPA, data inventory, DPIA, AI assessment, cross-border assessment, consent standard, retention policy, DSR procedure and letters, processor checklist, breach runbook, audit report and remediation plan |
+| **Legal Q&A** | Answers grounded in the Act's text and the DPA's official FAQ, each with a status marker |
 
-## Workflows
+Every legal statement carries a status marker:
+- 🟢 in force
+- 🟡 not yet in force
+- 📜 final DPA instrument
+- 📘 official DPA guidance (not binding)
+- 📝 DPA draft (not law)
+- 💡 engineering recommendation
 
-1. **Review**: codebase, schema, API (REST and GraphQL), frontend and consent, auth, retention, cloud, processors, AI, logging
-2. **Design**: privacy by design for new features
-3. **Documents**: 14 templates
-4. **Answer**: legal questions with citations and status
-5. **Breach**: incident response (draft 72-hour rule)
-6. **Transfers and vendors**: s. 26 and the 2026 directive
-7. **AI and sensitive data**: GenAI, agents, RAG, training, automated decisions, biometrics, children
+## More example prompts
+
+| Ask | What you get |
+|---|---|
+| "Review `db/schema.sql` for PDPA." | Data classification, minimisation, encryption, retention and row-level security findings |
+| "We're on Supabase in Singapore with Vercel functions. What do we need?" | The s. 26 analysis, which 2026 directive instrument to use, and RLS and key fixes |
+| "Our support bot sends tickets to an LLM API. Is that OK?" | Processor terms, redaction, transfer instrument, logging, notice and whether a DPIA is triggered |
+| "Write a DPIA for our credit-scoring feature." | A filled DPIA plus an AI system assessment |
+| "We found a public S3 bucket with customer NIC scans." | Containment steps, a risk assessment, and DPA and user notices (with the 72-hour target labelled as a draft rule) |
+| "Do we need to store data in Sri Lanka?" | No: there is no localisation rule and no prior approval (📘 DPA FAQ N.1, N.3), but you still need a transfer instrument |
+| "How long do we have to answer an access request?" | Amended s. 17: one month, plus up to two more with notice, free of charge. Part II is 🟡 not yet in force |
 
 ## Project structure
 
@@ -161,54 +124,52 @@ pdpa-sri-lanka/
 │   ├── legal/
 │   │   ├── commencement-status.md        # What is in force (single source of dates)
 │   │   ├── act-consolidated.md           # Unofficial consolidated Act, 2025 changes marked
-│   │   ├── dpa-instruments.md            # Final 2026 directive + 2024 drafts
+│   │   ├── dpa-instruments.md            # 2026 directive, DPA FAQ digest, rules, 2024 drafts
 │   │   ├── glossary-and-faq.md           # GDPR/DPDP mapping, prepared answers
-│   │   └── source-register.md            # Every source: date, status, official URL
-│   ├── engineering/
-│   │   ├── review-playbook.md            # How to review code, schema, API, infra
-│   │   ├── dev-checklist.md              # Duties as engineering checks
-│   │   ├── implementation-patterns.md    # Code for the controls
-│   │   └── cross-border-and-hosting.md   # s. 26 + cloud provider playbooks
-│   ├── ai/
-│   │   └── ai-and-emerging-tech.md       # GenAI, agents, RAG, training, ADM, biometrics
-│   └── source/                           # Verbatim official texts (Acts, Gazettes, directive, circular, drafts)
+│   │   └── source-register.md            # Every source: issuer, date, status, URL, verified date
+│   ├── engineering/                      # Review playbook, checklist, code patterns, cloud playbooks
+│   ├── ai/ai-and-emerging-tech.md        # GenAI, agents, RAG, training, ADM, biometrics
+│   └── source/                           # Official texts: Acts, gazettes, directive, rules, FAQ, circular, drafts
 ├── assets/templates/                     # 14 document templates
 ├── examples/sample-app/                  # Deliberately non-compliant app for testing reviews
 └── tests/                                # Validator, scenarios, recorded results
 ```
 
-`examples/` and `tests/` are for maintainers. The agent loads only `SKILL.md` and the files it points to.
+`examples/` and `tests/` are for maintainers.
 
-## Validation
+## Legal sources and accuracy policy
+
+- **Official sources only.** Every legal claim comes from the Acts, the gazettes, DPA instruments, the DPA FAQ and circular, or DPA consultation drafts. Text copies are in [`references/source/`](references/source/). The [source register](references/legal/source-register.md) lists each one's issuer, date, legal status, what it supersedes, its URL and when it was last verified.
+- **Status labels.** Binding law, final instruments, official guidance, drafts and recommendations are always labelled separately. Drafts are never presented as law.
+- **No secondary authority.** Blogs and law-firm commentary are used only as leads to check against official sources, never as authority.
+- **Checked by the validator.** It fails if a claim already checked and found wrong reappears. That covers four topics: prior approval for transfers, portability, whether any final rules exist, and data localisation.
 
 ```sh
-python3 tests/validate_skill.py           # structure, frontmatter, links, file references, attribution scan
-python3 tests/validate_skill.py --online  # also checks external URLs
+python3 tests/validate_skill.py           # structure, links, references, verified-law checks
+python3 tests/validate_skill.py --online  # also checks every external URL
 ```
 
-Scenario tests (headless Claude Code) are in [`tests/scenarios.md`](tests/scenarios.md). The most recent recorded run is in [`tests/results/`](tests/results/).
+Scenario tests (headless Claude Code) are described in [`tests/scenarios.md`](tests/scenarios.md), with recorded results in [`tests/results/`](tests/results/).
 
-## Sources
+## Limitations and legal disclaimer
 
-All legal content comes from official texts: the Acts, Gazettes, DPA directives, the DPA circular and the DPA consultation drafts. Verbatim copies are in [`references/source/`](references/source/). Titles, dates, status and official URLs are in [`references/legal/source-register.md`](references/legal/source-register.md).
+- **Not legal advice.** This is engineering and compliance guidance. Get qualified legal advice for contracts, regulator engagement, breaches and high-risk processing.
+- **Current only as of 22 December 2026.** A new gazette, rule or directive can change the position, so check https://dpa.gov.lk/guidelines.
+- **The consolidated Act is unofficial.** The official Acts prevail, and the **Sinhala text prevails** (s. 57).
+- **Drafts may change** when finalised, and some already conflict with the 2025 amendment. Those conflicts are flagged.
+- **Open questions are flagged, not settled.** Examples: whether directive instruments must be filed with the DPA proactively, and the legal basis for a general directive under s. 33(c). See [`references/legal/dpa-instruments.md`](references/legal/dpa-instruments.md).
+- **Not covered:** sector-specific laws (banking, telecoms, health, tax retention). Cloud vendor terms change, so confirm them against current provider documentation.
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). The most valuable contributions:
-- updates when the DPA or the Minister publishes something new;
-- corrections with a citation to the official text;
+- updates when the DPA or the Minister publishes something new, following the steps in the source register;
+- corrections that cite the official text;
 - Sinhala and Tamil template translations;
 - new provider playbooks.
 
-## Limitations
-
-- **Not legal advice.** This is engineering and compliance guidance. Get qualified legal advice for contracts, regulator engagement, breaches and high-risk processing.
-- The consolidated Act is **unofficial**. The official Acts prevail, and the **Sinhala text prevails** over the English (s. 57).
-- DPA **drafts are not law** and may change when finalised. Several conflict with the 2025 amendment, and those conflicts are flagged.
-- Legal status is accurate **as of 22 December 2026**. New Gazettes, rules or directives may change it. Check https://dpa.gov.lk.
-- Sector-specific laws (banking, telecoms, health, tax retention periods) are not covered. The templates mark them for verification.
-- Cloud vendor product details (regions, DPA names, settings) change. Confirm them against current provider documentation.
+Run the validator before opening a pull request. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The legislation, Gazettes and DPA documents in `references/source/` are official Sri Lankan government publications, reproduced for reference.
+MIT. See [LICENSE](LICENSE). The legislation, gazettes and DPA documents in `references/source/` are official Sri Lankan government publications, reproduced for reference.

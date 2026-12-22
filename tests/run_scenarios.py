@@ -89,12 +89,13 @@ def main() -> int:
     ap.add_argument("--jobs", type=int, default=5)
     ap.add_argument("--timeout", type=int, default=900)
     ap.add_argument("--regrade", default="", help="results folder (e.g. 2026-12-22): re-grade saved transcripts, no model calls")
+    ap.add_argument("--out", default="", help="results folder name (default: today's UTC date); use to keep earlier runs intact")
     a = ap.parse_args()
     scenarios = json.loads((ROOT / "tests" / "scenarios.json").read_text())
     if a.only:
         keep = set(a.only.split(","))
         scenarios = [s for s in scenarios if s["id"] in keep]
-    outdir = ROOT / "tests" / "results" / (a.regrade or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"))
+    outdir = ROOT / "tests" / "results" / (a.regrade or a.out or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"))
     outdir.mkdir(parents=True, exist_ok=True)
     with cf.ThreadPoolExecutor(a.jobs) as ex:
         results = list(ex.map(lambda s: run_one(s, a.model, outdir, a.timeout, bool(a.regrade)), scenarios))

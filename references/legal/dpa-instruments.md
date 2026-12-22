@@ -1,4 +1,4 @@
-# DPA instruments: the final cross-border directive and the 2024 drafts
+# DPA instruments: final instruments, official guidance and the 2024 drafts
 
 **Status as of 22 Dec 2026.** Every source is listed in `references/legal/source-register.md`, with its URL.
 
@@ -6,13 +6,16 @@
 |---|---|
 | 📜 **Final** | Issued and signed by the Authority. Binding under the Act |
 | 📝 **Draft** | Published for public consultation. **Not law.** Shows the DPA's direction of travel |
+| 📘 **Official guidance** | Published by the Authority (FAQ, circulars). Shows how the regulator reads the Act. **Not binding**; the Act prevails |
 | ⛔ **Superseded** | Replaced by a final instrument or overtaken by the 2025 Amendment. Historical only |
 
-Always say which of these applies when you cite an instrument. The Act prevails over any instrument made under it. Check https://dpa.gov.lk/directives and https://dpa.gov.lk/drafts for anything newer than the date above.
+Always say which of these applies when you cite an instrument. The Act prevails over any instrument made under it. Check https://dpa.gov.lk/guidelines (every list on one page) and https://dpa.gov.lk/faqs.php for anything newer than the date above.
 
 | Instrument | Made under | Status | Notes |
 |---|---|---|---|
-| [A. Instruments for Cross-Border Data Flows Directives No. 1 of 2026](#a-cross-border-data-flows-directives-no-1-of-2026--final) | s. 26(2) + ss. 32(s), 33(c) | 📜 **Final** (18 Dec 2026) | Replaces the 2024 draft directive (§3) |
+| [A. Instruments for Cross-Border Data Flows Directives No. 1 of 2026](#a-cross-border-data-flows-directives-no-1-of-2026--final) | s. 26(2) + ss. 32(s), 33(c) | 📜 **Final** (18 Dec 2026) | Replaces the 2024 draft directive (§3). English text only; not in the Gazette list |
+| [B. DPA official FAQ](#b-dpa-official-faq--official-guidance) | s. 51A (guidelines) / s. 32 | 📘 Official guidance (retrieved 22 Dec 2026) | 93 FAQs. Consistent with the amended Act; useful positions for engineers |
+| [C. Cadre Positions and Scheme of Recruitment Rules No. 1 of 2025](#c-cadre-positions-and-scheme-of-recruitment-rules-no-1-of-2025--final-internal) | s. 52 | 📜 **Final** (Gazette 2456/43, 2 Oct 2025) | DPA staffing only. **No duties for controllers or processors** |
 | [1. Breach Notification Rules](#1-personal-data-breach-notification-rules-draft-10-2024) | s. 52 + s. 23 | 📝 Draft | Consistent with the Act; s. 23 is unchanged |
 | [2. PDPIA Regulations](#2-personal-data-protection-impact-assessment-regulations-draft-10-2024) | s. 53 + s. 24 | 📝 Draft, **partly outdated** | Reg 13 (always submit) conflicts with amended s. 24(5) (submit on request). Reg 14 relies on the consultation regime repealed from s. 25 |
 | [3. Cross-border Instruments Directive (2024 draft)](#3-specification-of-instruments-for-processing-personal-data-outside-sri-lanka-directive-draft-10-2024--superseded) | old s. 26(4) + s. 33(c) | ⛔ **Superseded** by A | Keep for history only |
@@ -79,6 +82,71 @@ Source: `references/source/dpa-directives/directive-01-2026-cross-border-instrum
 - AWS, Azure, GCP, Supabase, Vercel, OpenAI, Anthropic and similar vendors usually offer a **data processing agreement**, often with GDPR SCCs. Check that it contains **written, binding, enforceable processor obligations** and **expressly confers enforceable rights on data subjects** (directive 4(c)). GDPR SCCs include third-party-beneficiary rights for data subjects. Whether those rights reach Sri Lankan data subjects depends on the vendor's terms: some DPAs apply worldwide, others only to EU, UK or Swiss data. Read the vendor's actual terms, and ask counsel if unsure.
 - Where the agreement may fall short of directive 4(c), add a **cross-border processing impact assessment** (directive 5) per vendor and country. Template: `assets/templates/cross-border-transfer-assessment.md`.
 - A vendor's **certification** counts only if it is a scheme in the Schedule. ISO 27001 and SOC 2 are **security** attestations, not schedule certifications. They support a directive 5 assessment; they do not replace an instrument.
+
+**Publication facts (checked 22 Dec 2026):**
+- **English only.** The directives page links Sinhala and Tamil versions, but both links open Gazette 2498/16 instead. If an official Sinhala text appears later and differs, the Sinhala text should be checked first (by analogy with s. 57).
+- **Not in the Gazette.** The directive did not appear in the Government Printer's Extra Gazette list. The Act requires Gazette publication for **rules** (s. 52(5)) and **regulations** (s. 53), but sets no such requirement for **directives**. Treat the directive as issued on 18 Dec 2026.
+- ⚠ **Open legal question (do not resolve it for the user).** Amended s. 26(2) points to a directive "under paragraph (c) of section 33". That paragraph speaks of directives "to any specific controller or processor regarding any processing activity", yet this directive is addressed to all controllers and processors. The directive also cites s. 32(s), the general power to issue directives. No court or DPA statement addresses this. **Engineering default:** comply with the directive. Flag the point to counsel only if a client intends to challenge it.
+
+---
+
+## B. DPA official FAQ — OFFICIAL GUIDANCE
+
+Source: `references/source/dpa-guidance/dpa-faqs-2026-12-22.txt`, a snapshot of https://dpa.gov.lk/faqs.php taken 22 Dec 2026. It holds **93 FAQs** in sections A–O. The page has no date. It is **📘 official guidance, not law**. It never mentions which Parts are in force, so add the commencement status yourself (`references/legal/commencement-status.md`).
+
+Positions engineers will use. Each is cited by FAQ section and number, then checked against the Act:
+
+| FAQ | DPA position | Checked against the Act | Status of the underlying provision |
+|---|---|---|---|
+| A.4 | Sections 2 and 3, Part I and Part III come into operation on 1 Jan 2027 | Gazette 2498/16 | 🟢 from 1 Jan 2027 |
+| C.4 | Pseudonymised data is still personal data if it can be re-identified by reasonable means | s. 56 definitions | 🟢 |
+| C.5 | Protects everyone's data, not only citizens or residents | s. 2 turns on where processing happens and where the controller is established, not on nationality | 🟢 |
+| C.8 | Applies to foreign organisations offering goods or services to, or monitoring, people in Sri Lanka | s. 2(1)(b)(iii)–(iv) | 🟢 |
+| D.9 | The DPMP is **mandatory** under s. 12 and ideally approved at the highest management level | s. 12(1) | 🟢 |
+| E.3 | Employees are not processors | s. 56 "processor" (excludes internal processing) | 🟢 |
+| E.6 | KYC/CDD data rests on **legal obligation**, so no extra consent is needed; the other Part I duties still apply | Sch. I (legal obligation) | 🟢 |
+| E.7 | Network-security monitoring of employees can rest on **legitimate interests**, if necessary, proportionate and disclosed | Sch. I (legitimate interests) and s. 11 notice | 🟢 |
+| G.2 | Accuracy is the controller's duty and cannot be shifted to data subjects; periodic reminders and validation help | s. 8 | 🟢 |
+| H.5 | A ROPA is not named in the Act, but is "a useful tool" to show Part I compliance | s. 12(1)(a) "duly catalogued records" | 🟢 (ROPA itself 💡) |
+| H.6 | The Act sets **no minimum retention period**; set one in a retention policy | s. 9 | 🟢 |
+| H.7 | Notices in **Sinhala and Tamil are recommended** | s. 11 (form not specified) | 📘 recommendation |
+| H.8 | Encryption, pseudonymisation and access control are **not mandatory in every case**: use a risk-based approach | s. 10 lists them as examples of "appropriate" measures | 🟢 |
+| H.10 | Outsourcing needs a binding written agreement: processor follows instructions, security, confidentiality, helps with requests and breaches, safeguards down the chain | ss. 21–22 | 🟢 |
+| H.11 | Reusing diagnosis data for scientific research is not incompatible | s. 6(2) (subject to s. 10) | 🟢 |
+| H.12 | Data from **public sources** still requires telling the data subject | s. 11 + Sch. V (exceptions for impossibility or disproportionate effort exist) | 🟢 |
+| H.13–15 | Marketing needs prior consent and an opt-out in every message; election candidates are covered; **no national Do-Not-Call registry**, so keep your own suppression list | Part IV, s. 27 | 🟡 **Part IV not yet in force**. The FAQ does not say so |
+| I.8 | Requests: one month, extendable by up to two more months | amended s. 17(1)–(1B) | 🟡 Part II |
+| I.9 | Requests are free until the DPA sets fee criteria | amended s. 17(6) | 🟡 Part II |
+| I.10 | **No right to data portability** | No portability section in Part II | — (an export feature is 💡 only) |
+| I.11 | Verify identity; checks must not be excessive or deter requests | s. 17 | 🟡 Part II |
+| I.15 | Appeal from the DPA to the Court of Appeal within **30 days** | s. 19(5) | 🟡 Part II |
+| J.5–J.6 | The DPO can be outsourced. Appointment is mandatory for public authorities, and for core activities involving systematic monitoring, or special categories, at a scale to be set by regulations | amended s. 20 | 🟢 (scale threshold 📝) |
+| K.1–K.4 | Accidental loss counts as a breach; have detection and response procedures | ss. 23, 56 | 🟢 (timing 📝) |
+| L.5 | DPIAs are **not routinely submitted**; give one when the Authority asks | amended s. 24(5) | 🟢 |
+| L.6 | Prior consultation is needed only for national security, public order or public health processing | s. 25(7) | 🟢 |
+| M.1–M.2 | Processor duties; the processor answers for its sub-processors | s. 22 | 🟢 |
+| N.1 | **No data localisation** requirement | amended s. 26 | 🟢 |
+| N.2 | Local storage alone does not satisfy s. 10 security | s. 10 | 🟢 |
+| N.3 | **No prior DPA approval** is needed for transfers abroad, but an instrument (or an exemption) must be in place first | amended s. 26(2)–(3) + 📜 Directives No. 1 of 2026 | 🟢 + 📜 |
+| O.1–O.2 | Penalties apply to failures to comply with the Authority's directions: up to Rs. 10 million each, doubled for repeat failures | s. 38(1)–(2) | 🟡 Part VII |
+| O.3 | **No cap on compensation** the DPA may direct | s. 35(2)(c) sets no limit | 🟢 (Part V in force; inquiries need an in-force duty to breach) |
+| O.4 | Directors and officers can be personally liable for a penalty | s. 38(6), which is **stricter** than the FAQ (see below) | 🟡 Part VII |
+| O.5 | A working DPMP and prompt voluntary reporting reduce penalties | s. 38(1) factors | 🟡 Part VII |
+
+**Where the FAQ is looser than the Act.** Cite the Act, not the FAQ, for these:
+- **H.12:** Sch. V allows exceptions where informing people is impossible or would take disproportionate effort.
+- **H.13:** marketing rules in Part IV are not yet in force.
+- **O.2:** the "twice" uplift in s. 38(2) applies where an entity already penalised fails to conform to a directive again.
+- **O.4:** the FAQ speaks of "consent, connivance or wilful neglect". **s. 38(6)** makes every director and responsible officer liable **unless they prove** they had no knowledge of the failure or exercised all due care and diligence. That is a reverse burden, so keep evidence of oversight, such as board DPMP reviews.
+
+---
+
+## C. Cadre Positions and Scheme of Recruitment Rules No. 1 of 2025 — FINAL (internal)
+
+Source: `references/source/dpa-rules/rules-01-2025-cadre-positions.txt` (operative rules only). Gazette Extraordinary No. 2456/43 of **2 Oct 2025**. Made by the DPA under **s. 52**, read with ss. 36 and 37. Signed by the Chairman on 26 Sep 2025.
+- **What it does:** sets the Authority's posts and salaries (First Schedule) and its schemes of recruitment (Second Schedule).
+- **Who it binds:** the Authority only. **It imposes no obligation on controllers or processors.**
+- **Why it matters here:** these are the Authority's first rules under s. 52(1)(a). They were made within the 36-month window in amended s. 52(2), which ran from 17 Jul 2023 to 17 Jul 2026. So "no final rules exist" is wrong. The accurate statement is: **no rules or regulations that impose compliance duties are final**. The Part II forms and fee criteria (s. 52(1)(d)–(f)), the breach rules and the regulations are still drafts.
 
 ## 1. Personal Data Breach Notification Rules (Draft 1.0, 2024)
 

@@ -2,7 +2,9 @@
 
 Most Sri Lankan apps run on foreign infrastructure. This file applies s. 26 (as substituted in 2025) and the 📜 **final Cross-Border Data Flows Directives No. 1 of 2026** to everyday stacks. Directive details: `references/legal/dpa-instruments.md` §A. Template: `assets/templates/cross-border-transfer-assessment.md`.
 
-Markers: 🟢 in force from 1 Jan 2027 · 📜 final DPA directive · 💡 engineering recommendation.
+Markers: 🟢 in force from 1 Jan 2027 · 📜 final DPA directive · 📘 official DPA guidance (not binding) · 💡 engineering recommendation.
+
+**Two DPA positions to state up front (📘 FAQ N.1, N.3):** the PDPA does **not** require data to be stored in Sri Lanka, and transfers need **no prior DPA approval**. What they need is an instrument under the 2026 directive, or a s. 26(3) exception, in place before the data moves.
 
 ## Is it a cross-border data flow?
 

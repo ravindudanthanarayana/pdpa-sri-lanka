@@ -1,6 +1,6 @@
 # PDPA commencement status — what is in force, and when
 
-**Status as of: 22 December 2026.** Built from the official Gazettes in `../source/commencement-gazettes.txt`, the Amendment Act in `../source/amendment-act-22-2025.txt`, and the DPA's own publication lists. On 22 Dec 2026 the DPA's [Gazettes](https://dpa.gov.lk/gazettes), [Directives](https://dpa.gov.lk/directives), [Drafts](https://dpa.gov.lk/drafts) and [Circulars](https://dpa.gov.lk/circulars) pages were checked. The newest Gazette listed there was still No. 2498/16. Full source list: `source-register.md`.
+**Status as of: 22 December 2026.** Built from the official Gazettes in `../source/commencement-gazettes.txt`, the Amendment Act in `../source/amendment-act-22-2025.txt`, and the DPA's own publication lists. On 22 Dec 2026 the DPA's [Gazettes](https://dpa.gov.lk/gazettes), [Directives](https://dpa.gov.lk/directives), [Drafts](https://dpa.gov.lk/drafts), [Circulars](https://dpa.gov.lk/circulars), [Guidelines](https://dpa.gov.lk/guidelines) and [FAQ](https://dpa.gov.lk/faqs.php) pages were checked, and the Government Printer's Extra Gazette list was searched for "Personal Data". The newest PDPA Gazette is still No. 2498/16. No commencement order exists for Parts II, IV or VII. Full source list: `source-register.md`.
 
 > **Maintainers:** this is the one file to update when a new commencement Gazette comes out. Change the table, add a timeline row, and bump the date above. Other files refer to this one rather than hard-coding commencement dates.
 
@@ -32,9 +32,11 @@
 | 1 Dec 2023 | Gazette Ext. No. 2366/08 (8 Jan 2024), para (a) | Parts VI, VIII, IX, X in operation |
 | *(18 Mar 2025)* | Gazette Ext. No. 2366/08, para (b) | *Had set Parts I, II, III and VII for 18 Mar 2025. **Cancelled.*** |
 | 14 Mar 2025 | Gazette Ext. No. 2427/34 | Repealed para (b) of 2366/08, so the 18 Mar 2025 date was cancelled |
+| 15 Jul 2025 | Gazette Ext. No. 2445/23 | Listed by the Government Printer as a PDPA "Scheme of Recruitment" (no downloadable text). Internal to the Authority |
+| 2 Oct 2025 | Gazette Ext. No. 2456/43 | 📜 Cadre Positions and Scheme of Recruitment **Rules No. 1 of 2025** (s. 52(1)(a)): the Authority's **first rules**. DPA staffing only, with no duties for controllers |
 | 30 Oct 2025 | Amendment Act No. 22 of 2025 certified | s. 1(3) now allows commencement "on such date or dates" (phased) |
 | 7 Aug 2026 | DPA Circular No. 01/2026 | Public-sector guidance; replaces Circular 01/2024 |
-| 17 Jul 2026 | — (computed) | End of the 36-month window in amended s. 52(2) for the Authority's first rules, counted from Part V's commencement on 17 Jul 2023. As of 22 Dec 2026, dpa.gov.lk lists no final rules, only 2024 drafts |
+| 17 Jul 2026 | — (computed) | End of the 36-month window in amended s. 52(2) for the Authority's first rules, counted from Part V's commencement on 17 Jul 2023. The first rules were made in time (Gazette 2456/43, 2 Oct 2025), but they cover DPA staffing only. No rules imposing compliance duties (Part II forms, fee criteria, breach rules) are final; those exist only as 2024 drafts |
 | 13 Jul 2026 (published 22 Jul 2026) | Gazette Ext. No. 2498/16 | Appoints **1 Jan 2027** for s. 2, s. 3, Part I and Part III |
 | 18 Dec 2026 | **Personal Data Protection (Instruments for Cross-Border Data Flows) Directives No. 1 of 2026** | **Final** DPA directive under s. 26(2) read with ss. 32(s), 33(c). Specifies the five transfer instruments. See `dpa-instruments.md` §A |
 | **1 Jan 2027** | — | Core compliance regime starts, including s. 26 (cross-border), so the directive's instruments are needed from that date (interpretation: the directive has no commencement clause of its own) |
@@ -44,7 +46,9 @@
 | Instrument | Status |
 |---|---|
 | Cross-Border Data Flows Directives No. 1 of 2026 | 📜 **Final** (signed 18 Dec 2026) |
-| DPA Circular No. 01/2026 (public sector) | Official guidance (7 Aug 2026), not binding law on private controllers |
+| Cadre Positions and Scheme of Recruitment Rules No. 1 of 2025 | 📜 **Final** (Gazette 2456/43, 2 Oct 2025). Internal to the DPA; no duties for controllers or processors |
+| DPA FAQ (93 questions on the Act as amended) | 📘 Official guidance (page undated; checked 22 Dec 2026). Not binding; silent on what is in force |
+| DPA Circular No. 01/2026 (public sector) | 📘 Official guidance (7 Aug 2026), not binding law on private controllers |
 | Breach notification rules, PDPIA regulations, DPO regulations, fees regulations, rights & appeals regulations, inquiry procedure regulations, DPMP guidelines | 📝 **Drafts** (2024 consultation). Not law |
 | 2024 draft cross-border instruments directive | **Superseded** by the final directive |
 | 2024 draft public-authority data-categories directive | 📝 Draft, written for the **repealed** adequacy model in old s. 26. Largely overtaken by amended s. 26(4)–(5) |

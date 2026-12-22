@@ -204,6 +204,39 @@ def check_templates(root: Path) -> None:
             warn(f"{t.relative_to(root)}: header lacks 'Not legal advice'")
 
 
+# Legal claims verified as wrong (22 Dec 2026). Each pattern is a known-bad phrasing.
+CONTRADICTIONS = [
+    (re.compile(r"no rules \(s\. 52\)[^.]*final|lists no final rules", re.I),
+     "rules ARE final: Cadre Positions Rules No. 1 of 2025 (Gazette 2456/43); say 'no compliance rules are final'"),
+    (re.compile(r"(?<!no )\bright (to|of) (data )?portability\b(?! *(does not|is not))", re.I),
+     "the PDPA has no data portability right (DPA FAQ I.10)"),
+    (re.compile(r"\b(requires?|need|needs|obtain) (the )?(DPA'?s? |Authority'?s? )?(prior )?approval\b[^.]*\b(transfer|abroad|cross-border)", re.I),
+     "transfers need no prior DPA approval (DPA FAQ N.3); they need a directive instrument"),
+    (re.compile(r"\bdata (must|shall) (be stored|remain) in Sri Lanka", re.I),
+     "the PDPA has no data-localisation requirement (DPA FAQ N.1)"),
+    (re.compile(r"adequacy (decision|list)s? (is|are) (required|needed)", re.I),
+     "the adequacy model was repealed by Am. 2025 (s. 26 substituted)"),
+]
+LEGEND_MARKERS = ("🟢", "🟡", "📜", "📘", "📝", "💡")
+
+
+def check_contradictions(root: Path) -> None:
+    for f in md_files(root):
+        rel = str(f.relative_to(root))
+        if rel.startswith(("references/source/", "tests/", "CHANGELOG.md")):  # tests quote bad claims on purpose
+            continue
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if line.strip().rstrip("*").endswith("?"):
+                continue  # a question, not a claim
+            for rx, why in CONTRADICTIONS:
+                if rx.search(line):
+                    err(f"{rel}:{i}: contradicts verified law: {why}")
+    skill = (root / "SKILL.md").read_text(encoding="utf-8")
+    missing = [m for m in LEGEND_MARKERS if m not in skill]
+    if missing:
+        err(f"SKILL.md: status legend lacks {' '.join(missing)}")
+
+
 def check_text_rules(root: Path) -> None:
     for p in root.rglob("*"):
         if not p.is_file() or ".git" in p.parts or p.suffix in {".pdf", ".png", ".jpg", ".pyc"}:
@@ -275,6 +308,7 @@ def main() -> int:
     print("[5] reachability");              check_reachability(root, graph)
     print("[6] templates");                 check_templates(root)
     print("[7] text rules");                check_text_rules(root)
+    print("[7b] verified-law contradictions & legend"); check_contradictions(root)
     if a.online:
         print(f"[8] {len(urls)} external URLs"); check_urls(urls)
     for w in WARNINGS:
