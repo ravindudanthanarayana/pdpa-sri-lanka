@@ -10,7 +10,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea043)](CONTRIBUTING.md)
 
-**Version 2.1.0** · **Last updated: 22 December 2026** · **Website:** https://ravindudanthanarayana.github.io/pdpa-sri-lanka/ ([සිංහල](https://ravindudanthanarayana.github.io/pdpa-sri-lanka/si/))
+**Version 2.1.0** · **Last updated: 22 December 2026** · **Website:** https://pdpaskill.site ([සිංහල](https://pdpaskill.site/si/))
 
 This skill teaches Claude Code (and other AI coding agents) Sri Lanka's data protection law. It covers the **Personal Data Protection Act, No. 9 of 2022**, as amended in 2025. After you install it, you can ask your agent to check your app against the law, fix problems, or write compliance documents. Its answers cite the relevant section of the Act.
 

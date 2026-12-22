@@ -36,7 +36,8 @@ jobs:
       - name: Build and check the website
         # build.py uses only the Python standard library (no dependencies to install).
         # It fails the job on broken links, missing assets, missing SEO tags or unfilled placeholders.
-        run: python3 site/build.py --base-url "${{ steps.pages.outputs.base_url }}/"
+        # The public address (https://pdpaskill.site/) is DEFAULT_URL in build.py.
+        run: python3 site/build.py
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5

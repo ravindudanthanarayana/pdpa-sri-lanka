@@ -107,16 +107,19 @@ Sinhala and Tamil versions of user-facing templates are welcome. Mark them as tr
 The website in `site/` is plain HTML, CSS and a little JavaScript, with no framework and no dependencies.
 
 - **Build and check:** `python3 site/build.py` writes `_site/` (git-ignored) and fails on broken links, missing assets, missing SEO tags, unfilled placeholders or translation key problems.
-- **Preview at the real GitHub Pages subpath:**
+- **Preview in a browser:**
   ```sh
-  python3 site/build.py --base-url http://localhost:8000/pdpa-sri-lanka/
-  mkdir -p /tmp/pdpa-preview && ln -sfn "$PWD/_site" /tmp/pdpa-preview/pdpa-sri-lanka
-  python3 -m http.server 8000 --directory /tmp/pdpa-preview
-  # open http://localhost:8000/pdpa-sri-lanka/ and http://localhost:8000/pdpa-sri-lanka/si/
+  python3 site/build.py --base-url http://localhost:8000/
+  python3 -m http.server 8000 --directory _site
+  # open http://localhost:8000/ and http://localhost:8000/si/
   ```
 - **Version and date are not edited by hand.** They come from `metadata.version` and `metadata.legal-status-as-of` in `SKILL.md`.
 - **Deployment.** `.github/workflows/pages.yml` runs on every push to `main` that touches `site/`, `SKILL.md`, the validator or the workflow, and can be run by hand from the Actions tab. It validates the skill, builds the site, deploys it to GitHub Pages and checks that the live page responds.
-- **One-time repository settings** (already done here): **Settings → Pages → Source: GitHub Actions** (by API: `gh api -X POST repos/OWNER/REPO/pages -f build_type=workflow`). Workflow permissions can stay at the default read-only; the deploy job asks only for `pages: write` and `id-token: write`.
+- **Domain.** The site is served at https://pdpaskill.site/ (the old `ravindudanthanarayana.github.io/pdpa-sri-lanka/` address redirects there). The address is set once, in `DEFAULT_URL` in `site/build.py`.
+- **One-time repository settings** (already done here):
+  - **Settings → Pages → Source: GitHub Actions** (by API: `gh api -X POST repos/OWNER/REPO/pages -f build_type=workflow`).
+  - **Settings → Pages → Custom domain:** `pdpaskill.site`, with **Enforce HTTPS** on. DNS at the registrar: four `A` records for `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `CNAME` for `www` to `ravindudanthanarayana.github.io`.
+  - Workflow permissions can stay at the default read-only; the deploy job asks only for `pages: write` and `id-token: write`.
 
 ## Code of Conduct
 

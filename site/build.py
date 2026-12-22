@@ -2,7 +2,7 @@
 """Build and check the project website. Standard library only.
 
     python3 site/build.py                    # build into _site/ and check it
-    python3 site/build.py --base-url http://localhost:8000/pdpa-sri-lanka/
+    python3 site/build.py --base-url http://localhost:8000/   # local preview
 
 What it does:
 1. Reads the version and the last-updated date from SKILL.md (metadata.version and
@@ -32,7 +32,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "site"
 OUT = ROOT / "_site"
-DEFAULT_URL = "https://ravindudanthanarayana.github.io/pdpa-sri-lanka/"
+DEFAULT_URL = "https://pdpaskill.site/"  # custom domain (GitHub Pages, set in Settings → Pages)
 TEMPLATED = {".html", ".xml", ".txt"}
 SKIP = {"build.py"}
 SKIP_DIRS = {"i18n", "__pycache__"}

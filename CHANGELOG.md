@@ -59,6 +59,9 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - Website: new **Contribute** section ("Built in the open. Improved by the community.") in English and Sinhala, linking each issue form directly, and a Contribute link in the menu and footer. The section menu now hides below 1000px wide, as on phones, so the language switcher always fits.
 - `tests/validate_skill.py` fails if the README's version badge or version line differs from `SKILL.md`.
 
+### Domain
+- The website moved to its own domain, **https://pdpaskill.site** (Sinhala: https://pdpaskill.site/si/). The old GitHub Pages address redirects there. Canonical links, `hreflang`, Open Graph URLs, the sitemap and `robots.txt` all use the new address.
+
 ### Corrections
 - Section 57 says the Sinhala text prevails over the **Tamil** text if they are inconsistent. README, CONTRIBUTING, SKILL.md and the source register had implied it prevails over the English; all now state it precisely.
 
