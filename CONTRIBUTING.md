@@ -25,7 +25,9 @@ If you changed workflows or legal content, re-run the relevant scenarios in `tes
 
 ## Translations
 
-Sinhala and Tamil versions of user-facing templates are welcome. Mark them as translations for legal review. The Sinhala text of the Act prevails over the English (s. 57).
+Sinhala and Tamil versions of user-facing templates are welcome. Mark them as translations for legal review. If the Sinhala and Tamil texts of the Act are inconsistent, the Sinhala text prevails (s. 57).
+
+**Website translations** live in `site/i18n/en.json` (English, the default) and `site/i18n/si.json` (Sinhala). The page itself is one template, `site/index.html`, with `{{t:key}}` placeholders; strings used by the script are the `js.*` keys. The build renders English at the site root and Sinhala at `si/`, and fails if a key is missing from a translation, unknown, or unused. Keep code, commands, file names, Act numbers, section numbers and dates unchanged; keep standard technical terms (API, database, consent, DPIA) in English where developers use them.
 
 ## Website
 

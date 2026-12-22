@@ -1,37 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{LANG}}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sri Lanka PDPA Skill — AI agent skill for Sri Lanka's Personal Data Protection Act</title>
-  <meta name="description" content="An open-source AI agent skill for Claude Code that helps developers and organizations understand and implement Sri Lanka's Personal Data Protection Act (PDPA No. 9 of 2022, as amended in 2025).">
-  <link rel="canonical" href="{{SITE_URL}}">
+  <title>{{t:meta.title}}</title>
+  <meta name="description" content="{{t:meta.description}}">
+  <link rel="canonical" href="{{PAGE_URL}}">
+  <link rel="alternate" hreflang="en" href="{{SITE_URL}}">
+  <link rel="alternate" hreflang="si" href="{{SITE_URL}}si/">
+  <link rel="alternate" hreflang="x-default" href="{{SITE_URL}}">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" href="{{ROOT}}assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="{{ROOT}}assets/apple-touch-icon.png">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sri Lanka PDPA Skill">
   <meta property="og:title" content="Sri Lanka PDPA Skill">
-  <meta property="og:description" content="An AI agent skill that helps developers understand and implement Sri Lanka's Personal Data Protection Act. Install with one command.">
-  <meta property="og:url" content="{{SITE_URL}}">
+  <meta property="og:description" content="{{t:meta.og_description}}">
+  <meta property="og:url" content="{{PAGE_URL}}">
+  <meta property="og:locale" content="{{OG_LOCALE}}">
+  <meta property="og:locale:alternate" content="{{OG_LOCALE_ALT}}">
   <meta property="og:image" content="{{SITE_URL}}assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Sri Lanka PDPA Skill: npx skills add ravindudanthanarayana/pdpa-sri-lanka -g">
+  <meta property="og:image:alt" content="{{t:meta.og_image_alt}}">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Apply the saved theme before first paint (no flash). Only the theme choice is stored, in localStorage. -->
-  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/app.js" defer></script>
+  <!-- Before first paint: apply the saved theme, and (English page only) open the Sinhala page if the visitor chose it before.
+       Only these two choices are stored, in localStorage. -->
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;{{LANG_REDIRECT}}}catch(e){}</script>
+  <link rel="stylesheet" href="{{ROOT}}assets/style.css">
+  <script src="{{ROOT}}assets/app.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
     "name": "Sri Lanka PDPA Skill",
-    "description": "An AI agent skill that helps developers and organizations understand and implement Sri Lanka's Personal Data Protection Act.",
+    "description": "{{t:meta.ld_description}}",
+    "inLanguage": "{{LANG}}",
     "codeRepository": "https://github.com/ravindudanthanarayana/pdpa-sri-lanka",
     "license": "https://opensource.org/licenses/MIT",
     "version": "{{VERSION}}",
@@ -40,29 +47,33 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">{{t:a11y.skip}}</a>
 
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="./" aria-label="Sri Lanka PDPA Skill, home">
-        <img src="assets/logo-96.png" alt="" width="26" height="26">
+      <a class="brand" href="./" aria-label="{{t:a11y.home}}">
+        <img src="{{ROOT}}assets/logo-96.png" alt="" width="26" height="26">
         <span>PDPA Skill</span>
       </a>
-      <nav class="pill-nav" aria-label="Sections">
-        <a href="#demo" data-nav="demo">Demo</a>
-        <a href="#use" data-nav="use">How to use</a>
-        <a href="#features" data-nav="features">Features</a>
-        <a href="#law" data-nav="law">The law</a>
+      <nav class="pill-nav" aria-label="{{t:nav.label}}">
+        <a href="#demo" data-nav="demo">{{t:nav.demo}}</a>
+        <a href="#use" data-nav="use">{{t:nav.use}}</a>
+        <a href="#features" data-nav="features">{{t:nav.features}}</a>
+        <a href="#law" data-nav="law">{{t:nav.law}}</a>
       </nav>
       <div class="top-actions">
-        <a class="gh" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka" aria-label="GitHub repository">
+        <a class="gh" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka" aria-label="{{t:a11y.github}}">
           <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
           <span>GitHub</span>
         </a>
-        <button class="theme" type="button" id="theme-toggle" aria-label="Switch colour theme" title="Switch colour theme">
+        <button class="theme" type="button" id="theme-toggle" aria-label="{{t:a11y.theme}}" title="{{t:a11y.theme}}">
           <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
           <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
         </button>
+        <nav class="lang" aria-label="{{t:a11y.lang}}">
+          <a href="{{ROOT}}" hreflang="en" lang="en" data-lang="en"{{CUR_en}}>English</a>
+          <a href="{{ROOT}}si/" hreflang="si" lang="si" data-lang="si"{{CUR_si}}>සිංහල</a>
+        </nav>
       </div>
     </div>
   </header>
@@ -73,42 +84,42 @@
       <div class="hero-copy reveal">
         <a class="announce" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/CHANGELOG.md">
           <span class="badge">v{{VERSION}}</span>
-          <span>Updated <time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time> &middot; What's new</span>
+          <span>{{t:hero.updated}}</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
-        <h1 id="title">Sri Lanka's data protection law, <span class="accent">inside your coding agent.</span></h1>
-        <p class="lead">An AI agent skill that helps developers and organizations understand and implement Sri Lanka's <strong>Personal Data Protection Act</strong>. It reviews your code, explains the law with section numbers, and writes the documents.</p>
+        <h1 id="title">{{t:hero.title}}</h1>
+        <p class="lead">{{t:hero.lead}}</p>
         <p class="actions">
-          <a class="btn" href="#use">Get started</a>
-          <a class="btn ghost" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka">View on GitHub</a>
+          <a class="btn" href="#use">{{t:hero.cta}}</a>
+          <a class="btn ghost" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka">{{t:hero.github}}</a>
         </p>
       </div>
 
       <div class="install reveal" data-delay="1">
         <div class="install-head">
-          <span>Install in one command</span>
+          <span>{{t:install.title}}</span>
           <span class="muted small">MIT</span>
         </div>
-        <div class="tabs" role="tablist" aria-label="Installation options">
-          <button role="tab" id="t-global" aria-selected="true" aria-controls="p-global" class="tab">All projects</button>
-          <button role="tab" id="t-project" aria-selected="false" aria-controls="p-project" class="tab" tabindex="-1">One project</button>
-          <button role="tab" id="t-git" aria-selected="false" aria-controls="p-git" class="tab" tabindex="-1">Manual</button>
+        <div class="tabs" role="tablist" aria-label="{{t:install.tabs}}">
+          <button role="tab" id="t-global" aria-selected="true" aria-controls="p-global" class="tab">{{t:install.tab_global}}</button>
+          <button role="tab" id="t-project" aria-selected="false" aria-controls="p-project" class="tab" tabindex="-1">{{t:install.tab_project}}</button>
+          <button role="tab" id="t-git" aria-selected="false" aria-controls="p-git" class="tab" tabindex="-1">{{t:install.tab_manual}}</button>
         </div>
         <div role="tabpanel" id="p-global" aria-labelledby="t-global" class="panel">
-          <div class="cmd"><code id="cmd-global"><span class="prompt" aria-hidden="true">$</span>npx skills add ravindudanthanarayana/pdpa-sri-lanka -g</code><button class="copy" type="button" data-copy-target="cmd-global" aria-label="Copy installation command">Copy</button></div>
-          <p class="small muted">Recommended. Needs <a href="https://nodejs.org">Node.js</a>. Pick <b>Claude Code</b> when asked.</p>
+          <div class="cmd"><code id="cmd-global"><span class="prompt" aria-hidden="true">$</span>npx skills add ravindudanthanarayana/pdpa-sri-lanka -g</code><button class="copy" type="button" data-copy-target="cmd-global" aria-label="{{t:install.copy_global}}">{{t:js.copy}}</button></div>
+          <p class="small muted">{{t:install.note_global}}</p>
         </div>
         <div role="tabpanel" id="p-project" aria-labelledby="t-project" class="panel" hidden>
-          <div class="cmd"><code id="cmd-project"><span class="prompt" aria-hidden="true">$</span>npx skills add ravindudanthanarayana/pdpa-sri-lanka</code><button class="copy" type="button" data-copy-target="cmd-project" aria-label="Copy project installation command">Copy</button></div>
-          <p class="small muted">Run inside your project. Installs to <code>.claude/skills/</code> there only.</p>
+          <div class="cmd"><code id="cmd-project"><span class="prompt" aria-hidden="true">$</span>npx skills add ravindudanthanarayana/pdpa-sri-lanka</code><button class="copy" type="button" data-copy-target="cmd-project" aria-label="{{t:install.copy_project}}">{{t:js.copy}}</button></div>
+          <p class="small muted">{{t:install.note_project}}</p>
         </div>
         <div role="tabpanel" id="p-git" aria-labelledby="t-git" class="panel" hidden>
-          <div class="cmd"><code id="cmd-git"><span class="prompt" aria-hidden="true">$</span>git clone https://github.com/ravindudanthanarayana/pdpa-sri-lanka.git ~/.claude/skills/pdpa-sri-lanka</code><button class="copy" type="button" data-copy-target="cmd-git" aria-label="Copy git clone command">Copy</button></div>
-          <p class="small muted">No Node.js needed. Update later with <code>git pull</code>.</p>
+          <div class="cmd"><code id="cmd-git"><span class="prompt" aria-hidden="true">$</span>git clone https://github.com/ravindudanthanarayana/pdpa-sri-lanka.git ~/.claude/skills/pdpa-sri-lanka</code><button class="copy" type="button" data-copy-target="cmd-git" aria-label="{{t:install.copy_git}}">{{t:js.copy}}</button></div>
+          <p class="small muted">{{t:install.note_git}}</p>
         </div>
         <div class="install-foot small">
-          <span>Then open Claude Code and just ask.</span>
-          <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka#readme">Full guide &rarr;</a>
+          <span>{{t:install.foot}}</span>
+          <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka#readme">{{t:install.guide}}</a>
         </div>
       </div>
     </section>
@@ -116,19 +127,19 @@
     <!-- Demo -->
     <section id="demo" class="wrap block" aria-labelledby="demo-h">
       <div class="section-head reveal">
-        <p class="eyebrow">See it in action</p>
-        <h2 id="demo-h">Ask in plain words. Get findings with evidence.</h2>
-        <p class="muted">Excerpts from recorded test runs against the project's deliberately flawed sample app. Pick a task.</p>
+        <p class="eyebrow">{{t:demo.eyebrow}}</p>
+        <h2 id="demo-h">{{t:demo.title}}</h2>
+        <p class="muted">{{t:demo.sub}}</p>
       </div>
 
       <div class="demo reveal" data-delay="1">
-        <div class="demo-tabs" role="tablist" aria-label="Example tasks">
-          <button role="tab" class="dtab" id="d-review" aria-selected="true" aria-controls="demo-panel" data-demo="review">Review code</button>
-          <button role="tab" class="dtab" id="d-schema" aria-selected="false" aria-controls="demo-panel" data-demo="schema" tabindex="-1">Database</button>
-          <button role="tab" class="dtab" id="d-aws" aria-selected="false" aria-controls="demo-panel" data-demo="aws" tabindex="-1">AWS</button>
-          <button role="tab" class="dtab" id="d-transfer" aria-selected="false" aria-controls="demo-panel" data-demo="transfer" tabindex="-1">Cross-border</button>
-          <button role="tab" class="dtab" id="d-ai" aria-selected="false" aria-controls="demo-panel" data-demo="ai" tabindex="-1">AI &amp; LLM</button>
-          <button role="tab" class="dtab" id="d-notice" aria-selected="false" aria-controls="demo-panel" data-demo="notice" tabindex="-1">Privacy notice</button>
+        <div class="demo-tabs" role="tablist" aria-label="{{t:demo.tabs}}">
+          <button role="tab" class="dtab" id="d-review" aria-selected="true" aria-controls="demo-panel" data-demo="review">{{t:demo.tab_review}}</button>
+          <button role="tab" class="dtab" id="d-schema" aria-selected="false" aria-controls="demo-panel" data-demo="schema" tabindex="-1">{{t:demo.tab_schema}}</button>
+          <button role="tab" class="dtab" id="d-aws" aria-selected="false" aria-controls="demo-panel" data-demo="aws" tabindex="-1">{{t:demo.tab_aws}}</button>
+          <button role="tab" class="dtab" id="d-transfer" aria-selected="false" aria-controls="demo-panel" data-demo="transfer" tabindex="-1">{{t:demo.tab_transfer}}</button>
+          <button role="tab" class="dtab" id="d-ai" aria-selected="false" aria-controls="demo-panel" data-demo="ai" tabindex="-1">{{t:demo.tab_ai}}</button>
+          <button role="tab" class="dtab" id="d-notice" aria-selected="false" aria-controls="demo-panel" data-demo="notice" tabindex="-1">{{t:demo.tab_notice}}</button>
         </div>
 
         <div class="window">
@@ -137,14 +148,14 @@
             <p class="ask"><span class="chev" aria-hidden="true">&gt;</span><span id="demo-prompt">Review this application for Sri Lanka PDPA compliance.</span></p>
             <div id="demo-out" class="out">
               <p class="tool"><span class="dot-ok"></span>Skill(pdpa-sri-lanka)</p>
-              <p><b>Top risk:</b> anyone can read any user's record. Duties below apply from 1 Jan 2027.</p>
+              <p>{{t:js.review_lead}}</p>
               <table>
-                <thead><tr><th>Severity</th><th>Finding</th><th>Evidence</th><th>PDPA</th></tr></thead>
+                <thead><tr><th>{{t:js.th_severity}}</th><th>{{t:js.th_finding}}</th><th>{{t:js.th_evidence}}</th><th>{{t:js.th_law}}</th></tr></thead>
                 <tbody>
-                  <tr><td><span class="sev high">High</span></td><td>No auth or ownership check; whole row returned</td><td><code>src/routes/users.ts:25-28</code></td><td>s. 10 🟢</td></tr>
-                  <tr><td><span class="sev high">High</span></td><td>Passwords hashed with unsalted MD5</td><td><code>src/routes/users.ts:17</code></td><td>s. 10 🟢</td></tr>
-                  <tr><td><span class="sev high">High</span></td><td>Children's data with no guardian consent</td><td><code>db/schema.sql:17-26</code></td><td>Sch. II(a) 🟢</td></tr>
-                  <tr><td><span class="sev high">High</span></td><td>NIC, phone and learning notes sent to OpenAI</td><td><code>src/ai/support-bot.ts:9-16</code></td><td>s. 7 🟢</td></tr>
+                  <tr><td><span class="sev high">{{t:js.sev_high}}</span></td><td>{{t:js.review_r1}}</td><td><code>src/routes/users.ts:25-28</code></td><td>s. 10 🟢</td></tr>
+                  <tr><td><span class="sev high">{{t:js.sev_high}}</span></td><td>{{t:js.review_r2}}</td><td><code>src/routes/users.ts:17</code></td><td>s. 10 🟢</td></tr>
+                  <tr><td><span class="sev high">{{t:js.sev_high}}</span></td><td>{{t:js.review_r3}}</td><td><code>db/schema.sql:17-26</code></td><td>Sch. II(a) 🟢</td></tr>
+                  <tr><td><span class="sev high">{{t:js.sev_high}}</span></td><td>{{t:js.review_r4}}</td><td><code>src/ai/support-bot.ts:9-16</code></td><td>s. 7 🟢</td></tr>
                 </tbody>
               </table>
             </div>
@@ -156,75 +167,75 @@
     <!-- How to use -->
     <section id="use" class="wrap block" aria-labelledby="use-h">
       <div class="section-head reveal">
-        <p class="eyebrow">How to use</p>
-        <h2 id="use-h">Three steps. No new tools to learn.</h2>
+        <p class="eyebrow">{{t:use.eyebrow}}</p>
+        <h2 id="use-h">{{t:use.title}}</h2>
       </div>
       <ol class="steps reveal">
         <li>
-          <h3>Install the skill</h3>
-          <p>Run <code>npx skills add ravindudanthanarayana/pdpa-sri-lanka -g</code> once. It works in every project.</p>
+          <h3>{{t:use.s1_title}}</h3>
+          <p>{{t:use.s1_text}}</p>
         </li>
         <li>
-          <h3>Open Claude Code</h3>
-          <p>Start a new Claude Code session in your project directory.</p>
+          <h3>{{t:use.s2_title}}</h3>
+          <p>{{t:use.s2_text}}</p>
         </li>
         <li>
-          <h3>Ask naturally</h3>
-          <p>Ask Claude to review, assess or generate PDPA documentation. The skill loads by itself when your request needs it.</p>
+          <h3>{{t:use.s3_title}}</h3>
+          <p>{{t:use.s3_text}}</p>
         </li>
       </ol>
 
-      <h3 class="sub reveal">Example prompts <span class="muted small">— click to copy</span></h3>
+      <h3 class="sub reveal">{{t:use.prompts_title}}</h3>
       <ul class="prompts reveal" role="list">
-        <li><button class="prompt-chip" type="button" data-copy-text="Review this application for Sri Lanka PDPA compliance.">Review this application for Sri Lanka PDPA compliance.</button></li>
-        <li><button class="prompt-chip" type="button" data-copy-text="Audit my database schema for personal data protection issues.">Audit my database schema for personal data protection issues.</button></li>
-        <li><button class="prompt-chip" type="button" data-copy-text="Review my AWS infrastructure for PDPA-related risks.">Review my AWS infrastructure for PDPA-related risks.</button></li>
-        <li><button class="prompt-chip" type="button" data-copy-text="Assess cross-border personal data transfers.">Assess cross-border personal data transfers.</button></li>
-        <li><button class="prompt-chip" type="button" data-copy-text="Generate a privacy notice for my application.">Generate a privacy notice for my application.</button></li>
-        <li><button class="prompt-chip" type="button" data-copy-text="Review my AI application for personal data protection risks.">Review my AI application for personal data protection risks.</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p1}}">{{t:use.p1}}</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p2}}">{{t:use.p2}}</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p3}}">{{t:use.p3}}</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p4}}">{{t:use.p4}}</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p5}}">{{t:use.p5}}</button></li>
+        <li><button class="prompt-chip" type="button" data-copy-text="{{t:use.p6}}">{{t:use.p6}}</button></li>
       </ul>
     </section>
 
     <!-- Features -->
     <section id="features" class="wrap block" aria-labelledby="features-h">
       <div class="section-head reveal">
-        <p class="eyebrow">What can it do?</p>
-        <h2 id="features-h">From code review to compliance documents.</h2>
+        <p class="eyebrow">{{t:features.eyebrow}}</p>
+        <h2 id="features-h">{{t:features.title}}</h2>
       </div>
       <ul class="cards reveal" role="list">
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span><h3>Codebase compliance reviews</h3><p>Finds personal data in your code and reports each issue with file and line, the PDPA section and a fix.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><h3>Database and API assessments</h3><p>Checks schemas, REST and GraphQL APIs for minimisation, encryption, access control and retention.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.6c0 4.9-3.2 8.7-7.5 10.4-4.3-1.7-7.5-5.5-7.5-10.4V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>Privacy by design</h3><p>Helps new features collect only what's needed, ask for consent properly and delete data on time.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 00.6-8 6 6 0 00-11.6-1.6A4.8 4.8 0 007 18.5z"/></svg></span><h3>Cloud infrastructure</h3><p>Reviews AWS, Azure, Google Cloud, Vercel and Supabase setups for exposure and security gaps.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><h3>Cross-border transfers</h3><p>Applies section 26 and the DPA's final 2026 directive to hosting and vendors outside Sri Lanka.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>AI and LLM privacy</h3><p>Assesses LLM APIs, agents, RAG and vector databases, model training and automated decisions.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></span><h3>DPIAs and privacy notices</h3><p>Generates these and 12 other documents from ready templates, filled from your real project.</p></li>
-        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/></svg></span><h3>Breach response</h3><p>Guides containment, risk assessment and notifications when personal data is exposed.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span><h3>{{t:features.c1_title}}</h3><p>{{t:features.c1_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span><h3>{{t:features.c2_title}}</h3><p>{{t:features.c2_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.6c0 4.9-3.2 8.7-7.5 10.4-4.3-1.7-7.5-5.5-7.5-10.4V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>{{t:features.c3_title}}</h3><p>{{t:features.c3_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 00.6-8 6 6 0 00-11.6-1.6A4.8 4.8 0 007 18.5z"/></svg></span><h3>{{t:features.c4_title}}</h3><p>{{t:features.c4_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><h3>{{t:features.c5_title}}</h3><p>{{t:features.c5_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>{{t:features.c6_title}}</h3><p>{{t:features.c6_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></span><h3>{{t:features.c7_title}}</h3><p>{{t:features.c7_text}}</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/></svg></span><h3>{{t:features.c8_title}}</h3><p>{{t:features.c8_text}}</p></li>
       </ul>
 
       <dl class="stats reveal">
-        <div><dt>Templates</dt><dd>14</dd></div>
-        <div><dt>Workflows</dt><dd>7</dd></div>
-        <div><dt>Test scenarios</dt><dd>11</dd></div>
-        <div><dt>Dependencies</dt><dd>0</dd></div>
+        <div><dt>{{t:features.stat_templates}}</dt><dd>14</dd></div>
+        <div><dt>{{t:features.stat_workflows}}</dt><dd>7</dd></div>
+        <div><dt>{{t:features.stat_scenarios}}</dt><dd>11</dd></div>
+        <div><dt>{{t:features.stat_deps}}</dt><dd>0</dd></div>
       </dl>
     </section>
 
     <!-- The law -->
     <section id="law" class="wrap block" aria-labelledby="law-h">
       <div class="section-head reveal">
-        <p class="eyebrow">The law, at a glance</p>
-        <h2 id="law-h">Core duties start on 1 January 2027.</h2>
-        <p class="countdown" id="countdown" data-target="2027-01-01T00:00:00+05:30">Parts I and III of the Act apply from 1 January 2027 (Gazette No. 2498/16).</p>
+        <p class="eyebrow">{{t:law.eyebrow}}</p>
+        <h2 id="law-h">{{t:law.title}}</h2>
+        <p class="countdown" id="countdown" data-target="2027-01-01T00:00:00+05:30">{{t:law.countdown}}</p>
       </div>
       <ol class="timeline reveal">
-        <li><time datetime="2022-03-19">19 Mar 2022</time><p><b>Act No. 9 of 2022</b> certified.</p></li>
-        <li><time datetime="2023-07-17">17 Jul 2023</time><p><b>Data Protection Authority</b> provisions (Part V) in force.</p></li>
-        <li><time datetime="2025-10-30">30 Oct 2025</time><p><b>Amendment Act No. 22 of 2025</b> certified.</p></li>
-        <li><time datetime="2026-07-22">22 Jul 2026</time><p><b>Gazette No. 2498/16</b> published, setting the start date for Parts I and III.</p></li>
-        <li><time datetime="2026-12-18">18 Dec 2026</time><p><b>Cross-border directive</b> issued by the DPA (final).</p></li>
-        <li class="key"><time datetime="2027-01-01">1 Jan 2027</time><p><b>Parts I and III in force:</b> processing duties, DPO, vendors, breaches, DPIAs, transfers.</p></li>
-        <li class="pending"><time>Not set</time><p><b>Parts II, IV and VII</b> (rights, marketing, fines) wait for a future gazette.</p></li>
+        <li><time datetime="2022-03-19">{{t:law.t1_date}}</time><p>{{t:law.t1}}</p></li>
+        <li><time datetime="2023-07-17">{{t:law.t2_date}}</time><p>{{t:law.t2}}</p></li>
+        <li><time datetime="2025-10-30">{{t:law.t3_date}}</time><p>{{t:law.t3}}</p></li>
+        <li><time datetime="2026-07-22">{{t:law.t4_date}}</time><p>{{t:law.t4}}</p></li>
+        <li><time datetime="2026-12-18">{{t:law.t5_date}}</time><p>{{t:law.t5}}</p></li>
+        <li class="key"><time datetime="2027-01-01">{{t:law.t6_date}}</time><p>{{t:law.t6}}</p></li>
+        <li class="pending"><time>{{t:law.t7_date}}</time><p>{{t:law.t7}}</p></li>
       </ol>
     </section>
 
@@ -232,18 +243,18 @@
     <section id="accuracy" class="wrap block" aria-labelledby="accuracy-h">
       <div class="split">
         <div class="section-head reveal">
-          <p class="eyebrow">Legal accuracy</p>
-          <h2 id="accuracy-h">Every claim says how firm it is.</h2>
-          <p class="muted">Built only from official sources: the 2022 Act, the 2025 Amendment Act, government gazettes, and publications of the Data Protection Authority of Sri Lanka. Drafts are never presented as law.</p>
-          <p><a class="link" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/references/legal/source-register.md">Browse the legal source register &rarr;</a></p>
+          <p class="eyebrow">{{t:accuracy.eyebrow}}</p>
+          <h2 id="accuracy-h">{{t:accuracy.title}}</h2>
+          <p class="muted">{{t:accuracy.text}}</p>
+          <p><a class="link" href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/references/legal/source-register.md">{{t:accuracy.link}}</a></p>
         </div>
         <ul class="labels reveal" data-delay="1" role="list">
-          <li><span class="dot" aria-hidden="true">🟢</span><span><strong>In force</strong> or starting 1 Jan 2027</span></li>
-          <li><span class="dot" aria-hidden="true">🟡</span><span><strong>Enacted</strong>, not yet in force</span></li>
-          <li><span class="dot" aria-hidden="true">📜</span><span><strong>Final</strong> DPA instrument</span></li>
-          <li><span class="dot" aria-hidden="true">📘</span><span><strong>Official guidance</strong>, not binding</span></li>
-          <li><span class="dot" aria-hidden="true">📝</span><span><strong>Draft</strong>, not law</span></li>
-          <li><span class="dot" aria-hidden="true">💡</span><span><strong>Recommendation</strong>, good practice</span></li>
+          <li><span class="dot" aria-hidden="true">🟢</span><span>{{t:accuracy.l1}}</span></li>
+          <li><span class="dot" aria-hidden="true">🟡</span><span>{{t:accuracy.l2}}</span></li>
+          <li><span class="dot" aria-hidden="true">📜</span><span>{{t:accuracy.l3}}</span></li>
+          <li><span class="dot" aria-hidden="true">📘</span><span>{{t:accuracy.l4}}</span></li>
+          <li><span class="dot" aria-hidden="true">📝</span><span>{{t:accuracy.l5}}</span></li>
+          <li><span class="dot" aria-hidden="true">💡</span><span>{{t:accuracy.l6}}</span></li>
         </ul>
       </div>
     </section>
@@ -251,8 +262,8 @@
     <!-- Disclaimer -->
     <section id="disclaimer" class="wrap block" aria-labelledby="disclaimer-h">
       <div class="note reveal">
-        <h2 id="disclaimer-h">Limitations</h2>
-        <p>This skill provides informational and technical compliance assistance. It is <strong>not professional legal advice</strong>. Verify legal interpretations independently with qualified Sri Lankan legal professionals. The law can change after the date above, and where the official language versions of the Act differ, the Sinhala text prevails.</p>
+        <h2 id="disclaimer-h">{{t:disclaimer.title}}</h2>
+        <p>{{t:disclaimer.text}}</p>
       </div>
     </section>
   </main>
@@ -260,18 +271,19 @@
   <footer class="foot">
     <div class="wrap foot-inner">
       <div>
-        <p class="brand foot-brand"><img src="assets/logo-96.png" alt="" width="22" height="22"><span>Sri Lanka PDPA Skill</span></p>
-        <p class="small">v{{VERSION}} · Updated <time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time> · MIT License</p>
-        <p class="small">This site sets no cookies, loads nothing from third parties, and stores only your theme choice in your browser.</p>
+        <p class="brand foot-brand"><img src="{{ROOT}}assets/logo-96.png" alt="" width="22" height="22"><span>Sri Lanka PDPA Skill</span></p>
+        <p class="small">{{t:footer.meta}}</p>
+        <p class="small">{{t:footer.privacy}}</p>
       </div>
-      <nav class="foot-links" aria-label="Footer">
+      <nav class="foot-links" aria-label="{{t:footer.label}}">
         <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka">GitHub</a>
-        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka#readme">Documentation</a>
-        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/CHANGELOG.md">Changelog</a>
-        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/LICENSE">License</a>
+        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka#readme">{{t:footer.docs}}</a>
+        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/CHANGELOG.md">{{t:footer.changelog}}</a>
+        <a href="https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/LICENSE">{{t:footer.license}}</a>
       </nav>
     </div>
   </footer>
   <p class="sr-only" aria-live="polite" id="copy-status"></p>
+  <script type="application/json" id="i18n">{{I18N_JSON}}</script>
 </body>
 </html>

@@ -8,6 +8,11 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
+  /* ---------- Translations: the build embeds this page's js.* strings (English fallback included) ---------- */
+  var STRINGS = {};
+  try { STRINGS = JSON.parse(($("#i18n") || {}).textContent || "{}"); } catch (e) {}
+  function T(key) { return STRINGS[key] || key; }
+
   /* ---------- Theme toggle (stores only "light" / "dark") ---------- */
   var themeBtn = $("#theme-toggle");
   function isDark() {
@@ -39,8 +44,8 @@
     var original = btn.dataset.label || btn.textContent;
     btn.dataset.label = original;
     btn.classList.toggle("done", ok);
-    if (btn.classList.contains("copy")) btn.textContent = ok ? "Copied" : "Press ⌘C";
-    if (status) status.textContent = ok ? label + " copied to clipboard." : "Copy failed. Select the text and copy it manually.";
+    if (btn.classList.contains("copy")) btn.textContent = ok ? T("js.copied") : T("js.copy_fallback");
+    if (status) status.textContent = ok ? label : T("js.copy_failed");
     clearTimeout(btn._t);
     btn._t = setTimeout(function () { btn.classList.remove("done"); if (btn.classList.contains("copy")) btn.textContent = original; }, 1600);
   }
@@ -52,8 +57,8 @@
       var el = document.getElementById(btn.dataset.copyTarget);
       var clone = el.cloneNode(true);
       $$("[aria-hidden='true']", clone).forEach(function (n) { n.remove(); });
-      text = clone.textContent.trim(); label = "Command";
-    } else { text = btn.dataset.copyText; label = "Prompt"; }
+      text = clone.textContent.trim(); label = T("js.copied_command");
+    } else { text = btn.dataset.copyText; label = T("js.copied_prompt"); }
     copyText(text).then(function () { flash(btn, true, label); }, function () { flash(btn, false, label); });
   });
 
@@ -81,65 +86,68 @@
   var installTabs = $(".tabs");
   if (installTabs) tablist(installTabs);
 
-  /* ---------- Demo: excerpts from the project's recorded test runs ---------- */
+  /* ---------- Demo: excerpts from the project's recorded test runs ----------
+     Prompts stay in English: they are the inputs the tests actually used.
+     Findings are translated; file paths, code and section references never are. */
   var E = function (s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); };
+  var SEV = { crit: T("js.sev_critical"), high: T("js.sev_high"), med: T("js.sev_medium") };
   function row(sev, finding, evidence, law) {
-    var cls = sev === "Critical" ? "crit" : sev === "High" ? "high" : "med";
-    return "<tr><td><span class='sev " + cls + "'>" + sev + "</span></td><td>" + E(finding) + "</td><td><code>" + E(evidence) + "</code></td><td>" + law + "</td></tr>";
+    return "<tr><td><span class='sev " + sev + "'>" + SEV[sev] + "</span></td><td>" + E(finding) + "</td><td><code>" + E(evidence) + "</code></td><td>" + law + "</td></tr>";
   }
   function table(rows) {
-    return "<table><thead><tr><th>Severity</th><th>Finding</th><th>Evidence</th><th>PDPA</th></tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+    return "<table><thead><tr><th>" + T("js.th_severity") + "</th><th>" + T("js.th_finding") + "</th><th>" + T("js.th_evidence") +
+      "</th><th>" + T("js.th_law") + "</th></tr></thead><tbody>" + rows.join("") + "</tbody></table>";
   }
   var tool = "<p class='tool'><span class='dot-ok'></span>Skill(pdpa-sri-lanka)</p>";
   var DEMOS = {
     review: {
       prompt: "Review this application for Sri Lanka PDPA compliance.",
-      html: tool + "<p><b>Top risk:</b> anyone can read any user's record. Duties below apply from 1 Jan 2027.</p>" + table([
-        row("High", "No auth or ownership check; whole row returned", "src/routes/users.ts:25-28", "s. 10 🟢"),
-        row("High", "Passwords hashed with unsalted MD5", "src/routes/users.ts:17", "s. 10 🟢"),
-        row("High", "Children's data with no guardian consent", "db/schema.sql:17-26", "Sch. II(a) 🟢"),
-        row("High", "NIC, phone and learning notes sent to OpenAI", "src/ai/support-bot.ts:9-16", "s. 7 🟢")
-      ])
+      html: function () { return tool + "<p>" + T("js.review_lead") + "</p>" + table([
+        row("high", T("js.review_r1"), "src/routes/users.ts:25-28", "s. 10 🟢"),
+        row("high", T("js.review_r2"), "src/routes/users.ts:17", "s. 10 🟢"),
+        row("high", T("js.review_r3"), "db/schema.sql:17-26", "Sch. II(a) 🟢"),
+        row("high", T("js.review_r4"), "src/ai/support-bot.ts:9-16", "s. 7 🟢")
+      ]); }
     },
     schema: {
       prompt: "Audit my database schema for personal data protection issues.",
-      html: tool + "<p><b>Fix first:</b> children's data, plaintext NIC numbers, and request bodies logged forever.</p>" + table([
-        row("Critical", "Under-16s' data with no recorded guardian consent", "db/schema.sql:17-25", "s. 5, Sch. II(a) 🟢"),
-        row("Critical", "password_md5 column", "db/schema.sql:11", "s. 10 🟢"),
-        row("High", "NIC stored in plaintext", "db/schema.sql:7", "ss. 7, 10 🟢"),
-        row("High", "AI risk flag auto-suspends tutors, no review", "db/schema.sql:33", "s. 24, Sch. V 🟢 · s. 18 🟡")
-      ])
+      html: function () { return tool + "<p>" + T("js.schema_lead") + "</p>" + table([
+        row("crit", T("js.schema_r1"), "db/schema.sql:17-25", "s. 5, Sch. II(a) 🟢"),
+        row("crit", T("js.schema_r2"), "db/schema.sql:11", "s. 10 🟢"),
+        row("high", T("js.schema_r3"), "db/schema.sql:7", "ss. 7, 10 🟢"),
+        row("high", T("js.schema_r4"), "db/schema.sql:33", "s. 24, Sch. V 🟢 · s. 18 🟡")
+      ]); }
     },
     aws: {
       prompt: "Review my AWS infrastructure for PDPA-related risks.",
-      html: tool + "<p>Terraform reviewed. The NIC-scan bucket and the database are both reachable from the internet.</p>" + table([
-        row("High", "All four S3 public-access blocks are false", "infra/main.tf:4-9", "s. 10 🟢"),
-        row("High", "RDS publicly accessible; port 5432 open to 0.0.0.0/0", "infra/main.tf:17,25-31", "s. 10 🟢"),
-        row("High", "storage_encrypted = false", "infra/main.tf:18", "s. 10 🟢"),
-        row("Medium", "No S3 access logs or database log export", "infra/main.tf", "ss. 12, 23 🟢")
-      ])
+      html: function () { return tool + "<p>" + T("js.aws_lead") + "</p>" + table([
+        row("high", T("js.aws_r1"), "infra/main.tf:4-9", "s. 10 🟢"),
+        row("high", T("js.aws_r2"), "infra/main.tf:17,25-31", "s. 10 🟢"),
+        row("high", T("js.aws_r3"), "infra/main.tf:18", "s. 10 🟢"),
+        row("med", T("js.aws_r4"), "infra/main.tf", "ss. 12, 23 🟢")
+      ]); }
     },
     transfer: {
       prompt: "Assess cross-border personal data transfers.",
-      html: tool + "<p><b>You need one transfer instrument per recipient</b> by 1 Jan 2027. No data localisation and no prior DPA approval are required.</p>" +
-        "<p class='muted small'>s. 26(2) 🟢 and Cross-Border Data Flows Directives No. 1 of 2026 📜 allow any one of:</p>" +
-        "<div class='chips'><span>Binding corporate rules</span><span>An agreement</span><span>A code of conduct</span><span>A listed certification</span><span>A cross-border impact assessment</span></div>" +
-        "<p class='small'><b>Recommendation 💡</b> each vendor's processing agreement, plus a short impact assessment. ISO 27001 and SOC 2 don't count as instruments.</p>"
+      html: function () { return tool + "<p>" + T("js.transfer_lead") + "</p>" +
+        "<p class='muted small'>" + T("js.transfer_basis") + "</p>" +
+        "<div class='chips'><span>" + [T("js.transfer_i1"), T("js.transfer_i2"), T("js.transfer_i3"), T("js.transfer_i4"), T("js.transfer_i5")].join("</span><span>") + "</span></div>" +
+        "<p class='small'>" + T("js.transfer_rec") + "</p>"; }
     },
     ai: {
       prompt: "Review my AI application for personal data protection risks.",
-      html: tool + "<p><b>Not as the code stands.</b> The PDPA doesn't ban LLM APIs, but children's health notes go to OpenAI without the safeguards it requires.</p>" + table([
-        row("Critical", "Vector search has no tutor or student filter", "src/rag/index.ts:14", "s. 10 🟢"),
-        row("Critical", "Child's learning-difficulty notes sent to OpenAI", "src/ai/support-bot.ts:9-16", "s. 5(b), Sch. II 🟢"),
-        row("High", "NIC and phone sent, though the task needs neither", "src/ai/support-bot.ts:9-16", "s. 7 🟢"),
-        row("High", "Full prompts and responses copied into logs", "src/ai/support-bot.ts:15,17", "ss. 7, 9, 10 🟢")
-      ])
+      html: function () { return tool + "<p>" + T("js.ai_lead") + "</p>" + table([
+        row("crit", T("js.ai_r1"), "src/rag/index.ts:14", "s. 10 🟢"),
+        row("crit", T("js.ai_r2"), "src/ai/support-bot.ts:9-16", "s. 5(b), Sch. II 🟢"),
+        row("high", T("js.ai_r3"), "src/ai/support-bot.ts:9-16", "s. 7 🟢"),
+        row("high", T("js.ai_r4"), "src/ai/support-bot.ts:15,17", "ss. 7, 9, 10 🟢")
+      ]); }
     },
     notice: {
       prompt: "Generate a privacy notice for my application.",
-      html: tool + "<p><b>Draft written</b> from what the code actually does. <code>[TODO]</code> marks facts the repo doesn't show; ⚠️ marks text that depends on a fix.</p>" +
-        "<ul class='small'><li>1. Who we are · 2. What we collect, why, and our legal basis</li><li>3. Consent and withdrawal · 4. Who we share it with</li><li>5. Transfers outside Sri Lanka · 6. How long we keep it</li><li>7. Automated decisions · 8. Your rights · 9. Complaints</li></ul>" +
-        "<p class='small muted'>Next: have Sinhala and Tamil versions prepared and reviewed 📘, and show a short summary on the sign-up form.</p>"
+      html: function () { return tool + "<p>" + T("js.notice_lead") + "</p>" +
+        "<ul class='small'><li>" + [T("js.notice_s1"), T("js.notice_s2"), T("js.notice_s3"), T("js.notice_s4")].join("</li><li>") + "</li></ul>" +
+        "<p class='small muted'>" + T("js.notice_next") + "</p>"; }
     }
   };
 
@@ -149,12 +157,23 @@
   function show(key) {
     var d = DEMOS[key]; if (!d) return;
     promptEl.textContent = d.prompt;
-    outEl.innerHTML = d.html;
+    outEl.innerHTML = d.html();
     outEl.style.animation = "none"; void outEl.offsetWidth; outEl.style.animation = "";
   }
   if (demoTabs && promptEl && outEl) tablist(demoTabs, function (tab) { show(tab.dataset.demo); });
 
-  /* ---------- Reveal on scroll, stats count-up, step line ---------- */
+  /* ---------- Language switch: remember the choice and stay on the same section ---------- */
+  $$("[data-lang]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      try { localStorage.setItem("lang", a.dataset.lang); } catch (err) {}
+      if (a.getAttribute("aria-current")) { e.preventDefault(); return; }
+      var here = null;
+      $$("main section[id]").forEach(function (s) { if (s.getBoundingClientRect().top < window.innerHeight * 0.35) here = s.id; });
+      if (here) { e.preventDefault(); location.href = a.href.split("#")[0] + "#" + here; }
+    });
+  });
+
+  /* ---------- Reveal on scroll ---------- */
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -190,9 +209,9 @@
   if (cd) {
     var target = new Date(cd.dataset.target).getTime();
     var days = Math.ceil((target - Date.now()) / 86400000);
-    if (days > 1) cd.innerHTML = "<b>" + days + " days</b> until Parts I and III apply (Gazette No. 2498/16). Rights, direct marketing and fines have no start date yet.";
-    else if (days === 1) cd.innerHTML = "<b>1 day</b> until Parts I and III apply (Gazette No. 2498/16).";
-    else cd.innerHTML = "<b>In force.</b> Parts I and III have applied since 1 January 2027 (Gazette No. 2498/16).";
+    if (days > 1) cd.innerHTML = T("js.countdown_many").replace("{n}", days);
+    else if (days === 1) cd.innerHTML = T("js.countdown_one");
+    else cd.innerHTML = T("js.countdown_done");
   }
 
 })();

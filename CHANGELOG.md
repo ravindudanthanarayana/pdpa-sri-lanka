@@ -49,6 +49,10 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - `.github/workflows/pages.yml` deploys to GitHub Pages (https://ravindudanthanarayana.github.io/pdpa-sri-lanka/) on push to `main` or on demand.
 - Redesign, still dependency-free: a demo with excerpts from the recorded test runs, a PDPA timeline with a countdown to 1 January 2027, install tabs, copyable prompts and a light/dark toggle. Motion is limited to a short fade-in, and none plays for visitors who prefer reduced motion.
 - New logo (shield with check mark) on the website, favicon, social preview image and README; the site's accent colour now matches the logo's blue.
+- **Sinhala version** of the website at `si/`, with an English/සිංහල switcher that keeps your place and remembers the choice. One template and two dictionaries (`site/i18n/`); the build fails on missing, unknown or unused keys. Language-aware titles, descriptions, `hreflang`, Open Graph locale and sitemap entries.
+
+### Corrections
+- Section 57 says the Sinhala text prevails over the **Tamil** text if they are inconsistent. README, CONTRIBUTING, SKILL.md and the source register had implied it prevails over the English; all now state it precisely.
 
 ### Tests
 - `tests/validate_skill.py` has new checks:

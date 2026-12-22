@@ -12,7 +12,7 @@ Every legal claim in this skill traces to one of the sources below, listed in or
 - **Draft:** published for consultation; not law.
 - **Superseded:** replaced or overtaken; historical only.
 
-**Local copies.** These are plain-text extractions of the official files, in `references/source/`. Line breaks and some characters differ from the print, and Sinhala headers may be garbled, so confirm any quote that matters against the official PDF. **The Sinhala text of the Act prevails** over the English if they differ (s. 57).
+**Local copies.** These are plain-text extractions of the official files, in `references/source/`. Line breaks and some characters differ from the print, and Sinhala headers may be garbled, so confirm any quote that matters against the official PDF. **The Sinhala text of the Act prevails** if the Sinhala and Tamil texts are inconsistent (s. 57). This skill works from the English text, so confirm any point that matters against the Sinhala text.
 
 ## 1. Legislation
 

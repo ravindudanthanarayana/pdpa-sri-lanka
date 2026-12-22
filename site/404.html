@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- GitHub Pages serves this page at any missing URL, at any depth, so resolve assets from the site root. -->
   <base href="{{BASE_PATH}}">
-  <title>Page not found — Sri Lanka PDPA Skill</title>
+  <title>{{t:nf.title}}</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -27,9 +27,16 @@
   </header>
   <main class="wrap notfound">
     <p class="code">404</p>
-    <h1>Page not found</h1>
-    <p class="lead">This page doesn't exist. The whole site is a single page.</p>
-    <p class="actions"><a class="btn" href="./">Go to the home page</a></p>
+    <div class="nf-lang">
+      <h1>{{t:nf.heading}}</h1>
+      <p class="lead">{{t:nf.text}}</p>
+      <p class="actions"><a class="btn" href="./">{{t:nf.home}}</a></p>
+    </div>
+    <div class="nf-lang" lang="si">
+      <h2>{{si:nf.heading}}</h2>
+      <p class="lead">{{si:nf.text}}</p>
+      <p class="actions"><a class="btn ghost" href="si/">{{si:nf.home}}</a></p>
+    </div>
   </main>
   <footer class="foot">
     <div class="wrap foot-inner">
