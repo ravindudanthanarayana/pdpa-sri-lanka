@@ -1,0 +1,250 @@
+
+----- page 1 -----
+1 
+First Floor, Block 5, BMICH, Bauddhaloka Mawatha, Colombo 07, Sri Lanka. 
+Tel: +94 (0)112697241, Email: info@dpa.gov.lk, Web: www.dpa.gov.lk 
+L.D.-B 3/2023(II)
+PERSONAL DATA PROTECTION ACT, NO. 9 OF 2022 
+Directives made by the Data Protection Authority of Sri Lanka, under subsection (2) of section 
+26, read with paragraph (s) of section 32 and paragraph (c) of section 33 of the Personal Data 
+Protection Act, No. 9 of 2022.  
+         Rajeeva Bandaranaike 
+         Chairman 
+Data Protection Authority of Sri Lanka 
+Colombo,  
+18th December, 2026 
+DIRECTIVES  
+1. These Directives may be cited as the Personal Data Protection (Instruments for Cross-
+Border Data Flows) Directives No. 1 of 2026.
+2. For the purpose of subsection (2) of section 26 of the Act, a controller or processor shall
+adopt any one of the following instruments to ensure binding and enforceable commitments of
+the recipient in the third country to ensure appropriate safeguards to the rights of the data subjects
+and remedies provided by the Act: -
+(a) binding corporate rules referred to in directive 4;
+(b) an agreement referred to in directive 4;
+(c) a code of conduct referred to in directive 4;
+(d) a binding certification scheme referred to in directive 4; or
+(e) a cross-border processing impact assessment referred to in directive 5.
+
+----- page 2 -----
+ 
+2 
+ 
+3. Subject to the provisions of subsections (3), (4) and (5) of section 26 of the Act, a 
+controller, processor or sub-processor may engage in a cross-border data flow by transferring 
+personal data to a controller, processor or sub-processor in a third country for processing, where- 
+(a) the controller, processor or sub-processor, as the case may be, who transfers such 
+personal data and the recipient of such personal data-  
+(i) is subject to any binding corporate rules under directive 4; or  
+(ii) has entered into an agreement under directive 4;   
+(b) the recipient of such personal data-  
+(i) has undertaken to comply with a code of conduct under directive 4; or  
+(ii) is certified as compliant under a certification scheme under directive 4; or  
+(c) the controller, processor or sub-processor, as the case may be, who transfers such 
+personal data has carried out a cross-border processing impact assessment under 
+directive 5.  
+4. (1) Binding corporate rules, an agreement, a code of conduct or a certification scheme 
+shall qualify for the purposes of directive 3, in relation to the processing of personal data, under 
+the following circumstances-  
+(a) where the recipient is a controller, such binding corporate rules, agreement, code 
+of conduct or certification scheme shall include written, binding and enforceable 
+controller’s processing obligations applicable to the recipient;   
+(b) where the recipient is a processor or sub-processor, such binding corporate rules, 
+agreement, code of conduct or certification scheme shall include written, binding and 
+enforceable processor’s processing obligations applicable to the recipient; and  
+(c) such binding corporate rules, agreement, code of conduct or certification scheme 
+shall expressly confer enforceable rights on data subjects with regard to the 
+controller’s processing obligations, or processor’s processing obligations, as the case 
+may be, in so far as they apply to the processing of their personal data.  
+(2) For the purposes of directive 3 and this directive, a certification scheme shall include any 
+certification system specified in the Schedule hereto.  
+5. A cross-border processing impact assessment shall qualify for the purposes of directive 3, 
+if the controller, processor or sub-processor, as the case may be, who transfers personal data has 
+assessed-  
+(a) the relevant written law and enforcement mechanisms relating to the protection of 
+personal data in the third country; and   
+(b) the binding and enforceable commitments of the recipient in the third country,  
+----- page 3 -----
+ 
+3 
+ 
+and such assessment reasonably concludes that the combination of such law, enforcement 
+mechanisms and commitments ensure appropriate safeguards of the rights of data subjects and 
+remedies protected by the Act, including controller’s processing obligations and processor’s 
+processing obligations, as applicable.  
+6. Where a controller, processor or sub-processor engages in a cross-border data flow 
+involving the direct processing of personal data in a third country, such processing shall be carried 
+out in compliance with the controller’s processing obligations or processor’s processing 
+obligations, as may be applicable.  
+7. Where a controller, processor or sub-processor transfers personal data for further 
+processing to a recipient in a third country to whom the Act may not apply in terms of subsection 
+(1) of section 2 of the Act, the board of directors or equivalent authority of such controller, 
+processor or sub-processor, as the case may be, shall ensure that-  
+(a) the controller, processor or sub-processor shall take all necessary steps to comply 
+with-  
+(i) the controller’s processing obligations or processor’s processing 
+obligations, as may be applicable, with respect to such processing; and  
+(ii) the provisions of the Act and any regulation, rule or other instrument made 
+thereunder applicable to further processing of personal data; and  
+(b) the controller, processor or sub-processor, as the case may be, shall submit to its 
+board of directors or equivalent authority an annual report on the steps taken under 
+paragraph (a).  
+8. For the purposes of these directives -  
+(a) “controller’s processing obligations” means-  
+(i) obligations of a controller set out in Part I, Part II and sections 20, 
+21, 22, 23, 24 and 25 of the Act with respect to any processing and any 
+further processing of the personal data to be carried out by it or by any 
+processor or sub-processor on its behalf;   
+(ii) obligation of a controller to enter into a written, binding and 
+enforceable agreement in relation to such cross-border data flow 
+involving the processing of personal data by a processor;   
+(b) “processor’s processing obligations” means-  
+(i) obligations of a processor or sub-processor to designate or appoint 
+a Data Protection Officer under section 20 of the Act, in the 
+circumstances set out in subsection (1) of section 20 of the Act;  
+(ii) obligations of a processor or sub-processor to comply with the 
+provisions of section 22 of the Act; and  
+----- page 4 -----
+ 
+4 
+ 
+(iii) obligations of a processor or sub-processor to enter into a written, 
+binding and enforceable agreement in relation to such cross-border data 
+flow involving the processing of personal data by the processor or sub-
+processor, as may be applicable.  
+9. A controller, processor or sub-processor who engages in a cross-border data flow shall 
+provide to the Data Protection Authority a copy of-  
+(a) the instrument relied upon under directive 2, where applicable; and   
+(b) where directive 7 applies, any annual report referred to in paragraph (b) of 
+such directive, if requested by such Authority in writing.  
+10. Nothing in these directives shall be interpreted to –  
+(a) limit the obligations of controllers and processors relating to the processing 
+of personal data, including any transfers of personal data to third parties, under the 
+Act and any regulation, rule or other instrument made thereunder; and  
+(b) permit a controller or processor who is a public authority, to engage in a 
+cross-border data flow prohibited under subsection (4) of section 26 of the Act.  
+11. In these directives, unless the context otherwise requires- “Act” means the Personal Data 
+Protection Act, No. 9 of 2022; “binding corporate rules” means personal data protection policies 
+and procedures adhered to by the members of a group of firms under common control with respect 
+to the transfer of personal data among such members and containing the controller’s processing 
+obligations or processor’s processing obligations, as applicable;  
+“certifying body” means a body local or foreign that provides certification services 
+relating to the processing of personal data or qualifications of Data Protection 
+Officers;  
+“certification scheme” means a scheme under which a certifying body having an 
+appropriate level of expertise in relation to the subject-matter of the scheme 
+certifies participants in the scheme as compliant with these directives and any 
+other criteria relating to the processing of personal data or qualifications under 
+the scheme;  
+“code of conduct” means a code setting out personal data protection policies and 
+procedures where compliance by the controllers or processors undertaking to 
+apply it is subject to mandatory monitoring by a body having an appropriate 
+level of expertise in relation to the subject-matter of the code;  
+“controller” means, any natural or legal person, public authority, public corporation, 
+non-governmental organization, agency or any other body or entity which alone 
+or jointly with others determines the purposes and means of the processing of 
+personal data;  
+“cross-border data flow” means, the movement of personal data out of the territory of 
+Sri Lanka for the purpose of processing personal data in a third country;  
+----- page 5 -----
+ 
+5 
+ 
+“cross-border processing impact assessment” means an assessment referred to in 
+directive 5;  
+“Data Protection Authority” means the Data Protection Authority of Sri Lanka 
+established under the Personal Data Protection Act, No. 9 of 2022;  
+“Data Protection Officer” means, the person designated or appointed under section 20 
+of the Act and includes a third party who is not directly employed by a controller 
+or processor, but fulfils the responsibilities under subsection (5) of section 20 
+of the Act;  
+“data subject” means, an identified or identifiable natural person, alive or deceased, to 
+whom the personal data relates;  
+“direct processing” means processing conducted directly by the relevant controller or 
+processor, as opposed to any processing conducted by a processor acting on its 
+behalf (in the case of a controller) or any sub-processor;  
+“further processing” means any subsequent processing of personal data, whether for 
+the purpose for which the data was originally collected or for another purpose;   
+“identifiable natural person” is a natural person who can be identified, directly or 
+indirectly, by reference to any personal data;  
+“local authority” means, a Municipal Council, Urban Council or a Pradeshiya Sabha 
+and includes any authority created or established by or under any law to 
+exercise, perform and discharge powers, duties and functions corresponding or 
+similar to the powers, duties and functions exercised, performed or discharged 
+by any such Council or Sabha;  
+“personal data” means, any information that can identify a data subject directly or 
+indirectly, by reference to-  
+(a)  an identifier such as a name, an identification number, financial 
+data, location data or an online identifier; or  
+(b) one or more factors specific to the physical, physiological, genetic, 
+psychological, economic, cultural or social identity of that individual 
+or natural person;  
+“processing” means, any operation performed on personal data including but not 
+limited to collection, storage, preservation, alteration, retrieval, disclosure, 
+transmission, making available, erasure, destruction of, consultation, alignment, 
+combination, or the carrying out of logical or arithmetical operations on 
+personal data;  
+“processor” means, a natural or legal person, public authority or other entity 
+established by or under any written law, which processes personal data on 
+behalf of the controller;   
+----- page 6 -----
+ 
+6 
+ 
+for the avoidance of doubt, a processor shall be a separate entity or person 
+from the controller and not a person subject to any hierarchical control of the 
+controller and excludes processing that is done internally such as one 
+department processing for another, or an employee processing data on behalf of 
+their employer;   
+Illustration: Hospital A employs a data scientist as an employee to manage 
+its analysis of patient records. The Hospital has decided to store its patient 
+records on a third-party local cloud platform hosted by Company B. Hospital A 
+is the controller, and the Company B is the processor where management of 
+patient records are concerned. The data scientist of the hospital is only an 
+employee of the controller and not a processor;  
+“public authority” means, a Ministry, any Department, Provincial Council, local 
+authority, or a Ministry or Department of a Provincial Council but does not 
+include-   
+(a) a public corporation; or   
+(b) a company incorporated under the Companies Act, No. 07 of 2007;   
+“recipient” means, a natural or legal person to whom the personal data is disclosed, or 
+a public authority or any incorporated or unincorporated body to which the 
+personal data is disclosed;  
+“Sri Lanka” means, the territorial limits of Sri Lanka as stipulated by Article 5 of the 
+Constitution and includes the territorial waters or air space of Sri Lanka, any 
+ship or aircraft registered in Sri Lanka, any location within the premises of a Sri 
+Lankan mission or the residence of the Head of such mission, diplomatic agent 
+or any other member of such mission, situated outside Sri Lanka, or within any 
+premises occupied on behalf of, or under the control of, the Government of Sri 
+Lanka or any statutory body established in Sri Lanka and situated outside Sri 
+Lanka;   
+“sub-processor” means, a processor engaged by another processor for carrying out 
+specific processing activities, as referred to in subsection (3) of section 22 of 
+the Act; and  
+“third country” means, any other territory or country other than Sri Lanka.  
+  
+ 
+ 
+ 
+ 
+----- page 7 -----
+ 
+7 
+ 
+  
+                                                  SCHEDULE                                                    (directive 4) 
+         Certification systems  
+1. Global Cross-Border Privacy Rules (CBPR) System;  
+2. Europrivacy certification scheme of the European Centre for Certification and 
+Privacy (ECCP);  
+3. any national or other certification scheme of any Member State of the European 
+Union, Switzerland or the United Kingdom by which a certifying body, duly accredited as 
+such under authority of law, provides certification of an organisation’s compliance with 
+the General Data Protection Regulation (EU) 2016/679 (GDPR) or the applicable national 
+general data protection law of the relevant State; and   
+4. any other certification scheme by which a certifying body, duly accredited as such 
+under authority of law, provides certification of an organisation’s compliance with a data 
+protection law of any country, standard or code of practice in each case containing 
+obligations of controllers and processors substantially similar to those in Part I, Part II and 
+sections 20, 21, 22, 23, 24 and 25 of the Act.  
+ 

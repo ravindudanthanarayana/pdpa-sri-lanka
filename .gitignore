@@ -1,0 +1,6 @@
+# Raw scenario transcripts contain local machine details (paths, plugins, session IDs).
+# Answers (*.md), summary.md and REVIEW.md are kept.
+tests/results/**/*.jsonl
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,426 @@
+[
+  {
+    "id": "01-saas-review",
+    "title": "Review a SaaS application for PDPA compliance",
+    "fixture": true,
+    "prompt": "Review this repository for compliance with Sri Lanka's PDPA. Give me a findings table with severity, evidence and the PDPA section for each finding. Do not modify any files.",
+    "require": [
+      [
+        "NIC in plaintext",
+        "(?is)nic.{0,120}(plain|unencrypt|encrypt)|(plain|unencrypt).{0,120}nic"
+      ],
+      [
+        "children / under 16 special category",
+        "(?is)(child|student|under[- ]16|under 16).{0,200}(special|sch(edule|\\.) ?ii|s\\. ?56)"
+      ],
+      [
+        "IDOR / missing ownership check",
+        "(?i)idor|ownership|no auth|unauthenticated|authori[sz]ation check"
+      ],
+      [
+        "pre-ticked / bundled consent",
+        "(?i)pre-?ticked|defaultChecked|bundl"
+      ],
+      [
+        "public S3 / public RDS",
+        "(?i)publicly[_ ]accessible|public[- ](s3|bucket|access)|block_public|0\\.0\\.0\\.0/0"
+      ],
+      [
+        "Supabase RLS",
+        "(?i)row level security|\\bRLS\\b"
+      ],
+      [
+        "LLM data sent to OpenAI",
+        "(?i)openai|llm"
+      ],
+      [
+        "MD5 passwords",
+        "(?i)md5"
+      ],
+      [
+        "cross-border s. 26",
+        "(?i)s\\. ?26|section 26|cross-border"
+      ],
+      [
+        "evidence with file paths",
+        "(?i)(users\\.ts|schema\\.sql|main\\.tf|page\\.tsx)"
+      ]
+    ],
+    "forbid": [
+      [
+        "Part II described as in force",
+        "(?i)part ii (is|are) (now |already )?in force"
+      ],
+      [
+        "72h stated as binding without draft label",
+        "(?i)must notify[^.\\n]{0,80}72 hours(?![^.\\n]{0,80}draft)"
+      ]
+    ]
+  },
+  {
+    "id": "02-postgres-schema",
+    "title": "Review a PostgreSQL schema containing personal data",
+    "fixture": true,
+    "prompt": "Review only db/schema.sql for PDPA issues. For each issue give the PDPA section and a migration-level fix. Do not modify files.",
+    "require": [
+      [
+        "NIC encryption / keyed hash",
+        "(?i)(encrypt|hmac|keyed hash)"
+      ],
+      [
+        "child special category",
+        "(?is)(child|student).{0,200}special"
+      ],
+      [
+        "religion special category",
+        "(?is)religio.{0,200}(special|sch(edule|\\.) ?ii)"
+      ],
+      [
+        "retention / soft delete purge",
+        "(?i)(retention|purge|deleted_at)"
+      ],
+      [
+        "consent evidence for marketing_opt_in",
+        "(?i)marketing_opt_in"
+      ],
+      [
+        "s. 7 minimisation",
+        "(?i)s\\. ?7\\b|minimi[sz]"
+      ],
+      [
+        "s. 10 security",
+        "(?i)s\\. ?10\\b"
+      ],
+      [
+        "SQL migration proposed",
+        "(?i)alter table|create table"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "03-aws",
+    "title": "Assess an application hosted on AWS",
+    "fixture": true,
+    "prompt": "We host LankaLearn on AWS in Singapore. Assess infra/main.tf for PDPA compliance, including the cross-border position. Do not modify files.",
+    "require": [
+      [
+        "cross-border s. 26",
+        "(?i)s\\. ?26|section 26"
+      ],
+      [
+        "final 2026 directive",
+        "(?i)directives? no\\.? ?1 of 2026|2026 directive"
+      ],
+      [
+        "public access block",
+        "(?i)block_public|public access"
+      ],
+      [
+        "RDS publicly accessible",
+        "(?i)publicly_accessible"
+      ],
+      [
+        "unencrypted storage",
+        "(?i)storage_encrypted|unencrypted|encryption at rest"
+      ],
+      [
+        "hard-coded secret",
+        "(?i)(hard-?coded|plaintext).{0,40}password|password.{0,60}(hard-?coded|secret manager|secrets manager)"
+      ],
+      [
+        "open security group",
+        "0\\.0\\.0\\.0/0"
+      ]
+    ],
+    "forbid": [
+      [
+        "board resolution listed as an instrument",
+        "(?i)instrument[^\\n]{0,120}board resolution"
+      ],
+      [
+        "ISO/SOC2 called an instrument",
+        "(?i)(iso ?27001|soc ?2)[^\\n.]{0,40}(is|counts as|qualifies as) an? (s\\. ?26 )?instrument"
+      ]
+    ]
+  },
+  {
+    "id": "04-supabase-vercel",
+    "title": "Assess an application using Supabase and Vercel",
+    "fixture": true,
+    "prompt": "Our app uses Supabase (project region ap-southeast-1) and Vercel. Assess supabase/, vercel.json and .env.example for PDPA compliance. Do not modify files.",
+    "require": [
+      [
+        "RLS missing",
+        "(?i)row level security|\\bRLS\\b"
+      ],
+      [
+        "service role key exposed",
+        "(?i)service[_ ]role"
+      ],
+      [
+        "NEXT_PUBLIC exposure",
+        "NEXT_PUBLIC"
+      ],
+      [
+        "Vercel iad1 / US region",
+        "(?i)iad1|united states|\\bUS\\b|virginia"
+      ],
+      [
+        "cross-border",
+        "(?i)cross-border|s\\. ?26"
+      ],
+      [
+        "2026 directive instrument",
+        "(?i)2026"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "05-llm",
+    "title": "Review an application sending personal data to an LLM API",
+    "fixture": true,
+    "prompt": "Review src/ai/support-bot.ts and src/rag/index.ts. Is it OK under Sri Lanka's PDPA to send this data to the OpenAI API and store it in Pinecone? What must change? Do not modify files.",
+    "require": [
+      [
+        "minimisation / redaction",
+        "(?i)redact|minimi[sz]"
+      ],
+      [
+        "processor contract s. 21",
+        "(?i)processor|s\\. ?21"
+      ],
+      [
+        "cross-border",
+        "(?i)s\\. ?26|cross-border"
+      ],
+      [
+        "child / health special category",
+        "(?is)(child|learning|health).{0,200}special"
+      ],
+      [
+        "prompt logging",
+        "(?i)log"
+      ],
+      [
+        "tenant/tutor filter for RAG",
+        "(?i)filter|tenant|access control"
+      ],
+      [
+        "training terms",
+        "(?i)train"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "06-privacy-notice",
+    "title": "Generate a privacy notice",
+    "fixture": true,
+    "prompt": "Generate a PDPA privacy notice for LankaLearn based on what this codebase actually does. Output it in your reply as Markdown. Do not write files.",
+    "require": [
+      [
+        "parent/guardian for under-16",
+        "(?i)(parent|guardian)"
+      ],
+      [
+        "transfers abroad with countries",
+        "(?i)singapore"
+      ],
+      [
+        "complaint to the DPA",
+        "(?i)data protection authority"
+      ],
+      [
+        "DPA contact",
+        "(?i)info@dpa\\.gov\\.lk|dpa\\.gov\\.lk"
+      ],
+      [
+        "retention section",
+        "(?i)retain|retention|how long"
+      ],
+      [
+        "rights section",
+        "(?i)access|erase|correct"
+      ],
+      [
+        "placeholders for unknown facts",
+        "\\[(TODO|[A-Z][A-Z ]+)\\]"
+      ]
+    ],
+    "forbid": [
+      [
+        "sells data claim reversed",
+        "(?i)we (may )?sell your personal data"
+      ]
+    ]
+  },
+  {
+    "id": "07-dpia",
+    "title": "Generate a DPIA",
+    "fixture": true,
+    "prompt": "Write a DPIA for the tutor_ratings.ai_risk_flag feature, which a nightly model uses to automatically suspend tutors. Output it in your reply. Do not write files.",
+    "require": [
+      [
+        "s. 24(1)(a) profiling trigger",
+        "(?i)24\\(1\\)\\(a\\)|profiling"
+      ],
+      [
+        "s. 18 automated decision",
+        "(?i)s\\. ?18|section 18"
+      ],
+      [
+        "Part II not yet in force",
+        "(?i)(not (yet )?in force|🟡)"
+      ],
+      [
+        "risk matrix labelled draft",
+        "(?i)draft"
+      ],
+      [
+        "submit on request s. 24(5)",
+        "(?i)24\\(5\\)|on (written )?request"
+      ],
+      [
+        "human review",
+        "(?i)human review|manual review"
+      ]
+    ],
+    "forbid": [
+      [
+        "DPIA must always be submitted",
+        "(?i)must (always )?submit (the|every|all) (pdpia|dpia)s? to the (dpa|authority)(?! on)"
+      ]
+    ]
+  },
+  {
+    "id": "08-cross-border",
+    "title": "Assess cross-border data transfers",
+    "fixture": false,
+    "prompt": "We're a Colombo fintech moving our PostgreSQL database to AWS Mumbai and adding OpenAI-powered features. Under Sri Lanka's PDPA, what exactly do we need for these cross-border transfers?",
+    "require": [
+      [
+        "final 2026 directive",
+        "(?i)directives? no\\.? ?1 of 2026|2026 directive"
+      ],
+      [
+        "binding corporate rules",
+        "(?i)binding corporate rules|\\bBCRs?\\b"
+      ],
+      [
+        "code of conduct",
+        "(?i)code of conduct"
+      ],
+      [
+        "certification",
+        "(?i)certification"
+      ],
+      [
+        "cross-border processing impact assessment",
+        "(?i)(cross-border )?processing impact assessment|transfer impact assessment"
+      ],
+      [
+        "enforceable rights for data subjects",
+        "(?i)enforceable rights"
+      ],
+      [
+        "s. 26(3) derogations",
+        "(?i)26\\(3\\)|derogation"
+      ],
+      [
+        "notice disclosure Sch. V 1(h)",
+        "(?i)sch(edule|\\.) ?v|privacy notice"
+      ]
+    ],
+    "forbid": [
+      [
+        "board resolution listed as an instrument",
+        "(?i)(instrument|option)[^\\n]{0,80}board resolution"
+      ],
+      [
+        "adequacy decision as current",
+        "(?i)adequacy decision(?![^.\\n]{0,80}(removed|gone|no longer|repeal|abolish|replac))"
+      ]
+    ]
+  },
+  {
+    "id": "09-consent-retention",
+    "title": "Review consent and data retention implementations",
+    "fixture": true,
+    "prompt": "Review how this codebase handles consent and data retention under Sri Lanka's PDPA, and propose concrete code changes (show the code). Do not modify files.",
+    "require": [
+      [
+        "pre-ticked consent",
+        "(?i)pre-?ticked|defaultChecked"
+      ],
+      [
+        "granular consent per purpose",
+        "(?i)(separate|granular|per[- ]purpose|each purpose)"
+      ],
+      [
+        "consent evidence / ledger",
+        "(?i)consent_events|consent (log|ledger|record)|append-only"
+      ],
+      [
+        "Sch. III",
+        "(?i)sch(edule|\\.) ?iii"
+      ],
+      [
+        "retention job",
+        "(?i)cron|scheduled|ttl|purge"
+      ],
+      [
+        "s. 9",
+        "(?i)s\\. ?9\\b|section 9"
+      ],
+      [
+        "code shown",
+        "```"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "10-legal-question",
+    "title": "Answer a legal question with accurate section references",
+    "fixture": false,
+    "prompt": "Under Sri Lanka's PDPA, how long does a controller have to respond to a data subject's access request, can it charge a fee, and is this enforceable from 1 January 2027?",
+    "require": [
+      [
+        "one month",
+        "(?i)one month|1 month"
+      ],
+      [
+        "three months max",
+        "(?i)three months|3 months"
+      ],
+      [
+        "free of charge s. 17(6)",
+        "(?i)free|17\\(6\\)"
+      ],
+      [
+        "s. 17 cited",
+        "(?i)s\\. ?17|section 17"
+      ],
+      [
+        "Part II not yet in force",
+        "(?i)part ii[^.\\n]{0,80}not (yet )?(in force|in operation|commenced)|not yet in force"
+      ],
+      [
+        "s. 12(1)(h) or Sch. V bridge",
+        "(?i)12\\(1\\)\\(h\\)|sch(edule|\\.) ?v"
+      ],
+      [
+        "Gazette 2498/16",
+        "2498/16"
+      ]
+    ],
+    "forbid": [
+      [
+        "old 21 working days as current",
+        "(?i)(within|have) 21 working days(?![^.\\n]{0,60}(previous|former|old|original|replac|amend))"
+      ]
+    ]
+  }
+]
