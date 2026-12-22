@@ -47,6 +47,7 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - New minimal project website in `site/` (static HTML/CSS, no dependencies). Its version and date come from `SKILL.md`.
 - `site/build.py` builds `_site/` and checks links, anchors, assets, SEO and Open Graph tags.
 - `.github/workflows/pages.yml` deploys to GitHub Pages (https://ravindudanthanarayana.github.io/pdpa-sri-lanka/) on push to `main` or on demand.
+- Interactive redesign, still dependency-free: a demo that replays excerpts from the recorded test runs, an animated data-minimisation canvas (pausable), a PDPA timeline with a countdown to 1 January 2027, install tabs, copyable prompts, a light/dark toggle, and scroll reveals. All motion respects `prefers-reduced-motion`.
 
 ### Tests
 - `tests/validate_skill.py` has new checks:
