@@ -48,6 +48,7 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - `site/build.py` builds `_site/` and checks links, anchors, assets, SEO and Open Graph tags.
 - `.github/workflows/pages.yml` deploys to GitHub Pages (https://ravindudanthanarayana.github.io/pdpa-sri-lanka/) on push to `main` or on demand.
 - Redesign, still dependency-free: a demo with excerpts from the recorded test runs, a PDPA timeline with a countdown to 1 January 2027, install tabs, copyable prompts and a light/dark toggle. Motion is limited to a short fade-in, and none plays for visitors who prefer reduced motion.
+- New logo (shield with check mark) on the website, favicon, social preview image and README; the site's accent colour now matches the logo's blue.
 
 ### Tests
 - `tests/validate_skill.py` has new checks:

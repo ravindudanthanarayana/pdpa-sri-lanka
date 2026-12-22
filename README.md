@@ -1,3 +1,5 @@
+<img src="site/assets/logo.png" alt="Sri Lanka PDPA Skill logo" width="88">
+
 # Sri Lanka PDPA Skill for AI Coding Agents
 
 **Version 2.1.0** · **Last updated: 22 December 2026** · **Website:** https://ravindudanthanarayana.github.io/pdpa-sri-lanka/
