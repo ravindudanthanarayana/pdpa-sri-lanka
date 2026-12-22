@@ -1,0 +1,42 @@
+name: Translation (සිංහල / தமிழ்)
+description: Improve the Sinhala website text, or offer a Sinhala or Tamil translation of a template.
+title: "[Translation] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sinhala and Tamil contributions are very welcome. ඔබේ දායකත්වයට ස්තූතියි.
+        Keep code, commands, file names, Act and section numbers, and dates unchanged. Keep technical terms (API, database, consent, DPIA) in English where developers use them.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - සිංහල (Sinhala)
+        - தமிழ் (Tamil)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: The website section and its key in site/i18n/si.json, or the template file.
+      placeholder: "hero.lead in site/i18n/si.json"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it better?
+      description: More natural, more accurate legally, clearer for developers, a typo...

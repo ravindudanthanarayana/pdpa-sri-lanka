@@ -92,6 +92,14 @@ def check_frontmatter(root: Path) -> str:
     for k in fm:
         if k not in allowed:
             err(f"SKILL.md: unknown frontmatter field {k!r}")
+    version = str(md.get("version", "")).strip("\"' ") if isinstance(md, dict) else ""
+    readme = (root / "README.md").read_text(encoding="utf-8")
+    for label, pat in (("version badge", r"badge/version-([\d.]+)-"), ("version line", r"\*\*Version ([\d.]+)\*\*")):
+        m = re.search(pat, readme)
+        if not m:
+            err(f"README.md: no {label} found")
+        elif m.group(1) != version:
+            err(f"README.md: {label} says {m.group(1)} but SKILL.md metadata.version is {version}")
     approx_tokens = len(body) / 4
     if approx_tokens > 5000:
         warn(f"SKILL.md body ~{approx_tokens:.0f} tokens (recommended < 5000)")

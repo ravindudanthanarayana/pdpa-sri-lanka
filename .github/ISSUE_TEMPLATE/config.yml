@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contribution guide
+    url: https://github.com/ravindudanthanarayana/pdpa-sri-lanka/blob/main/CONTRIBUTING.md
+    about: How to fork, change, validate and open a pull request. Start here if you want to fix something yourself.
+  - name: Official PDPA sources (Data Protection Authority)
+    url: https://dpa.gov.lk/guidelines
+    about: Gazettes, directives, guidelines and drafts published by the Data Protection Authority of Sri Lanka.

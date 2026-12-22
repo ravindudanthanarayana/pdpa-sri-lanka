@@ -1,0 +1,58 @@
+name: Legal correction
+description: A legal statement is wrong, outdated or missing a source. Please include the official source.
+title: "[Legal] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the legal references accurate. Corrections need an **official source**: the Act, the Amendment Act, a Gazette, or a publication of the Data Protection Authority. Commentary can point to a source but isn't one.
+  - type: input
+    id: location
+    attributes:
+      label: Where is the statement?
+      description: File and line, or the website section.
+      placeholder: references/legal/commencement-status.md, line 40
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does it say now?
+      description: Quote the current text.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Official source
+      description: Section, schedule item or paragraph, plus the document's title, date and URL.
+      placeholder: "s. 26(2), Personal Data Protection Act No. 9 of 2022 as amended by Act No. 22 of 2025. https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Legal status of the source
+      options:
+        - In force
+        - Enacted, not yet in force
+        - Final DPA instrument (rules, regulations, directives)
+        - Official DPA guidance (not binding)
+        - Draft
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the official text myself, not only a summary or article.
+          required: true

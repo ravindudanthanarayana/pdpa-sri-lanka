@@ -2,9 +2,31 @@
 
 # Sri Lanka PDPA Skill for AI Coding Agents
 
+[![License: MIT](https://img.shields.io/github/license/ravindudanthanarayana/pdpa-sri-lanka)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.1.0-0062b0)](CHANGELOG.md)
+[![Website](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/actions/workflows/pages.yml/badge.svg)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/actions/workflows/pages.yml)
+[![Contributors](https://img.shields.io/github/contributors/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/graphs/contributors)
+[![Open issues](https://img.shields.io/github/issues/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/issues)
+[![Last commit](https://img.shields.io/github/last-commit/ravindudanthanarayana/pdpa-sri-lanka)](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/commits/main)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea043)](CONTRIBUTING.md)
+
 **Version 2.1.0** · **Last updated: 22 December 2026** · **Website:** https://ravindudanthanarayana.github.io/pdpa-sri-lanka/ ([සිංහල](https://ravindudanthanarayana.github.io/pdpa-sri-lanka/si/))
 
 This skill teaches Claude Code (and other AI coding agents) Sri Lanka's data protection law. It covers the **Personal Data Protection Act, No. 9 of 2022**, as amended in 2025. After you install it, you can ask your agent to check your app against the law, fix problems, or write compliance documents. Its answers cite the relevant section of the Act.
+
+## Open source
+
+**Built in the open. Improved by the community.** This is an open-source initiative to make Sri Lanka's Personal Data Protection Act easier to understand and implement. Everyone is welcome to contribute: developers, Sri Lankan legal professionals, privacy researchers, students, translators and organisations.
+
+The law keeps moving: new gazettes, DPA directives and guidance. The skill stays accurate only if people who notice a change, a wrong citation or an awkward Sinhala sentence help fix it.
+
+- 🧭 **Start here:** [Contribution guide](CONTRIBUTING.md), from forking to your first pull request
+- 🐛 **Report a problem:** [open an issue](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/issues/new/choose) (bug, legal correction, translation, or idea)
+- 📋 **See what's open:** [issues](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/issues) · [pull requests](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/pulls)
+- 🔀 **Propose a change:** [fork the repository](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/fork) and [open a pull request](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/compare)
+- 📄 **License:** [MIT](LICENSE) · **Code of Conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+
+If the skill helps you, a ⭐ on [GitHub](https://github.com/ravindudanthanarayana/pdpa-sri-lanka) helps others find it.
 
 ---
 
@@ -152,15 +174,25 @@ You never need to open these yourself. The agent reads them when needed.
 - **Some questions are still open,** for example whether transfer documents must be filed with the Authority in advance. The skill points these out instead of guessing.
 - **Not covered:** sector-specific rules (banking, telecoms, health). Cloud vendors' terms also change over time.
 
-## Helping out
+## Contributing
 
-Fixes and updates are welcome, especially:
-- when the government or the Authority publishes something new;
-- corrections that cite the official text;
-- Sinhala and Tamil translations of the templates.
+Every contribution is reviewed in the open, and changes to legal content need an official source. Good places to start:
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Run `python3 tests/validate_skill.py` before sending changes. The history of changes is in [CHANGELOG.md](CHANGELOG.md).
+| You are… | You could… |
+|---|---|
+| A developer | Add a framework or cloud example, fix a bug, improve the website, run the test scenarios with another agent |
+| A lawyer or legal researcher | Check section references, add a new gazette or DPA directive with its source, review the Sinhala legal wording |
+| A Sinhala or Tamil speaker | Make the [Sinhala website text](site/i18n/si.json) more natural, or translate a template |
+| A student or researcher | Research AI and privacy questions, improve explanations, report anything unclear |
+| An organisation using the skill | Tell us where it fell short on a real project (without sharing personal data) |
+
+How a change gets in:
+1. [Fork](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/fork), create a branch, make your change.
+2. Run `python3 tests/validate_skill.py` (and `python3 site/build.py` for website changes). Both must end with `0 error(s)`.
+3. [Open a pull request](https://github.com/ravindudanthanarayana/pdpa-sri-lanka/compare). The template lists what reviewers look for.
+
+The full walkthrough, the contribution policy and the translation guide are in [CONTRIBUTING.md](CONTRIBUTING.md). The history of changes is in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The official documents in `references/source/` are Sri Lankan government publications, included for reference.
+MIT, so you can use, change and share it freely. See [LICENSE](LICENSE), which keeps the original copyright notice alongside the contributors' notice. The official documents in `references/source/` are Sri Lankan government publications, included for reference.

@@ -51,6 +51,14 @@ Second verification pass against official sources on 22 Dec 2026: DPA website (a
 - New logo (shield with check mark) on the website, favicon, social preview image and README; the site's accent colour now matches the logo's blue.
 - **Sinhala version** of the website at `si/`, with an English/සිංහල switcher that keeps your place and remembers the choice. One template and two dictionaries (`site/i18n/`); the build fails on missing, unknown or unused keys. Language-aware titles, descriptions, `hreflang`, Open Graph locale and sitemap entries.
 
+### Open source and community
+- README: real status badges (license, version, website deploy, contributors, open issues, last commit) and an **Open source** section near the top linking the contribution guide, issues, pull requests, fork, license and Code of Conduct. A **Contributing** section explains who can help with what.
+- `CONTRIBUTING.md` rewritten for first-time contributors: ways to help, a contribution policy (evidence first, status labels, no unsupported claims, reviewed translations, copyright, focused changes) and a fork → clone → branch → validate → pull request walkthrough.
+- New `CODE_OF_CONDUCT.md`.
+- GitHub issue forms for bug reports, feature requests, **legal corrections** (official source required) and **translations** (Sinhala/Tamil), plus a pull request template with the validation checklist.
+- Website: new **Contribute** section ("Built in the open. Improved by the community.") in English and Sinhala, linking each issue form directly, and a Contribute link in the menu and footer. The section menu now hides below 1000px wide, as on phones, so the language switcher always fits.
+- `tests/validate_skill.py` fails if the README's version badge or version line differs from `SKILL.md`.
+
 ### Corrections
 - Section 57 says the Sinhala text prevails over the **Tamil** text if they are inconsistent. README, CONTRIBUTING, SKILL.md and the source register had implied it prevails over the English; all now state it precisely.
 

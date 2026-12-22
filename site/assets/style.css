@@ -280,3 +280,31 @@ h3 { font-size: 1.02rem; margin: 0 0 .35rem; }
   .out td { border: 0; padding: .15rem 0; }
   .out td code { white-space: normal; overflow-wrap: anywhere; }
 }
+
+/* Open source section */
+.community { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+.community .section-head { margin-bottom: 0; }
+.community .actions { margin: 1.4rem 0 1.1rem; }
+.oss-links { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; font-size: .92rem; }
+.oss-links a, .ways a, .star a { font-weight: 500; }
+.star { margin: 0; }
+.star a { color: var(--muted); text-decoration: none; }
+.star a:hover { color: var(--fg); }
+.ways-title { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: .3rem 0 .9rem; }
+:lang(si) .ways-title { text-transform: none; letter-spacing: .02em; font-size: .9rem; }
+.ways { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.ways li { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 1.1rem 1.1rem 1rem; transition: border-color .2s; }
+.ways li:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+.ways h4 { margin: 0 0 .35rem; font-size: .98rem; }
+.ways p { margin: 0 0 .8rem; color: var(--muted); font-size: .9rem; flex: 1; }
+.ways a { font-size: .88rem; text-decoration: none; }
+.ways a:hover { text-decoration: underline; }
+@media (max-width: 1000px) { .community { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+@media (max-width: 560px) { .ways { grid-template-columns: minmax(0, 1fr); } }
+
+/* Header: the section menu needs about 1000px with five items (Sinhala labels run longer).
+   Below that, hide it, as on phones, so the language switcher and buttons always fit. */
+@media (max-width: 1000px) {
+  .top-inner { grid-template-columns: 1fr auto; }
+  .pill-nav { display: none; }
+}

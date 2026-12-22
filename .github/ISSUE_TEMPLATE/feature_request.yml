@@ -1,0 +1,28 @@
+name: Feature or improvement
+description: Suggest a new workflow, template, cloud or framework guide, example, or website improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Who needs it, and what are they trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you suggest?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Legal basis or references (if any)
+      description: Sections of the Act, DPA documents, or vendor documentation this would rely on.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to work on it?
+      options:
+        - label: I'd like to open a pull request for this.

@@ -1,0 +1,49 @@
+name: Bug report
+description: The skill gave wrong or unhelpful advice, a workflow broke, or something on the website doesn't work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. If the problem is a wrong legal statement, the **Legal correction** form is a better fit.
+        **Please don't paste real personal data, secrets or private code.** Use made-up values.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - The skill (answers inside Claude Code or another agent)
+        - Installation (npx skills, git clone, ZIP upload)
+        - Website (English)
+        - Website (Sinhala)
+        - Templates or documentation
+        - Tests or validator
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: For skill answers, include the prompt you used and the relevant part of the answer.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Ask ...
+        3. See ...
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Agent and version, skill version (from SKILL.md), operating system or browser.
+      placeholder: Claude Code 2.x, skill 2.1.0, macOS 15, Chrome
